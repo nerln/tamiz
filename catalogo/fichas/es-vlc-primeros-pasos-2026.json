@@ -14,7 +14,7 @@
   "organismo": "Ajuntament de València - Servicio de Emprendimiento",
   "ambito": "ES-VC",
   "informativa": false,
-  "resumen": "Ayuda de pago único para autónomos de València que han tenido o adoptado un hijo desde el 1 de enero de 2024. Pide 5 años de empadronamiento. Se concede por orden de presentación hasta agotar el crédito. El plazo de 2026 acaba el 27 de octubre.",
+  "resumen": "Ayuda de pago único para autónomos de València que han tenido o adoptado un hijo desde el 1 de enero de 2024. Pide 5 años de empadronamiento. Se concede por orden de presentación hasta agotar el crédito. El plazo de 2026 cerró el 27 de octubre.",
   "cuantia": {
     "texto": "1.200 € por cada nacimiento o adopción desde el 1 de enero de 2024, más 300 € por el segundo hijo, otros 300 € por el tercero, y así sucesivamente. Crédito total de 848.000 €. Pago único.",
     "importe_eur": 1200,
@@ -61,12 +61,12 @@
     "Quedan excluidos los autónomos que trabajan a través de una sociedad o comunidad de bienes, los autónomos colaboradores y quienes se den de alta en una mutualidad profesional (base 4.2). Si los dos progenitores son autónomos, cada uno puede pedirla (base 3.3)"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
     "inicio": "2026-10-08",
     "fin": "2026-10-27",
     "verificado": false,
     "mes_habitual": 10,
-    "nota": "20 días naturales desde el día siguiente a la publicación del extracto en el BOP (base 6.3). La página municipal da el BOP n.º 193 de 07/10/2026, es decir, del 08 al 27 de octubre; la ficha del trámite aún marcaba la publicación como pendiente."
+    "nota": "Convocatoria de 2026 cerrada el 27/10/2026 (20 días naturales desde el día siguiente a la publicación del extracto en el BOP n.º 193 de 07/10/2026, base 6.3), según la página del Ajuntament de València. No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -76,12 +76,12 @@
     "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231"
   },
   "siguiente_paso": {
-    "texto": "Presenta la solicitud en la sede electrónica del Ajuntament antes del 27 de octubre, con firma electrónica avanzada.",
+    "texto": "La convocatoria de 2026 ha cerrado. Consulta la página del Ajuntament de València para ver cuándo se abre la próxima.",
     "url": "https://sede.valencia.es/sede/registro/procedimiento/AE.IE.175?lang=1"
   },
   "como_pedirla": "Solo por vía telemática en la sede electrónica del Ajuntament de València («Iniciar trámite»), con firma electrónica avanzada.",
   "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231",
   "url_oficial": "https://www.valencia.es/cas/campañas-municipales/-/content/subvencion-autonomos-nacimiento-adopcion-primeros-pasos",
-  "revisar_antes_de": "2026-10-27",
+  "revisar_antes_de": "2027-09-01",
   "confianza": "alta"
 }

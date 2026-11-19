@@ -14,7 +14,7 @@
   "organismo": "LABORA Servicio Valenciano de Empleo y Formación",
   "ambito": "ES-VC",
   "informativa": true,
-  "resumen": "Subvención para autónomas embarazadas o en proceso de adopción que contratan a una persona desempleada para mantener la actividad durante la baja. El plazo de 2026 acaba el 20 de octubre.",
+  "resumen": "Subvención para autónomas embarazadas o en proceso de adopción que contratan a una persona desempleada para mantener la actividad durante la baja. La convocatoria de 2026 estuvo abierta del 13 al 20 de octubre de 2026 y ya está cerrada.",
   "cuantia": {
     "texto": "1.500 € por un contrato temporal a jornada completa de al menos 3 meses, o 3.500 € si dura al menos 6 meses. Se suman 500 € si se contrata a una mujer o a una persona con discapacidad. Los contratos de al menos 30 horas semanales cobran de forma proporcional. Crédito total de 100.000 €.",
     "importe_eur": 1500,
@@ -29,11 +29,12 @@
     "Presentar la solicitud después de la contratación y el alta en la Seguridad Social, nunca después del 20 de octubre de 2026 (apartado sexto)"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
+    "inicio": "2026-10-13",
     "fin": "2026-10-20",
     "verificado": true,
     "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
-    "nota": "El plazo se abre a las 10 h del día siguiente a la publicación del extracto en el DOGV; la página de LABORA lo da del 13 al 20 de octubre. La solicitud va después de la contratación."
+    "nota": "Convocatoria de 2026 cerrada el 20/10/2026 (apartado sexto de la resolución del 5/10/2026). La página de LABORA aún la muestra como abierta. No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -43,12 +44,12 @@
     "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf"
   },
   "siguiente_paso": {
-    "texto": "Presenta la solicitud en la sede electrónica de la Generalitat con firma electrónica avanzada, antes del 20 de octubre.",
-    "url": "https://sede.gva.es/es/detall-tramit?id_proc=113116&id_caso=sollicitud"
+    "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de LABORA para ver cuándo se abre la próxima.",
+    "url": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026"
   },
   "como_pedirla": "Solo por vía telemática en la sede electrónica de la Generalitat (sede.gva.es), con certificado reconocido de persona física.",
   "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
   "url_oficial": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026",
-  "revisar_antes_de": "2026-10-20",
+  "revisar_antes_de": "2027-09-01",
   "confianza": "alta"
 }

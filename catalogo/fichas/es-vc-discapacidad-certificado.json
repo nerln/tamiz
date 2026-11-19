@@ -1,7 +1,7 @@
 {
   "verificado_el": null,
   "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "revisar_antes_de": "2027-01-27",
   "area": "salud_cuidados",
   "informativa": true,
   "solicita": "persona",
@@ -36,7 +36,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": true,
     "fuente": "https://sede.gva.es/en/detall-tramit?id_proc=376",
-    "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses (la ficha menciona también 3 meses por la Ley 9/2016); el silencio es desestimatorio. Si se reconoce, el grado cuenta desde la fecha de la solicitud."
+    "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses, reducido a 3 por la Ley 9/2016 (procedimiento de emergencia), según la ficha oficial (revisada el 27/10/2026); pasado el plazo, el silencio es desestimatorio. La ficha menciona también «45 días hábiles», pero en el párrafo sobre la reclamación previa, sin aclarar a qué se refiere. Si se reconoce, el grado cuenta desde la fecha de la solicitud."
   },
   "compatibilidad": {
     "declarada_en_bases": false

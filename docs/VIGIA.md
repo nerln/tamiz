@@ -21,7 +21,7 @@ No decide nada: solo avisa, y la revisión la hace una persona.
 
 ## Dónde aparece
 
-- En la ficha de Resultados, con la línea «Puede haber cambiado desde nuestra última revisión» cuando la ficha tiene aviso público.
+- En la ficha de Resultados, con la línea «Puede haber cambiado desde nuestra última revisión» cuando la ficha tiene aviso público: revisión vencida o posible convocatoria nueva. Una página oficial cambiada es solo una señal interna, porque desde el servidor de la build da demasiados falsos avisos.
 - En `web/data/vigia.json`, generado en cada build. Ese archivo no se guarda en el repositorio.
 - En una issue abierta «Vigía: fichas que revisar» (opción `--issues`, en GitHub Actions). La issue se cierra sola cuando no hay nada que revisar.
 

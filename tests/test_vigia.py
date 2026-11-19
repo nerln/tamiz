@@ -283,7 +283,7 @@ class Sigillatura(unittest.TestCase):
         self.assertEqual(tipos_de(doc, "doc"), ["fuente_cambiada"])
         self.assertEqual(tipos_de(doc, "dinamica"), [])
         self.assertEqual(tipos_de(doc, "estable"), [])
-        self.assertEqual(doc["fichas"][0]["aviso_publico"], True)
+        self.assertEqual(doc["fichas"][0]["aviso_publico"], False)  # segnale interno, non avviso pubblico
 
     def test_cambio_passeggero_e_instabile_oggi(self):
         secuenza = []

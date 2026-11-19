@@ -38,11 +38,11 @@
     "No formar parte de grupos de investigación con financiación vigente de la Conselleria para grupos emergentes o consolidados (Anexo I, segundo)"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
     "inicio": "2026-09-28",
     "fin": "2026-10-27",
     "verificado": false,
-    "nota": "La resolución (DOGV 10459, 25/09/2026, apartado cuarto.a) fija veinte días hábiles desde el día siguiente a su publicación; la página oficial de la Conselleria indica del 28/09/2026 al 27/10/2026, y el cómputo coincide. Las fechas no están escritas en el texto de la resolución."
+    "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -52,7 +52,7 @@
     "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
   },
   "siguiente_paso": {
-    "texto": "Si crees encajar en una de las vías del art. 27, contacta ya con un centro valenciano que presente la solicitud: el plazo termina el 27/10/2026. Para dudas, escribe a politica_cientifica@gva.es.",
+    "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la Conselleria para ver cuándo se abre la próxima. Para dudas, escribe a politica_cientifica@gva.es.",
     "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
   },
   "ayuda_humana": [
@@ -63,6 +63,6 @@
   "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
   "verificado_el": null,
   "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2026-10-27",
+  "revisar_antes_de": "2027-08-01",
   "confianza": "alta"
 }

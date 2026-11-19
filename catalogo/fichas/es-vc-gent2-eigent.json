@@ -40,12 +40,12 @@
     "No formar parte de grupos con financiación vigente de la Conselleria para grupos emergentes o consolidados"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
     "inicio": "2026-09-28",
     "fin": "2026-10-27",
     "verificado": false,
     "fuente": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-    "nota": "20 días hábiles desde el día siguiente al 25/09/2026 (DOGV núm. 10459): del 28/09 al 27/10/2026 según la página de la Conselleria; el recuento de la resolución (con los festivos del 09/10 y 12/10) da la misma fecha. Solo la web, no el texto de la resolución, da las fechas exactas."
+    "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -55,7 +55,7 @@
     "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
   },
   "siguiente_paso": {
-    "texto": "El plazo termina el 27/10/2026: si ya tienes un grupo valenciano dispuesto a avalarte, pídele que su centro presente la solicitud en la sede electrónica (sede.gva.es, con firma digital). Si no, vigila la siguiente convocatoria.",
+    "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la Conselleria para ver cuándo se abre la próxima.",
     "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
   },
   "ayuda_humana": [
@@ -64,6 +64,6 @@
   "como_pedirla": "La presenta el centro de investigación o universidad en la sede electrónica de la Generalitat (sede.gva.es) con firma digital, firmada por su representante y la persona investigadora principal.",
   "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
   "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-  "revisar_antes_de": "2026-10-27",
+  "revisar_antes_de": "2027-08-01",
   "confianza": "alta"
 }

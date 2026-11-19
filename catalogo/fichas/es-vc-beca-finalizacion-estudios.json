@@ -5,7 +5,7 @@
   ],
   "verificado_el": null,
   "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "revisar_antes_de": "2027-05-01",
   "id": "es-vc-beca-finalizacion-estudios",
   "nombre": "Beca para finalizar estudios universitarios (máximo 24 créditos, Generalitat Valenciana)",
   "tipo": "oportunidad",
@@ -64,7 +64,7 @@
     "fin": "2026-06-15",
     "mes_habitual": 5,
     "verificado": false,
-    "nota": "Convocatoria del curso 2025-2026: solicitud del 15/05 al 15/06/2026, cerrada. Se abrió en mayo; orientativo."
+    "nota": "Convocatoria del curso 2025-2026: solicitud del 15/05 al 15/06/2026, cerrada. Se abrió en mayo; orientativo. La sede muestra la resolución de concesión de 25/09/2026 (DOGV 10462, 30/09/2026) y el plazo de recurso de reposición del 01/10 al 30/10/2026."
   },
   "compatibilidad": {
     "declarada_en_bases": false

@@ -5,7 +5,7 @@
   ],
   "verificado_el": null,
   "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "revisar_antes_de": "2027-02-01",
   "id": "es-vc-beca-exencion-tasas-universitarias",
   "nombre": "Beca de exención de tasas universitarias (Generalitat Valenciana)",
   "tipo": "oportunidad",
@@ -65,7 +65,7 @@
     "fin": "2026-03-09",
     "mes_habitual": 2,
     "verificado": false,
-    "nota": "Convocatoria del curso 2025-2026: solicitud del 10/02 al 09/03/2026, cerrada. Se abrió en febrero; orientativo para la próxima."
+    "nota": "Convocatoria del curso 2025-2026: solicitud del 10/02 al 09/03/2026, cerrada. Se abrió en febrero; orientativo para la próxima. La sede ya muestra la resolución de concesión de 27/07/2026 y el recurso de reposición cerrado (31/08/2026)."
   },
   "compatibilidad": {
     "declarada_en_bases": true,

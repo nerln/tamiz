@@ -63,7 +63,10 @@ PAUSA = float(os.environ.get("TAMIZ_VIGIA_PAUSA", "0.5"))
 ESPERA = float(os.environ.get("TAMIZ_VIGIA_ESPERA", "3"))
 GH = os.environ.get("TAMIZ_VIGIA_GH", "gh")
 MAX_CONVOCATORIAS = 3
-TIPOS_AVISO = {"posible_convocatoria_nueva", "fuente_cambiada", "revision_vencida"}
+# fuente_cambiada resta un segnale interno: dal server della build le pagine ufficiali danno spesso
+# un'impronta diversa da quella sigillata dal Mac (il 18/11/2026 erano 46 schede su 81, quasi tutte
+# falsi allarmi), e un avviso pubblico su metà catalogo non aiuta nessuno.
+TIPOS_AVISO = {"posible_convocatoria_nueva", "revision_vencida"}
 TITULO_ISSUE = "Vigía: fichas que revisar"
 PIE_ISSUE = "Abierta automáticamente por la vigía diaria de Tamiz. Se cierra sola cuando no queda nada que revisar."
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",

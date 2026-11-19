@@ -13,7 +13,7 @@
   "concesion": "desconocida",
   "organismo": "Ministerio de Cultura",
   "ambito": "ES",
-  "resumen": "400 € en una tarjeta prepago para gastar en cultura, para quienes cumplen 18 años en 2026. La solicitud se hace en línea y termina el 31/10/2026.",
+  "resumen": "400 € en una tarjeta prepago para gastar en cultura, para quienes cumplen 18 años en 2026. La solicitud se cerró el 31/10/2026 y no consta una nueva convocatoria.",
   "cuantia": {
     "texto": "400 € por persona beneficiaria en tarjeta prepago personal; presupuesto de la convocatoria: 160.000.000 €.",
     "importe_eur": 400,
@@ -66,29 +66,29 @@
     }
   ],
   "requisitos_no_evaluables": [
-    "También pueden pedirlo quienes hayan solicitado asilo o protección temporal y las personas extranjeras extuteladas que estén tramitando su permiso de residencia",
+    "También podían pedirlo quienes hayan solicitado asilo o protección temporal y las personas extranjeras extuteladas que estén tramitando su permiso de residencia",
     "El extracto no dice si la concesión es por orden de llegada o por concurrencia: la resolución la dicta la Secretaría de Estado de Cultura en un máximo de seis meses desde la solicitud",
     "Las dos modalidades de ayuda del Bono son incompatibles entre sí y, una vez presentada la solicitud, no se puede cambiar la elegida"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
     "inicio": "2026-06-22",
     "fin": "2026-10-31",
     "verificado": true,
     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-21271",
-    "nota": "Termina a las 23:59 (hora peninsular) del 31/10/2026. Solicitud solo por medios electrónicos."
+    "nota": "Convocatoria de 2026 cerrada el 31/10/2026 a las 23:59 (hora peninsular), según el extracto de la convocatoria. No consta prórroga ni una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": false
   },
   "siguiente_paso": {
-    "texto": "Pide el Bono en línea en bonoculturajoven.gob.es con identificación electrónica antes del 31/10/2026 a las 23:59.",
+    "texto": "El plazo de 2026 ha terminado (31/10/2026). Consulta bonoculturajoven.gob.es por si se anuncia una nueva convocatoria.",
     "url": "https://bonoculturajoven.gob.es/"
   },
-  "como_pedirla": "En línea en bonoculturajoven.gob.es con identificación electrónica (Cl@ve).",
+  "como_pedirla": "Se pedía en línea en bonoculturajoven.gob.es con identificación electrónica (Cl@ve).",
   "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-21271",
   "url_oficial": "https://bonoculturajoven.gob.es/",
   "bdns": "912379",
-  "revisar_antes_de": "2026-10-31",
+  "revisar_antes_de": "2027-06-01",
   "confianza": "alta"
 }

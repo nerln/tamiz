@@ -1,7 +1,7 @@
 {
   "esquema": "tamiz-catalogo",
   "version": 1.1,
-  "actualizado_el": "2026-10-15",
+  "actualizado_el": "2026-11-19",
   "redactado_con_ia": true,
   "revision_humana": {
     "completa": false,
@@ -27,7 +27,7 @@
       "solicita": "empresa",
       "organismo": "Ministerio de Ciencia, Innovación y Universidades — Agencia Estatal de Investigación",
       "ambito": "ES",
-      "resumen": "La empresa (u otra entidad con I+D+i) solicita la ayuda para contratarte 4 años y que hagas una tesis doctoral dentro de un proyecto de I+D+i suyo. La solicitud la presenta la entidad, no tú: antes del 26/10/2026 a las 14:00 necesitas una entidad dispuesta a presentarla.",
+      "resumen": "La empresa (u otra entidad con I+D+i) solicita la ayuda para contratarte 4 años y que hagas una tesis doctoral dentro de un proyecto de I+D+i suyo. La solicitud la presenta la entidad, no tú. La convocatoria de 2026 estuvo abierta del 30 de septiembre al 26 de octubre de 2026 y ya está cerrada.",
       "cuantia": {
         "texto": "Contrato: coste máximo financiable 34.400 €/año, con salario bruto mínimo en el contrato de 25.400 €/año; la ayuda cubre el 70/60/50 % (pequeña/mediana/gran empresa) en investigación industrial y el 45/35/25 % en desarrollo experimental. Además: movilidad 8.500 € por persona (única), matrícula de doctorado 1.500 € por persona (única) y otros gastos de ejecución hasta 40.000 € por proyecto.",
         "periodicidad": "anual",
@@ -89,12 +89,12 @@
         "No figurar como persona propuesta en la solicitud de más de una entidad (art. 7.d)"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-09-30",
         "fin": "2026-10-26",
         "verificado": true,
         "fuente": "https://www.aei.gob.es/sites/default/files/convocatory_info/file/2026-09/Resoluci%C3%B3n%20convocatoria%20DIN%202026_fda.pdf",
-        "nota": "Hasta las 14:00 (hora peninsular). La presenta la entidad, con la firma electrónica de su representante legal; la persona candidata no presenta nada."
+        "nota": "Convocatoria de 2026 cerrada el 26/10/2026 a las 14:00 (hora peninsular), según la resolución de convocatoria. La solicitud la presentaba la entidad, no la persona candidata. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -104,7 +104,7 @@
         "fuente": "https://www.aei.gob.es/sites/default/files/convocatory_info/file/2026-09/Resoluci%C3%B3n%20convocatoria%20DIN%202026_fda.pdf"
       },
       "siguiente_paso": {
-        "texto": "Si no tienes entidad, pregunta ya a una empresa o centro con I+D+i si puede presentar la solicitud contigo: el plazo termina el 26/10/2026 a las 14:00 y la firma su representante legal en la sede de la AEI.",
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la AEI para ver cuándo se abre la próxima.",
         "url": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-formacion-doctores-doctoras-empresas-otras-20"
       },
       "ayuda_humana": [
@@ -116,7 +116,7 @@
       "bdns": "918684",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-09-01",
       "confianza": "alta"
     },
     {
@@ -228,7 +228,7 @@
       "bdns": "918659",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-11-13",
+      "revisar_antes_de": "2026-11-12",
       "confianza": "alta"
     },
     {
@@ -295,7 +295,7 @@
       "bdns": "918644",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-11-26",
+      "revisar_antes_de": "2026-11-12",
       "confianza": "alta"
     },
     {
@@ -423,7 +423,7 @@
       "bdns": "918664",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-11-24",
+      "revisar_antes_de": "2026-11-03",
       "confianza": "alta"
     },
     {
@@ -491,7 +491,7 @@
       "bdns": "918641",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-12-10",
+      "revisar_antes_de": "2026-11-10",
       "confianza": "alta"
     },
     {
@@ -527,7 +527,7 @@
         "Si ya estás contratado/a por la entidad, el contrato debe ser posterior al 18/12/2025 (art. 7.2)"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-10-08",
         "fin": "2026-10-29",
         "verificado": true,
@@ -542,7 +542,7 @@
         "fuente": "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/Resoluci%C3%B3n%20convocatoria%20PTQ%202026_firmada_0.pdf"
       },
       "siguiente_paso": {
-        "texto": "Si tienes el doctorado, pregunta ya a una empresa o centro tecnológico si puede presentar la solicitud contigo antes del 29/10/2026 a las 14:00.",
+        "texto": "La convocatoria de 2026 cerró el 29/10/2026 a las 14:00. Consulta la página de la AEI para ver cuándo se abre la próxima.",
         "url": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-torres-quevedo-ptq-2026"
       },
       "ayuda_humana": [
@@ -553,7 +553,7 @@
       "url_oficial": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-torres-quevedo-ptq-2026",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-10-29",
+      "revisar_antes_de": "2027-09-01",
       "confianza": "alta"
     },
     {
@@ -1158,7 +1158,7 @@
       "ambito": "ES",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta",
       "area": "extranjeria",
       "id": "es-certificado-registro-ciudadano-ue",
@@ -1256,7 +1256,7 @@
       "solicita": "persona",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-10-30",
+      "revisar_antes_de": "2027-04-30",
       "id": "es-dependencia-reconocimiento-grado",
       "area": "salud_cuidados",
       "informativa": true,
@@ -1315,7 +1315,7 @@
         "servicios-sociales-valencia"
       ],
       "verificado_el": null,
-      "leido_por_agente": "2026-10-14",
+      "leido_por_agente": "2026-10-26",
       "id": "es-discovereu-2026",
       "nombre": "DiscoverEU: pase de viaje en tren por Europa para jóvenes de 18 años (convocatoria de otoño 2026)",
       "tipo": "oportunidad",
@@ -1323,7 +1323,7 @@
       "concesion": "concurrencia_competitiva",
       "organismo": "Comisión Europea (Erasmus+)",
       "ambito": "EU",
-      "resumen": "Bono de viaje en transporte sostenible, sobre todo tren, y tarjeta de descuentos, para jóvenes nacidos en 2008. Quien resulte seleccionado viaja hasta 7 días y como máximo un mes entre el 01/03/2027 y el 31/05/2028. Se pide del 1 al 15 de octubre de 2026.",
+      "resumen": "Bono de viaje en transporte sostenible, sobre todo tren, y tarjeta de descuentos, para jóvenes nacidos en 2008. Quien resulte seleccionado viaja hasta 7 días y como máximo un mes entre el 01/03/2027 y el 31/05/2028. Se pidió hasta el 15 de octubre de 2026; la próxima ronda será en primavera de 2027.",
       "cuantia": {
         "texto": "Bono de viaje en transporte sostenible (otros medios solo en casos concretos, por ejemplo islas o zonas remotas) y tarjeta DiscoverEU con descuentos en alojamiento, cultura, deporte y transporte local. La página no indica un importe.",
         "periodicidad": "unica"
@@ -1401,24 +1401,24 @@
         "Hay que enviar la solicitud entre el 1 y el 15 de octubre de 2026 a las 12:00 (hora de Bruselas); la selección no está garantizada"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-10-01",
         "fin": "2026-10-15",
-        "verificado": false,
+        "verificado": true,
         "fuente": "https://youth.europa.eu/discovereu_es",
-        "nota": "Cierra el 15/10/2026 a las 12:00, hora de Bruselas. Viajes entre el 01/03/2027 y el 31/05/2028."
+        "nota": "Se pidió hasta el 15/10/2026 a las 12:00, hora de Bruselas. Cerrada; la próxima ronda será en primavera de 2027, para nacidos entre el 01/07/2008 y el 30/06/2009, con fechas aún sin publicar."
       },
       "compatibilidad": {
         "declarada_en_bases": false
       },
       "siguiente_paso": {
-        "texto": "Entra en la página de DiscoverEU y envía la solicitud antes del 15/10/2026 a las 12:00 (hora de Bruselas).",
+        "texto": "La convocatoria de otoño 2026 está cerrada. Vuelve a la página de DiscoverEU para la ronda de primavera de 2027.",
         "url": "https://youth.europa.eu/discovereu_es"
       },
       "como_pedirla": "En línea, desde el botón de solicitud de la página oficial de DiscoverEU.",
       "fuente": "https://youth.europa.eu/discovereu_es",
       "url_oficial": "https://youth.europa.eu/discovereu_es",
-      "revisar_antes_de": "2026-10-15",
+      "revisar_antes_de": "2027-03-01",
       "confianza": "alta"
     },
     {
@@ -1497,7 +1497,7 @@
       "concesion": "desconocida",
       "organismo": "Ministerio de Cultura",
       "ambito": "ES",
-      "resumen": "400 € en una tarjeta prepago para gastar en cultura, para quienes cumplen 18 años en 2026. La solicitud se hace en línea y termina el 31/10/2026.",
+      "resumen": "400 € en una tarjeta prepago para gastar en cultura, para quienes cumplen 18 años en 2026. La solicitud se cerró el 31/10/2026 y no consta una nueva convocatoria.",
       "cuantia": {
         "texto": "400 € por persona beneficiaria en tarjeta prepago personal; presupuesto de la convocatoria: 160.000.000 €.",
         "importe_eur": 400,
@@ -1550,30 +1550,30 @@
         }
       ],
       "requisitos_no_evaluables": [
-        "También pueden pedirlo quienes hayan solicitado asilo o protección temporal y las personas extranjeras extuteladas que estén tramitando su permiso de residencia",
+        "También podían pedirlo quienes hayan solicitado asilo o protección temporal y las personas extranjeras extuteladas que estén tramitando su permiso de residencia",
         "El extracto no dice si la concesión es por orden de llegada o por concurrencia: la resolución la dicta la Secretaría de Estado de Cultura en un máximo de seis meses desde la solicitud",
         "Las dos modalidades de ayuda del Bono son incompatibles entre sí y, una vez presentada la solicitud, no se puede cambiar la elegida"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-06-22",
         "fin": "2026-10-31",
         "verificado": true,
         "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-21271",
-        "nota": "Termina a las 23:59 (hora peninsular) del 31/10/2026. Solicitud solo por medios electrónicos."
+        "nota": "Convocatoria de 2026 cerrada el 31/10/2026 a las 23:59 (hora peninsular), según el extracto de la convocatoria. No consta prórroga ni una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": false
       },
       "siguiente_paso": {
-        "texto": "Pide el Bono en línea en bonoculturajoven.gob.es con identificación electrónica antes del 31/10/2026 a las 23:59.",
+        "texto": "El plazo de 2026 ha terminado (31/10/2026). Consulta bonoculturajoven.gob.es por si se anuncia una nueva convocatoria.",
         "url": "https://bonoculturajoven.gob.es/"
       },
-      "como_pedirla": "En línea en bonoculturajoven.gob.es con identificación electrónica (Cl@ve).",
+      "como_pedirla": "Se pedía en línea en bonoculturajoven.gob.es con identificación electrónica (Cl@ve).",
       "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-21271",
       "url_oficial": "https://bonoculturajoven.gob.es/",
       "bdns": "912379",
-      "revisar_antes_de": "2026-10-31",
+      "revisar_antes_de": "2027-06-01",
       "confianza": "alta"
     },
     {
@@ -1661,7 +1661,7 @@
       "como_pedirla": "A la mutua colaboradora con la Seguridad Social con la que tengas la cobertura de contingencias profesionales (o la entidad gestora).",
       "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
       "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta"
     },
     {
@@ -1675,7 +1675,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "area": "empleo",
       "id": "es-garantia-juvenil-inscripcion",
       "organismo": "SEPE y servicios públicos de empleo autonómicos (LABORA)",
@@ -3445,7 +3445,7 @@
       "url_oficial": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta",
       "informativa": false
     },
@@ -3735,7 +3735,7 @@
       "url_oficial": "https://sede.gva.es/en/detall-tramit?id_proc=1245",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta"
     },
     {
@@ -3745,7 +3745,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "id": "es-vc-ayuda-transporte-escolar-individual",
       "nombre": "Ayudas individuales de transporte escolar (Generalitat Valenciana)",
       "tipo": "oportunidad",
@@ -3818,7 +3818,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-02-01",
       "id": "es-vc-beca-exencion-tasas-universitarias",
       "nombre": "Beca de exención de tasas universitarias (Generalitat Valenciana)",
       "tipo": "oportunidad",
@@ -3878,7 +3878,7 @@
         "fin": "2026-03-09",
         "mes_habitual": 2,
         "verificado": false,
-        "nota": "Convocatoria del curso 2025-2026: solicitud del 10/02 al 09/03/2026, cerrada. Se abrió en febrero; orientativo para la próxima."
+        "nota": "Convocatoria del curso 2025-2026: solicitud del 10/02 al 09/03/2026, cerrada. Se abrió en febrero; orientativo para la próxima. La sede ya muestra la resolución de concesión de 27/07/2026 y el recurso de reposición cerrado (31/08/2026)."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -3903,7 +3903,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-05-01",
       "id": "es-vc-beca-finalizacion-estudios",
       "nombre": "Beca para finalizar estudios universitarios (máximo 24 créditos, Generalitat Valenciana)",
       "tipo": "oportunidad",
@@ -3962,7 +3962,7 @@
         "fin": "2026-06-15",
         "mes_habitual": 5,
         "verificado": false,
-        "nota": "Convocatoria del curso 2025-2026: solicitud del 15/05 al 15/06/2026, cerrada. Se abrió en mayo; orientativo."
+        "nota": "Convocatoria del curso 2025-2026: solicitud del 15/05 al 15/06/2026, cerrada. Se abrió en mayo; orientativo. La sede muestra la resolución de concesión de 25/09/2026 (DOGV 10462, 30/09/2026) y el plazo de recurso de reposición del 01/10 al 30/10/2026."
       },
       "compatibilidad": {
         "declarada_en_bases": false
@@ -3983,7 +3983,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2026-11-16",
       "id": "es-vc-beca-manuela-solis",
       "nombre": "Beca Manuela Solís (estudios universitarios, Generalitat Valenciana)",
       "tipo": "oportunidad",
@@ -4072,7 +4072,7 @@
       ],
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-07-15",
       "id": "es-vc-beca-uned-centros-asociados",
       "nombre": "Becas de grado en centros asociados de la UNED en la Comunitat Valenciana",
       "tipo": "oportunidad",
@@ -4422,7 +4422,7 @@
       "url_oficial": "https://sede.gva.es/en/detall-tramit?id_proc=206",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta"
     },
     {
@@ -4649,7 +4649,7 @@
       "solicita": "persona",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "id": "es-vc-dependencia-grado-pia",
       "area": "salud_cuidados",
       "informativa": true,
@@ -4702,7 +4702,7 @@
     {
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "area": "salud_cuidados",
       "informativa": true,
       "solicita": "persona",
@@ -4737,7 +4737,7 @@
         "tipo": "abierto_todo_el_ano",
         "verificado": true,
         "fuente": "https://sede.gva.es/en/detall-tramit?id_proc=376",
-        "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses (la ficha menciona también 3 meses por la Ley 9/2016); el silencio es desestimatorio. Si se reconoce, el grado cuenta desde la fecha de la solicitud."
+        "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses, reducido a 3 por la Ley 9/2016 (procedimiento de emergencia), según la ficha oficial (revisada el 27/10/2026); pasado el plazo, el silencio es desestimatorio. La ficha menciona también «45 días hábiles», pero en el párrafo sobre la reclamación previa, sin aclarar a qué se refiere. Si se reconoce, el grado cuenta desde la fecha de la solicitud."
       },
       "compatibilidad": {
         "declarada_en_bases": false
@@ -4771,7 +4771,7 @@
       "organismo": "LABORA Servicio Valenciano de Empleo y Formación",
       "ambito": "ES-VC",
       "informativa": true,
-      "resumen": "Subvención para autónomas embarazadas o en proceso de adopción que contratan a una persona desempleada para mantener la actividad durante la baja. El plazo de 2026 acaba el 20 de octubre.",
+      "resumen": "Subvención para autónomas embarazadas o en proceso de adopción que contratan a una persona desempleada para mantener la actividad durante la baja. La convocatoria de 2026 estuvo abierta del 13 al 20 de octubre de 2026 y ya está cerrada.",
       "cuantia": {
         "texto": "1.500 € por un contrato temporal a jornada completa de al menos 3 meses, o 3.500 € si dura al menos 6 meses. Se suman 500 € si se contrata a una mujer o a una persona con discapacidad. Los contratos de al menos 30 horas semanales cobran de forma proporcional. Crédito total de 100.000 €.",
         "importe_eur": 1500,
@@ -4786,11 +4786,12 @@
         "Presentar la solicitud después de la contratación y el alta en la Seguridad Social, nunca después del 20 de octubre de 2026 (apartado sexto)"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
+        "inicio": "2026-10-13",
         "fin": "2026-10-20",
         "verificado": true,
         "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
-        "nota": "El plazo se abre a las 10 h del día siguiente a la publicación del extracto en el DOGV; la página de LABORA lo da del 13 al 20 de octubre. La solicitud va después de la contratación."
+        "nota": "Convocatoria de 2026 cerrada el 20/10/2026 (apartado sexto de la resolución del 5/10/2026). La página de LABORA aún la muestra como abierta. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -4800,13 +4801,13 @@
         "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf"
       },
       "siguiente_paso": {
-        "texto": "Presenta la solicitud en la sede electrónica de la Generalitat con firma electrónica avanzada, antes del 20 de octubre.",
-        "url": "https://sede.gva.es/es/detall-tramit?id_proc=113116&id_caso=sollicitud"
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de LABORA para ver cuándo se abre la próxima.",
+        "url": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026"
       },
       "como_pedirla": "Solo por vía telemática en la sede electrónica de la Generalitat (sede.gva.es), con certificado reconocido de persona física.",
       "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
       "url_oficial": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026",
-      "revisar_antes_de": "2026-10-20",
+      "revisar_antes_de": "2027-09-01",
       "confianza": "alta"
     },
     {
@@ -4849,11 +4850,11 @@
         "No formar parte de grupos de investigación con financiación vigente de la Conselleria para grupos emergentes o consolidados (Anexo I, segundo)"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-09-28",
         "fin": "2026-10-27",
         "verificado": false,
-        "nota": "La resolución (DOGV 10459, 25/09/2026, apartado cuarto.a) fija veinte días hábiles desde el día siguiente a su publicación; la página oficial de la Conselleria indica del 28/09/2026 al 27/10/2026, y el cómputo coincide. Las fechas no están escritas en el texto de la resolución."
+        "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -4863,7 +4864,7 @@
         "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
       },
       "siguiente_paso": {
-        "texto": "Si crees encajar en una de las vías del art. 27, contacta ya con un centro valenciano que presente la solicitud: el plazo termina el 27/10/2026. Para dudas, escribe a politica_cientifica@gva.es.",
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la Conselleria para ver cuándo se abre la próxima. Para dudas, escribe a politica_cientifica@gva.es.",
         "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
       },
       "ayuda_humana": [
@@ -4874,7 +4875,7 @@
       "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-08-01",
       "confianza": "alta"
     },
     {
@@ -4919,12 +4920,12 @@
         "No formar parte de grupos con financiación vigente de la Conselleria para grupos emergentes o consolidados"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-09-28",
         "fin": "2026-10-27",
         "verificado": false,
         "fuente": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-        "nota": "20 días hábiles desde el día siguiente al 25/09/2026 (DOGV núm. 10459): del 28/09 al 27/10/2026 según la página de la Conselleria; el recuento de la resolución (con los festivos del 09/10 y 12/10) da la misma fecha. Solo la web, no el texto de la resolución, da las fechas exactas."
+        "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -4934,7 +4935,7 @@
         "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
       },
       "siguiente_paso": {
-        "texto": "El plazo termina el 27/10/2026: si ya tienes un grupo valenciano dispuesto a avalarte, pídele que su centro presente la solicitud en la sede electrónica (sede.gva.es, con firma digital). Si no, vigila la siguiente convocatoria.",
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la Conselleria para ver cuándo se abre la próxima.",
         "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
       },
       "ayuda_humana": [
@@ -4943,7 +4944,7 @@
       "como_pedirla": "La presenta el centro de investigación o universidad en la sede electrónica de la Generalitat (sede.gva.es) con firma digital, firmada por su representante y la persona investigadora principal.",
       "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
       "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-08-01",
       "confianza": "alta"
     },
     {
@@ -5054,12 +5055,12 @@
         "No formar parte de grupos con financiación vigente de la Conselleria para grupos emergentes o consolidados"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-09-28",
         "fin": "2026-10-27",
         "verificado": false,
         "fuente": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-        "nota": "20 días hábiles desde el día siguiente al 25/09/2026 (DOGV núm. 10459): del 28/09 al 27/10/2026 según la página de la Conselleria; el recuento de la resolución (con los festivos del 09/10 y 12/10) da la misma fecha."
+        "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -5069,7 +5070,7 @@
         "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
       },
       "siguiente_paso": {
-        "texto": "El plazo termina el 27/10/2026: si trabajas en un centro valenciano y tu doctorado tiene entre 5 y 12 años, habla ya con su servicio de investigación para que presente el proyecto en la sede electrónica (sede.gva.es).",
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página de la Conselleria para ver cuándo se abre la próxima.",
         "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
       },
       "ayuda_humana": [
@@ -5078,7 +5079,7 @@
       "como_pedirla": "La presenta el centro de investigación en la sede electrónica de la Generalitat (sede.gva.es) con firma digital.",
       "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
       "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-08-01",
       "confianza": "alta"
     },
     {
@@ -6092,14 +6093,14 @@
       "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9799",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-01-27",
       "confianza": "alta"
     },
     {
       "solicita": "persona",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "area": "familia",
       "id": "es-vc-titulo-familia-monoparental",
       "nombre": "Título de familia monoparental (alta o renovación) y carné",
@@ -6178,7 +6179,7 @@
       "solicita": "persona",
       "verificado_el": null,
       "leido_por_agente": "2026-10-14",
-      "revisar_antes_de": "2027-01-12",
+      "revisar_antes_de": "2027-01-27",
       "area": "familia",
       "id": "es-vc-titulo-familia-numerosa",
       "nombre": "Título de familia numerosa (alta o renovación) y carné",
@@ -6743,7 +6744,7 @@
       "organismo": "Ajuntament de València - Servicio de Emprendimiento",
       "ambito": "ES-VC",
       "informativa": false,
-      "resumen": "Ayuda de pago único para autónomos de València que han tenido o adoptado un hijo desde el 1 de enero de 2024. Pide 5 años de empadronamiento. Se concede por orden de presentación hasta agotar el crédito. El plazo de 2026 acaba el 27 de octubre.",
+      "resumen": "Ayuda de pago único para autónomos de València que han tenido o adoptado un hijo desde el 1 de enero de 2024. Pide 5 años de empadronamiento. Se concede por orden de presentación hasta agotar el crédito. El plazo de 2026 cerró el 27 de octubre.",
       "cuantia": {
         "texto": "1.200 € por cada nacimiento o adopción desde el 1 de enero de 2024, más 300 € por el segundo hijo, otros 300 € por el tercero, y así sucesivamente. Crédito total de 848.000 €. Pago único.",
         "importe_eur": 1200,
@@ -6790,12 +6791,12 @@
         "Quedan excluidos los autónomos que trabajan a través de una sociedad o comunidad de bienes, los autónomos colaboradores y quienes se den de alta en una mutualidad profesional (base 4.2). Si los dos progenitores son autónomos, cada uno puede pedirla (base 3.3)"
       ],
       "plazo": {
-        "tipo": "fechas",
+        "tipo": "cerrado",
         "inicio": "2026-10-08",
         "fin": "2026-10-27",
         "verificado": false,
         "mes_habitual": 10,
-        "nota": "20 días naturales desde el día siguiente a la publicación del extracto en el BOP (base 6.3). La página municipal da el BOP n.º 193 de 07/10/2026, es decir, del 08 al 27 de octubre; la ficha del trámite aún marcaba la publicación como pendiente."
+        "nota": "Convocatoria de 2026 cerrada el 27/10/2026 (20 días naturales desde el día siguiente a la publicación del extracto en el BOP n.º 193 de 07/10/2026, base 6.3), según la página del Ajuntament de València. No consta una nueva convocatoria."
       },
       "compatibilidad": {
         "declarada_en_bases": true,
@@ -6805,13 +6806,13 @@
         "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231"
       },
       "siguiente_paso": {
-        "texto": "Presenta la solicitud en la sede electrónica del Ajuntament antes del 27 de octubre, con firma electrónica avanzada.",
+        "texto": "La convocatoria de 2026 ha cerrado. Consulta la página del Ajuntament de València para ver cuándo se abre la próxima.",
         "url": "https://sede.valencia.es/sede/registro/procedimiento/AE.IE.175?lang=1"
       },
       "como_pedirla": "Solo por vía telemática en la sede electrónica del Ajuntament de València («Iniciar trámite»), con firma electrónica avanzada.",
       "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231",
       "url_oficial": "https://www.valencia.es/cas/campañas-municipales/-/content/subvencion-autonomos-nacimiento-adopcion-primeros-pasos",
-      "revisar_antes_de": "2026-10-27",
+      "revisar_antes_de": "2027-09-01",
       "confianza": "alta"
     },
     {

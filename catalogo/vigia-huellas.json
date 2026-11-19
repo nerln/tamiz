@@ -1,12 +1,12 @@
 {
   "https://bonoculturajoven.gob.es/": {
-    "sha256": "ec2cacedc6e530312a8c0a377e3088c1f71d0ec2d8d582fbb50331757792302e",
-    "sellado_el": "2026-10-15",
+    "sha256": "cdd2e399dcbe460e16c53cbbfa89481d5f247b9423a95bd262111ebdfbe958ae",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1": {
-    "sha256": "c58f46b84d1291dac0b140d00a573b597e43f80a07d74365844654accf0924c5",
-    "sellado_el": "2026-10-15",
+    "sha256": "7426eb4e5c33ae4db3f93b0bd08a47161d9677e888fedd7a133e71e97a744ba3",
+    "sellado_el": "2026-11-02",
     "inestable": false
   },
   "https://ceice.gva.es/va/web/ciencia/convocatories_2027": {
@@ -21,27 +21,27 @@
   },
   "https://dogv.gva.es/datos/2026/08/21/pdf/2026_27284_es.pdf": {
     "sha256": "b2c8c93ad731ec22cd0023014d513dc66f10299e8d992647bac112ea98ca52dc",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-20",
     "inestable": false
   },
   "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf": {
     "sha256": "0eedd94e9892626a8862fe1b6928ca84f284fb3134915800f997d055e8ec4933",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-11-02",
     "inestable": false
   },
   "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf": {
     "sha256": "867ff5067885a52bae9be1cd986e954cb9d056b2b0f94176c57938fde2b20d38",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-26",
     "inestable": false
   },
   "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/bono-lloguer-jove-2026": {
-    "sha256": "4e9d0d6c1ae99e5d69cdbd9bac46f1f1ddf5fdea652ab1976192e72dc35e4cb2",
-    "sellado_el": "2026-10-15",
+    "sha256": "972a88af15792140991c24f1e238024850ccb4048c0496a856afb6baa62e6550",
+    "sellado_el": "2026-10-20",
     "inestable": false
   },
   "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/bono-lloguer-jove-2026/bases-i-convocatoria": {
-    "sha256": "2bc31a80e0881f31af816861e8e31cb61632b5276f1ca420353f4d6638af41a1",
-    "sellado_el": "2026-10-15",
+    "sha256": "a87cce3bec3cca1c1192d5bfb39f485903a512a1faca8a5c7e42e8e633a7bb04",
+    "sellado_el": "2026-10-20",
     "inestable": false
   },
   "https://innoavi.es/es/promocion-del-talento-agentes-de-innovacion-incorporacion-de-tecnologos-en-empresas-y-doctorandos-empresariales-2026/": {
@@ -55,8 +55,8 @@
     "inestable": false
   },
   "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026": {
-    "sha256": "76bd818a8992e08720521139e7f927557cfbeeee00653e1d1bfd9e0e244e0148",
-    "sellado_el": "2026-10-15",
+    "sha256": "cb6081a4593fb52498a69aefffe464db7880b4805fb5d3ff9e6c1d242238ed99",
+    "sellado_el": "2026-10-26",
     "inestable": false
   },
   "https://labora.gva.es/es/ciutadania/busque-ocupacio/com-inscriuret/inscrpicio": {
@@ -71,7 +71,7 @@
   },
   "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2026/calendario-anual/abril/8-abril-hasta-30-junio.html": {
     "sha256": "53685892c962e2c4f45e114df02338884d0caf8271af3fd4acc18d2bdda21a3d",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-29",
     "inestable": false
   },
   "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias.html": {
@@ -125,73 +125,73 @@
     "inestable": false
   },
   "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual.html": {
-    "sha256": "3a19c746e14821d3840dfc3f1f5f59e9d5656a6a181bc24c1513624922a93f7c",
-    "sellado_el": "2026-10-15",
+    "sha256": "8fc2d652c478c1e8db3f8b41fdfe86ecdae70c0f2abc0fca0df4c73e5b28da05",
+    "sellado_el": "2026-10-29",
     "inestable": false
   },
   "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/arrendamiento-vivienda-distinto-municipio.html": {
-    "sha256": "d1d7f5c74918c156f0dec22d070f06c1786d722451e71d3c0932b42b9e85fbce",
-    "sellado_el": "2026-10-15",
+    "sha256": "29eee554856000b81da95fce257f64d8dc8272482c12282f84d0fc8618dceb59",
+    "sellado_el": "2026-10-29",
     "inestable": false
   },
   "https://sede.gva.es/detall-tramit?id_proc=G110949": {
-    "sha256": "f2d0579deaac7f5934f615b1b74ab32cd2bd0b17a57272cfbac2dc553f1438f0",
-    "sellado_el": "2026-10-15",
+    "sha256": "a59bc293f839873f2221ceb72156d060eb463a53f34e871945ca7cefb7236a86",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/detall-tramit?id_proc=G112223": {
-    "sha256": "d4de476abde32112d3c55894bf39e02a16d731ee45a1ec958348fd45fdc410cc",
-    "sellado_el": "2026-10-15",
+    "sha256": "e446219acb3b2cfee227f1b9e1d12009ce06bb17430b8589e579a055e1f8c319",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/detall-tramit?id_proc=G265": {
-    "sha256": "b88a1714c2b02a5828a7875074128de5a4f659e6fbca0133a7ac0024caf3797b",
-    "sellado_el": "2026-10-15",
+    "sha256": "63bbc6b98ae2895f133a24336f0569fbdb59666f3a21759860f61b04ca8937ed",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/detall-tramit?id_proc=G95885": {
-    "sha256": "f7251e55d0835a9b3e7fb67c709a1bf50e0a436b31a0b0f1c6861a49f457f3a1",
-    "sellado_el": "2026-10-15",
+    "sha256": "6b6894647ae90af212b4cbf7f1ef0a890ea077a28088e36dec5648b387b6c78d",
+    "sellado_el": "2026-11-02",
     "inestable": false
   },
   "https://sede.gva.es/en/detall-tramit?id_proc=1245": {
-    "sha256": "406468fbd77d3333f4857e16ccaba2fc53d32bd87a16efca1153c7f56e5d9e4e",
-    "sellado_el": "2026-10-15",
+    "sha256": "cea875de3cd97bafe09c48e8ed4a9d0a5fa6fbcf25fee9eacb13d2c7f5178a1c",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/en/detall-tramit?id_proc=17032": {
-    "sha256": "cb61283461ecd205ade205903b3ae2f7bf55e245e78fb1d89b063374f8b97a91",
-    "sellado_el": "2026-10-15",
+    "sha256": "29755a7a35fad9758cbeeb921a2ae5d63ba57c2542b57d40a5a2beb060d386ed",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/en/detall-tramit?id_proc=206": {
-    "sha256": "22cc6986f7996d144e82479c8f21a9dae4890f72a2f15c67cf2cabd49ef2be33",
-    "sellado_el": "2026-10-15",
+    "sha256": "a2ee6d62138e57ee40f15fc9291c544b9dc3f261f1e696410f5bb5a1dc5ec1f0",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/en/detall-tramit?id_proc=376": {
-    "sha256": "e390781a2f109ea24fa919fa3212def5f994b0e2ccecd8117ff37a5a30576b20",
-    "sellado_el": "2026-10-15",
+    "sha256": "6040539e685972f51b562cab624f651b3a7395d1b67f3b5e926d57bda92be762",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/en/detall-tramit?id_proc=377": {
-    "sha256": "74c13280cc690a651ac05372504271dd4f0f4b4010eae6191c8fba8ba2df7259",
-    "sellado_el": "2026-10-15",
+    "sha256": "58dd6a98b34e855e54df1666717c342d4f87427a72fa586e8a0c882bfab0d69b",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/es/detall-tramit?id_proc=22896": {
-    "sha256": "dbb56bdb2999c0cd8c3499e2e07253d42c1ad1105149639f46eec7fc473280b3",
-    "sellado_el": "2026-10-15",
+    "sha256": "57483f6d2bea67740dc750aa1350487f938d4c87359677a0bc44835230ae9ead",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/es/detall-tramit?id_proc=G1244": {
-    "sha256": "88a0e9c68cb08894b2ffaa1a5263d14be3c2bcd9937fc2948743e181e529bae7",
-    "sellado_el": "2026-10-15",
+    "sha256": "d6db2606a346a04d95f58a157331377ce10909b3232af8907d0691439e2623d9",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.gva.es/es/detall-tramit?id_proc=G3256": {
-    "sha256": "4aab3c4d541053abcc1d09813f86f19b18c0e67058c267427e10c26f56f56c79",
-    "sellado_el": "2026-10-15",
+    "sha256": "005ce4e03c154b10c564b703680decc769eda06b8b483dd2b4debf499c23740c",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.mjusticia.gob.es/es/tramites/nacionalidad-espanola": {
@@ -200,8 +200,8 @@
     "inestable": false
   },
   "https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificadoregistro_ciudadanoue.php": {
-    "sha256": "31f448742006db806b444c4cc47ad9d186519a71d1ec589180bc10c4536498d4",
-    "sellado_el": "2026-10-15",
+    "sha256": "03fd72b7fc88ea5c29b2e3bd79e1158060817e261dca50cea07837b86bea62f9",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010209190": {
@@ -216,7 +216,7 @@
   },
   "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231": {
     "sha256": "bfccab92e704208f4148f9a2cc1566e489c6cee7aeb2188e01b49d5a5e0605bd",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-29",
     "inestable": false
   },
   "https://sede.valencia.es/sede/registro/procedimiento/AE.IE.245?lang=1": {
@@ -245,8 +245,8 @@
     "inestable": false
   },
   "https://sede.valencia.es/sede/registro/procedimiento/HA.TA.15?lang=1": {
-    "sha256": "745896f55f9de03afaf514690c50833d788a2e777f2aef645637e13743d1e7ec",
-    "sellado_el": "2026-10-15",
+    "sha256": "213d4e4f633a1a687a93564b00100887abf12ca5cd08b8f3da91a56890fbb4e9",
+    "sellado_el": "2026-10-29",
     "inestable": false
   },
   "https://sede.valencia.es/sede/registro/procedimiento/HA.VE.20?lang=1": {
@@ -255,8 +255,8 @@
     "inestable": false
   },
   "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1": {
-    "sha256": "0150d1c285a14e1b344e74a9d6497b666eb46db41aa155c7a29ff6269ff46cde",
-    "sellado_el": "2026-10-15",
+    "sha256": "d245927159d19cc394f5bd0e571e0c89f6adc05b037c066402677d02b7fd321a",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://universidades.sede.gob.es/": {
@@ -270,63 +270,63 @@
     "inestable": false
   },
   "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-formacion-doctores-doctoras-empresas-otras-20": {
-    "sha256": "7e679ae85b7a13c7cefd533cb78200efdf3a902c9cf4735dbd40b51ffc0736b6",
-    "sellado_el": "2026-10-15",
+    "sha256": "7b3a12c78fbf9a3cfa71cc1d2b5db47c0177e472052de98e0289fc64975c0c1a",
+    "sellado_el": "2026-10-30",
     "inestable": false
   },
   "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-juan-cierva-2026": {
-    "sha256": "36c789db535e956f0865371c0d81d97f3b900d047be26c83e1477a4da28eb889",
-    "sellado_el": "2026-10-15",
+    "sha256": "c84315725f513f7d339d8e651bffc563fc640b6ded9419ff8e90260740a24ee9",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-ramon-cajal-ryc-2026": {
-    "sha256": "9d5867090fee2a7096b55d539bc443424e6890d14986bf96600f4f2612d15673",
-    "sellado_el": "2026-10-15",
+    "sha256": "c8c2f9034bfb507f5c824e88c9e7ed212584e1f599a8962ecc58579be707c6d7",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-torres-quevedo-ptq-2026": {
-    "sha256": "180f31050f082a896d51582b68344d08ec7427a6ac8851bb0d1c6e453d0ecd66",
-    "sellado_el": "2026-10-15",
+    "sha256": "d9d019159921de31adb6d1eb216a742df6d0623a2ed237a9c8c7c15bda950bff",
+    "sellado_el": "2026-10-30",
     "inestable": false
   },
   "https://www.aei.gob.es/convocatorias/buscador-convocatorias/proyectos-generacion-conocimiento-actuaciones-formacion-9": {
-    "sha256": "e80c17100762acc3630f21face3e6e75f0cd3a7df0d277ddbf88fd19d4495041",
-    "sellado_el": "2026-10-15",
+    "sha256": "0adbc8335780a259ab1565322796379580b7e83e2e39cd956198513631608de1",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/en/announcements/announcements-finder/ayudas-formacion-profesorado-universitario-fpu-2026": {
-    "sha256": "351bbb78ebb227f829d328276e78773d863f5fa7f574b76cef0930ca578b2dee",
-    "sellado_el": "2026-10-15",
+    "sha256": "b3280547d93edcf4b8e389b47619ef3e2ae19acb80a4c1a9b5ec90365d6d3146",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/Convocatoria%20JDC%202026_firmada.pdf": {
     "sha256": "3e21e240c9cffc687ee23763428a83472a9425dc21bb2fd7bff75b5fc94bd86c",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/Resoluci%C3%B3n%20convocatoria%20PTQ%202026_firmada_0.pdf": {
     "sha256": "b7b1afe3105329e06eaddf295c3dc27cc32b6488b9162c8bf7af35070ee3ba9f",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-30",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/convocatoria%20FPU%202026_firmada.pdf": {
     "sha256": "c3e8df5279c3445cfbe2869a627bb74faf86d757a0f139f63ca46bbf7ece8fec",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/file/2026-09/Resoluci%C3%B3n%20convocatoria%20DIN%202026_fda.pdf": {
     "sha256": "365999384007f107b4a3b6a858144a480e4999096e806fd9baed1cab1bc602ae",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-30",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/file/2026-09/convocatoria%20RYC%202026_.pdf": {
     "sha256": "143e171e28287c681dafc2605049859ca7e45cd2fbde92a273d0a7ea546aabcf",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.aei.gob.es/sites/default/files/convocatory_info/file/2026-10/Convocatoria_ProyectosGeneraci%C3%B3nConocimiento_Predoc_2026_fda.pdf": {
     "sha256": "28f1528804031f2fe4ac6fad5929cd50e3e2a4eb9a41d892297d2569102d0118",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763": {
@@ -335,13 +335,13 @@
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990": {
-    "sha256": "6f607da24e3ba94f60da15be690c46d078b08af814d2d75be608a84b6efb2778",
-    "sellado_el": "2026-10-15",
+    "sha256": "0f2fd0b6b0269e388a0a6641d3b47a0c1b9985a96e2817788df6a8d7b82205fd",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724": {
-    "sha256": "34b5d21360a65beec2affe7213ce2762845c5771577e7675d2d612c2d3dfc881",
-    "sellado_el": "2026-10-15",
+    "sha256": "c512cac73b54737bd45eadd48859afe15e461ed86dd678698fa85fe24aa37b2d",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047": {
@@ -350,8 +350,8 @@
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007": {
-    "sha256": "7f20c1f777a9479bcb0f66323a165bdbd58e080ac6564ea3dc12ff94fff39bdd",
-    "sellado_el": "2026-10-15",
+    "sha256": "89e55515daa4f328bec1950c2da2e7e463fbe2e700f68a3636310d02c7bb1a5e",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045": {
@@ -370,33 +370,33 @@
     "inestable": false
   },
   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9799": {
-    "sha256": "203735f932cda50362ab4a391413d3738cb040d41e15a0a33c30c54d2475d141",
-    "sellado_el": "2026-10-15",
+    "sha256": "2d590a980bfa9617c711947bf96ac2f7823097706cf7a3601f31a8685538ae93",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-21271": {
     "sha256": "f08f9966a2d1f123102d56ff321d8b65b1bdc928636b640bf1678739f6c2d168",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-31",
     "inestable": false
   },
   "https://www.ciencia.gob.es/Convocatorias/2026/MovilidadFPU2026.html": {
-    "sha256": "70ece81fed6fe838963a234a2fc4493ff31c8104ef8467c33e0e142534580230",
-    "sellado_el": "2026-10-15",
+    "sha256": "e4ec8d6f9af1c6ec8d6b7185f913a49aea9edfc38448eeeae7df394e74372de6",
+    "sellado_el": "2026-10-28",
     "inestable": false
   },
   "https://www.ciencia.gob.es/dam/jcr:13a7493e-be01-4992-90a4-0ea8bc4e8da6/Resolucion%20convocatoria%20ayudas%20complementarias.pdf": {
     "sha256": "8141eaecd43e6e7c05ffeafc73ed52ea54a33fbeb2a03e6a2925de41187a2ca2",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-28",
     "inestable": false
   },
   "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/canjes-de-permisos-extranjeros/canje-de-permisos-de-otros-paises": {
-    "sha256": "18cb533aec65d9ec0dd02ee675e181b2f2a10c517bf94f3da8e24709f688cc42",
-    "sellado_el": "2026-10-15",
+    "sha256": "49b1c62aee5e5f912eafb769f70310ba5beeb5cfcda3aae58d6140fb25478c76",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/index.html": {
     "sha256": "465d230898e3b9090c8105e6c2a444bc180e9b545465fe75c050ce9572871897",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://www.isciii.es/documents/d/guest/report_aes_2026?download=true": {
@@ -420,34 +420,39 @@
     "inestable": false
   },
   "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes": {
-    "sha256": "0324448972508cf5aef0747718c7ed2d07a166047e52f371f3fc7221d76bd5fe",
-    "sellado_el": "2026-10-15",
+    "sha256": "d15a9da7785b7de471b107aac376e523ca83808d78416c1e28c75a31e3003ec8",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7": {
     "sha256": "711041344be239f17baae121e98e5fbf7666a4e0fbf0e3413456db29ae3343ad",
-    "sellado_el": "2026-10-15",
+    "sellado_el": "2026-10-23",
     "inestable": false
   },
   "https://www.sepe.es/HomeSepe/encontrar-trabajo/Garantia-Juvenil.html": {
-    "sha256": "9cd956385efa7ee592b1961c43cfdb97e4d102ca84930f2ff1d633327d8c3e6b",
-    "sellado_el": "2026-10-15",
+    "sha256": "5f545bdf31530e96c145f4d478be05a11d1aeca0d4122004a4da0683303ec00a",
+    "sellado_el": "2026-10-27",
     "inestable": false
   },
   "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html": {
-    "sha256": "3b022269385cfc942339cbe8a691de450297215d2a3386d49b3472c774ab73d4",
-    "sellado_el": "2026-10-15",
+    "sha256": "ddc43df662a7e8e7a194e65fa00ba5c16554cfa0200b327a5149e4e10e806cf4",
+    "sellado_el": "2026-10-21",
     "inestable": false
   },
   "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-cotizaciones-insuficientes-he-trabajado-menos-de-un-anyo.html": {
-    "sha256": "d8df9a0a41d0ef5b478e2dc3d2949b989c3abe260a8b0301191ad4cfe29e8079",
-    "sellado_el": "2026-10-15",
+    "sha256": "49245d1586463957ea3e7efa9b696e6c8b5dc99b389b6c983fc7cb5120ffd0af",
+    "sellado_el": "2026-10-21",
     "inestable": false
   },
   "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-de-emigrante-retornado.html": {
-    "sha256": "b765d61a7e52766cccfb3ee24d847e52a22c119395d2cdf0f135ea1c59415411",
-    "sellado_el": "2026-10-15",
+    "sha256": "74faff34b6e9146f35fb1a01370f76c9eff7c0611f433579ebf0b7576af3848e",
+    "sellado_el": "2026-10-21",
     "inestable": false
+  },
+  "https://www.valencia.es/cas/campañas-municipales/-/content/subvencion-autonomos-nacimiento-adopcion-primeros-pasos": {
+    "sha256": "8333f433fd992f8ad2f2c0813cf7a0da74dd5504cfb0bcd6bb846e470335751c",
+    "sellado_el": "2026-10-29",
+    "inestable": true
   },
   "https://www.valencia.es/es/-/emprende-y-concilia": {
     "sha256": "dfd2f57aca21326b49737a04a6bb41c411370d3dd693bf04a7a33fb78089ec16",
@@ -455,8 +460,8 @@
     "inestable": true
   },
   "https://youth.europa.eu/discovereu_es": {
-    "sha256": "7ef55b0b92ca7ca26e43cd7d4009323aaa6994284f5d4f5aa196814867bd25cd",
-    "sellado_el": "2026-10-15",
+    "sha256": "17623df429c992c69ae94162e1de38874efc630ed3d59f4509aa02cde6a32b4a",
+    "sellado_el": "2026-10-26",
     "inestable": false
   }
 }
