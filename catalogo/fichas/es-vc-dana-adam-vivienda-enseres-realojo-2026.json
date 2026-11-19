@@ -1,0 +1,65 @@
+{
+  "id": "es-vc-dana-adam-vivienda-enseres-realojo-2026",
+  "nombre": "Ayuda por la dana Adam: enseres, vivienda y alquiler por realojo",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "area": "vivienda",
+  "concesion": "orden_de_llegada",
+  "solicita": "persona",
+  "organismo": "Generalitat Valenciana: Vicepresidencia Primera y Conselleria de Vivienda, Empleo, Juventud e Igualdad",
+  "ambito": "ES-VC",
+  "resumen": "Ayuda directa de hasta 6.000 € si la dana Adam dañó tus enseres y bienes de primera necesidad en tu vivienda habitual, y de hasta 800 € al mes (12 meses como máximo) si tuviste que alquilar otra vivienda. Se pide en la sede de la Generalitat hasta el 1 de febrero de 2027.",
+  "cuantia": {
+    "texto": "Hasta 6.000 € por vivienda habitual dañada (3.000 € si no era la habitual). Realojo: hasta 800 € al mes, con un máximo de 12 mensualidades y sin pasar la renta pagada.",
+    "importe_eur": 6000,
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.region",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Vivir en la Comunitat Valenciana, en uno de los municipios del anexo",
+      "cita": "Art. segunda Decreto 169/2026",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo se mira la comunidad. El municipio de la vivienda dañada tiene que estar en la lista del decreto, y eso no se puede comprobar aquí."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que la vivienda, los enseres o el alquiler estén en uno de los 27 municipios del anexo (La Safor y La Marina Alta). El decreto permite cambiar la lista por resolución.",
+    "Haber sufrido daños materiales en bienes de tu titularidad o como arrendatario o arrendataria por la dana Adam.",
+    "Para el realojo: la vivienda habitual no es habitable, y nadie de tu hogar tiene otra vivienda adecuada salvo que esté a más de 30 km de la vivienda dañada.",
+    "No estar incurso en las prohibiciones del artículo 13 de la Ley 38/2003 (con excepciones en emergencias)."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-11-02",
+    "fin": "2027-02-01",
+    "verificado": true,
+    "fuente": "https://dogv.gva.es/datos/consolidacion/2026/2026_33008_20261022_es.pdf",
+    "nota": "Las solicitudes se pueden presentar desde el 2/11/2026 a las 9:00 hasta el 1/02/2027 a las 23:59. El plazo puede ampliarse por resolución. Resolución en 3 meses; si no hay respuesta, se entiende denegada."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "compatible_con": [],
+    "incompatible_con": [],
+    "texto": "Es compatible con otras ayudas e indemnizaciones, siempre que no se paguen dos veces los mismos gastos y no se supere el daño real.",
+    "fuente": "https://dogv.gva.es/datos/consolidacion/2026/2026_33008_20261022_es.pdf"
+  },
+  "siguiente_paso": {
+    "texto": "Presenta la solicitud en la sede electrónica de la Generalitat antes del 1 de febrero de 2027, con la declaración responsable y el número de expediente del Consorcio de Compensación de Seguros.",
+    "url": "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/ajudes-convocatories-2026/ajuda-lloguer-per-reallotjament-a-causa-de-la-dana-adam-18-19-octubre-2026"
+  },
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "como_pedirla": "Electrónicamente en la sede de la Generalitat, o en las oficinas de asistencia en materia de registros de los ayuntamientos del anexo.",
+  "fuente": "https://dogv.gva.es/datos/consolidacion/2026/2026_33008_20261022_es.pdf",
+  "url_oficial": "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/ajudes-convocatories-2026/ajuda-lloguer-per-reallotjament-a-causa-de-la-dana-adam-18-19-octubre-2026",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-02-01",
+  "confianza": "alta"
+}

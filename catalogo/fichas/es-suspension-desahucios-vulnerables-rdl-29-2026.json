@@ -1,0 +1,53 @@
+{
+  "id": "es-suspension-desahucios-vulnerables-rdl-29-2026",
+  "nombre": "Suspensión de desahucios de personas vulnerables sin alternativa de vivienda (RDL 29/2026)",
+  "tipo": "derecho",
+  "subtipo": "tramite_ventaja",
+  "area": "vivienda",
+  "informativa": true,
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Juzgado que tramita el procedimiento (órgano judicial)",
+  "ambito": "ES",
+  "resumen": "Si te van a desahuciar de tu vivienda habitual, eres vulnerable y no tienes alternativa, el juez puede suspender el desahucio, también con sentencia, mientras no te hayan desalojado. Si reclama una entidad que compra inmuebles o hipotecas impagadas muy por debajo de su valor, debe suspenderlo. En los demás casos pide antes un informe a la administración.",
+  "cuantia": {
+    "texto": "No es una ayuda de dinero: suspende el desalojo mientras se cumplen las condiciones. La suspensión se revisa cada 12 meses y dura como máximo 3 años.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "Estar demandada en un proceso de desahucio (alquiler, precario u ocupación) o en su ejecución.",
+    "Ser vulnerable: lo acreditan los servicios sociales o los criterios del artículo 441.7 de la LEC.",
+    "No tener otra vivienda ni alternativa habitacional adecuada.",
+    "Si quien reclama es una entidad que se dedica a comprar inmuebles o hipotecas impagadas por un precio claramente inferior a su valor, el juez suspende el proceso (art. 2.1).",
+    "Con los demás demandantes (art. 2.2), el juez pide un informe a la administración y suspende el proceso si no hay respuesta o no hay alternativa de vivienda. No lo suspende si pesa más la vulnerabilidad de quien reclama, ni cuando quien reclama es una persona física con dos viviendas o menos.",
+    "La suspensión se revisa cada 12 meses y dura como máximo 3 años (art. 2.2)."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+    "nota": "Vigente desde el 08/10/2026. El régimen dura hasta el 31/12/2030. La disposición transitoria segunda permite pedirlo también en ejecuciones en curso donde todavía no se ha hecho el lanzamiento."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "compatible_con": [],
+    "incompatible_con": [],
+    "texto": "La suspensión no quita la obligación de seguir pagando la renta. La compensación al propietario la paga la administración de vivienda.",
+    "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+  },
+  "siguiente_paso": {
+    "texto": "Antes del juicio, pide asistencia jurídica gratuita y acude a los servicios sociales para el informe de vulnerabilidad. Ese informe es la prueba que llevas al juzgado.",
+    "url": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "Se alega en el juzgado que lleva el proceso, con el informe de servicios sociales.",
+  "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+  "url_oficial": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "confianza": "alta"
+}

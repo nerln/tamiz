@@ -3,7 +3,7 @@
   "concesion": "concurrencia_competitiva",
   "area": "investigacion",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vc-grisolia-2027",
   "nombre": "Santiago Grisolía — contratos predoctorales para titulados de fuera de la UE (convocatoria 2027)",
   "subtipo": "formacion_remunerada",
@@ -57,7 +57,7 @@
     "fin": "2026-09-25",
     "verificado": true,
     "fuente": "https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf",
-    "nota": "Convocatoria 2027 cerrada: la solicitud de quien dirige la tesis se presentaba del 07/09 al 25/09/2026 (Anexo III, apartado tercero.1). Cada año se convoca por esas fechas, pero no se ha leído una edición anterior."
+    "nota": "Convocatoria 2027 cerrada: la solicitud de quien dirige la tesis se presentaba del 07/09 al 25/09/2026 (Anexo III, apartado tercero.1). La próxima convocatoria no está anunciada."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -77,6 +77,6 @@
   "fuente": "https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf",
   "url_oficial": "https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf",
   "bdns": "920701",
-  "revisar_antes_de": "2027-01-12",
+  "revisar_antes_de": "2027-09-01",
   "confianza": "alta"
 }

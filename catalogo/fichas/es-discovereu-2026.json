@@ -5,7 +5,7 @@
     "servicios-sociales-valencia"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-26",
+  "leido_por_agente": "2026-11-19",
   "id": "es-discovereu-2026",
   "nombre": "DiscoverEU: pase de viaje en tren por Europa para jóvenes de 18 años (convocatoria de otoño 2026)",
   "tipo": "oportunidad",
@@ -15,7 +15,7 @@
   "ambito": "EU",
   "resumen": "Bono de viaje en transporte sostenible, sobre todo tren, y tarjeta de descuentos, para jóvenes nacidos en 2008. Quien resulte seleccionado viaja hasta 7 días y como máximo un mes entre el 01/03/2027 y el 31/05/2028. Se pidió hasta el 15 de octubre de 2026; la próxima ronda será en primavera de 2027.",
   "cuantia": {
-    "texto": "Bono de viaje en transporte sostenible (otros medios solo en casos concretos, por ejemplo islas o zonas remotas) y tarjeta DiscoverEU con descuentos en alojamiento, cultura, deporte y transporte local. La página no indica un importe.",
+    "texto": "Bono de viaje en transporte sostenible (otros medios solo en casos concretos, por ejemplo islas o zonas remotas) y tarjeta DiscoverEU con descuentos en alojamiento, cultura, deporte y transporte local. La página no indica un importe. Periodo de viaje: hasta 7 días dentro de un periodo de un mes, entre el 01/03/2027 y el 31/05/2028.",
     "periodicidad": "unica"
   },
   "requisitos": [
@@ -96,7 +96,7 @@
     "fin": "2026-10-15",
     "verificado": true,
     "fuente": "https://youth.europa.eu/discovereu_es",
-    "nota": "Se pidió hasta el 15/10/2026 a las 12:00, hora de Bruselas. Cerrada; la próxima ronda será en primavera de 2027, para nacidos entre el 01/07/2008 y el 30/06/2009, con fechas aún sin publicar."
+    "nota": "Cerrada el 15/10/2026 a las 12:00 (hora de Bruselas). No hay fechas publicadas para la siguiente ronda; la de primavera de 2026 fue del 08 al 22/04/2026."
   },
   "compatibilidad": {
     "declarada_en_bases": false

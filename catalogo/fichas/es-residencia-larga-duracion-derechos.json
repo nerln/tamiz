@@ -5,8 +5,8 @@
   "solicita": "persona",
   "ambito": "ES",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "confianza": "alta",
   "area": "extranjeria",
   "id": "es-residencia-larga-duracion-derechos",
@@ -14,7 +14,7 @@
   "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones - Oficinas de Extranjería",
   "resumen": "Residencia indefinida, con permiso para trabajar en las mismas condiciones que las personas españolas. Se pide, en general, tras 5 años de residencia legal y continuada. La de larga duración-UE exige además recursos fijos y seguro de enfermedad y permite pedir residencia en otros países de la UE. Hay supuestos sin los 5 años (jubilados, refugiados, nacidos en España y otros).",
   "cuantia": {
-    "texto": "Sin importe de ayuda. Residencia indefinida; la tarjeta se renueva cada cierto tiempo. La tasa es el modelo 790 código 052, epígrafe 2.6; su importe no está comprobado aquí.",
+    "texto": "Sin importe de ayuda. Residencia indefinida; la tarjeta se renueva cada cierto tiempo. Tasa: modelo 790 código 052, epígrafe 2.6, 21,87 € (Orden PJC/617/2025). TIE de larga duración: 21,87 €.",
     "periodicidad": "no_monetaria"
   },
   "requisitos": [

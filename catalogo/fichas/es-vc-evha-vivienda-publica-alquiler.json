@@ -1,0 +1,76 @@
+{
+  "id": "es-vc-evha-vivienda-publica-alquiler",
+  "nombre": "Registro de demandantes de vivienda pública de alquiler (EVHA)",
+  "tipo": "derecho",
+  "subtipo": "tramite_ventaja",
+  "area": "vivienda",
+  "concesion": "no_aplica",
+  "solicita": "persona",
+  "organismo": "Generalitat Valenciana (EVHA, Conselleria de Vivienda)",
+  "ambito": "ES-VC",
+  "resumen": "Inscripción en el registro de solicitantes de vivienda pública de alquiler de la Generalitat. Permite optar a esas viviendas, pero la inscripción no garantiza una adjudicación. La inscripción vale 2 años.",
+  "cuantia": {
+    "texto": "Sin importe: es una inscripción para optar a una vivienda pública de alquiler.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.region",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Vivir en la Comunitat Valenciana",
+      "cita": "Decreto 106/2021 (EVHA)"
+    },
+    {
+      "campo": "calc.ingresos_hogar",
+      "op": "<=",
+      "valor": 37800,
+      "texto": "Tener ingresos de hasta 4,5 veces el IPREM",
+      "cita": "EVHA: solicitantes (bases imponibles general y del ahorro)",
+      "no_concluyente": [
+        "cumple",
+        "no_cumple"
+      ],
+      "aclaracion": "La web de EVha dice «4,5 veces el IPREM», sin la cifra en euros. Con el IPREM de 2026 son 32.400 € al año si se cuenta en 12 pagas o 37.800 € en 14: pregunta a EVha cuál aplica. Se mide la base imponible del último año, que es menor que el bruto."
+    },
+    {
+      "campo": "vivienda.regimen",
+      "op": "not_in",
+      "valor": [
+        "propiedad",
+        "hipoteca"
+      ],
+      "texto": "No tener en propiedad una vivienda",
+      "cita": "EVHA: necesidad de vivienda (art. 13 Decreto 106/2021)"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Tener necesidad de vivienda según el artículo 13 del Decreto 106/2021.",
+    "Tener ingresos netos mensuales suficientes para pagar la renta (artículo 41 del Decreto 106/2021).",
+    "La inscripción no garantiza la adjudicación: la baremación depende de tu situación.",
+    "Cumplir los demás requisitos personales del artículo 13 del Decreto 106/2021, incluida la situación administrativa (residencia legal): aquí no se miden."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.evha.es/portal/castellano/solicitantes.php",
+    "nota": "Se puede pedir todo el año. La inscripción tiene una vigencia de 2 años."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide la inscripción en el registro telemático de la Generalitat, con certificado digital o Cl@ve.",
+    "url": "https://www.evha.es/portal/castellano/solicitantes.php"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "Registro telemático de la Generalitat (certificado digital o Cl@ve).",
+  "fuente": "https://www.evha.es/portal/castellano/solicitantes.php",
+  "url_oficial": "https://www.evha.es/portal/castellano/solicitantes.php",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "confianza": "alta"
+}

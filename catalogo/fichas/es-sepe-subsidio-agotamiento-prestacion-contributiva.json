@@ -1,0 +1,95 @@
+{
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "ambito": "ES",
+  "ayuda_humana": [
+    "labora",
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
+  "area": "empleo",
+  "id": "es-sepe-subsidio-agotamiento-prestacion-contributiva",
+  "nombre": "Subsidio por desempleo por agotamiento de la prestación contributiva",
+  "organismo": "SEPE - Servicio Público de Empleo Estatal",
+  "resumen": "Subsidio mensual para quien ha agotado el paro contributivo, sigue sin empleo y tiene pocas rentas o responsabilidades familiares.",
+  "cuantia": {
+    "texto": "Porcentaje del IPREM mensual: 95 % los primeros 180 días, 90 % del día 181 al 360 y 80 % desde el día 361. En euros al mes (IPREM 2026 de 600 €): 570 € los primeros 180 días, 540 € del día 181 al 360 y 480 € desde el día 361. La duración depende de la edad, de los días cotizados y de las responsabilidades familiares: la tabla está en la página del SEPE.",
+    "periodicidad": "mensual"
+  },
+  "requisitos": [
+    {
+      "campo": "empleo.situaciones",
+      "op": "contains",
+      "valor": "desempleado",
+      "texto": "Estar en desempleo",
+      "cita": "SEPE, subsidio por agotamiento de la prestación contributiva: estar en desempleo",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El SEPE también admite trabajar a tiempo parcial con una suma de jornadas inferior a una jornada completa. Si es tu caso, mira la página oficial."
+    },
+    {
+      "campo": "empleo.inscrito_demandante",
+      "op": "==",
+      "valor": true,
+      "texto": "Estar inscrito como demandante de empleo",
+      "cita": "SEPE, subsidio por agotamiento: estar inscrito como demandante de empleo",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Puedes inscribirte en el SEPE o en LABORA. También tienes que firmar el acuerdo de actividad."
+    },
+    {
+      "campo": "empleo.cobra_prestacion",
+      "op": "==",
+      "valor": false,
+      "texto": "No cobrar ahora la prestación contributiva por desempleo",
+      "cita": "SEPE: el subsidio llega cuando se ha agotado la prestación contributiva",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Este subsidio es solo para quien ya ha agotado la prestación contributiva, y se pide en los 6 meses siguientes. Si todavía no has pedido el paro y has cotizado lo suficiente, lo tuyo es la prestación contributiva."
+    },
+    {
+      "campo": "empleo.meses_cotizados_6_anios",
+      "op": ">=",
+      "valor": 12,
+      "texto": "Haber cotizado por desempleo al menos 360 días (12 meses) en los últimos 6 años",
+      "cita": "SEPE, subsidio por agotamiento de la prestación contributiva: para haber agotado el paro hacen falta 360 días cotizados"
+    },
+    {
+      "campo": "calc.edad",
+      "op": "<",
+      "valor": 52,
+      "texto": "Tener menos de 52 años (a partir de 52 años, ver la ficha de subsidio para mayores de 52)",
+      "cita": "SEPE, subsidio por agotamiento: a partir de 52 años se aplica el subsidio para personas de 52 años o más"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Haber agotado la prestación contributiva por desempleo",
+    "Si tienes menos de 45 años y no tienes responsabilidades familiares, que la prestación agotada haya durado al menos 360 días",
+    "Carencia de rentas propias (límite de 915,75 € al mes, 75 % del SMI 2026) o responsabilidades familiares, en la solicitud y en cada prórroga",
+    "Firmar el acuerdo de actividad"
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-agotamiento-prestacion-contributiva.html",
+    "nota": "Alta inicial dentro de los seis meses siguientes al agotamiento de la prestación. Si pides el subsidio en 15 días hábiles, empieza al día siguiente. Las prórrogas se piden cada tres meses."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide el subsidio en la sede electrónica del SEPE o con cita previa, en los 15 días hábiles siguientes al agotamiento de la prestación.",
+    "url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/solicitud-de-prestaciones.html"
+  },
+  "como_pedirla": "Sede electrónica del SEPE (certificado digital, DNI electrónico o Cl@ve), o cita previa en una oficina de prestaciones.",
+  "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-agotamiento-prestacion-contributiva.html",
+  "url_oficial": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-agotamiento-prestacion-contributiva.html",
+  "confianza": "alta"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "es-embo-scientific-exchange-grants",
+  "nombre": "EMBO Scientific Exchange Grants (intercambio científico)",
+  "tipo": "oportunidad",
+  "subtipo": "beca",
+  "area": "investigacion",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "persona",
+  "organismo": "EMBO — European Molecular Biology Organization",
+  "ambito": "EU",
+  "resumen": "Una ayuda para dieta y viaje en una visita de investigación de entre 7 días y 3 meses en un laboratorio de otro país miembro de EMBC o socio global. Se pide en cualquier momento, al menos 30 días antes de empezar.",
+  "cuantia": {
+    "texto": "Dieta diaria y viaje, según el país de destino. Ejemplos: Italia 90 € al día y 350 € de viaje; Francia 93 € y 350 €; Portugal 70 € y 350 €; Reino Unido 100 € y 350 €; Chile 68 € y 800 €. Estancias de 7 días a 3 meses. No cubre cursos, congresos, visados ni gastos generales.",
+    "periodicidad": "variable",
+    "duracion_meses_max": 3
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.pais",
+      "op": "==",
+      "valor": "ES",
+      "texto": "Vivir en España, país miembro de EMBC",
+      "cita": "Guidelines de EMBO SEG para solicitantes (enero 2026)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "La regla mira el país en el que vives, no el del laboratorio. Si trabajas en España desde otro país, compruébalo en las guidelines."
+    },
+    {
+      "any_of": [
+        {
+          "campo": "estudios.nivel_max",
+          "op": "==",
+          "valor": "doctorado",
+          "texto": "Tener el título de doctor/a",
+          "cita": "Guidelines de EMBO SEG para solicitantes (enero 2026)",
+          "no_concluyente": [
+            "cumple"
+          ],
+          "aclaracion": "Tamiz no sabe si tienes al menos un año de investigación de posgrado ni si tu área es una de las que financia EMBO (ciencias de la vida). Compruébalo en las guidelines."
+        },
+        {
+          "campo": "estudios.matriculado_en",
+          "op": "==",
+          "valor": "doctorado",
+          "texto": "Estar haciendo un doctorado",
+          "cita": "Guidelines de EMBO SEG para solicitantes (enero 2026)",
+          "no_concluyente": [
+            "cumple"
+          ],
+          "aclaracion": "Tamiz no sabe si tienes al menos un año de investigación de posgrado ni si tu área es una de las que financia EMBO (ciencias de la vida). Compruébalo en las guidelines."
+        }
+      ],
+      "texto": "Ser investigador/a activo/a: doctorando/a o doctor/a"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Tener al menos un año de experiencia de investigación de posgrado en el momento de la solicitud.",
+    "No se aceptan solicitudes para trabajar con antiguos colegas, con quien te dirigió la tesis o en laboratorios que ya visitaste.",
+    "Volver al laboratorio de origen y quedarte al menos seis meses consecutivos después de la visita.",
+    "La visita debe ser a un laboratorio de otro país EMBC o socio global; no se concede entre dos laboratorios del mismo país.",
+    "Investigación en ciencias de la vida (EMBO financia biología molecular y disciplinas afines)."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/application/",
+    "nota": "Sin fecha límite. Hay que presentar la solicitud al menos 30 días antes del inicio de la visita; EMBO recomienda hacerlo tres meses antes."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "incompatible_con": [],
+    "compatible_con": [],
+    "texto": "Puede combinarse con una EMBO Postdoctoral Fellowship si la estancia es breve y forma parte del mismo proyecto.",
+    "fuente": "https://www.embo.org/documents/SEG/SEG_guidelines_for_applicants.pdf"
+  },
+  "siguiente_paso": {
+    "texto": "Elige un laboratorio de otro país EMBC o socio global, acuerda la visita con su responsable y envía la solicitud al menos 30 días antes de empezar.",
+    "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/"
+  },
+  "ayuda_humana": [
+    "universitat-de-valencia"
+  ],
+  "como_pedirla": "Solicitud en línea en la web de EMBO, con la aprobación del laboratorio de destino.",
+  "fuente": "https://www.embo.org/documents/SEG/SEG_guidelines_for_applicants.pdf",
+  "url_oficial": "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-02-17",
+  "confianza": "alta"
+}

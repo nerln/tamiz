@@ -5,8 +5,8 @@
   "solicita": "persona",
   "ambito": "ES",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "confianza": "alta",
   "area": "extranjeria",
   "id": "es-arraigo-sociolaboral",
@@ -14,7 +14,7 @@
   "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones - Oficinas de Extranjería",
   "resumen": "Permiso de residencia de un año para quien lleva al menos 2 años en España de forma continuada y aporta uno o varios contratos de trabajo que sumen 20 horas a la semana o más, con el salario mínimo o el del convenio. Mientras se tramita y una vez admitida, se puede residir y trabajar por cuenta ajena.",
   "cuantia": {
-    "texto": "Un año de autorización de residencia temporal (art. 125.2 y 132 del Reglamento), prorrogable. La tasa es el modelo 790 código 052, epígrafe 2.3.1; el importe no está comprobado aquí.",
+    "texto": "Un año de autorización de residencia temporal (art. 125.2 y 132 del Reglamento), prorrogable. Tasa: modelo 790 código 052, epígrafe 2.3.1, 38,28 € (Orden PJC/617/2025). Después, la tarjeta (TIE) cuesta 16,08 € (modelo 790 código 012).",
     "periodicidad": "no_monetaria",
     "duracion_meses_max": 12
   },

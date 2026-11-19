@@ -1,0 +1,44 @@
+{
+  "tipo": "derecho",
+  "subtipo": "deduccion_fiscal",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "ambito": "ES-VC",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "informativa": true,
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-03-31",
+  "area": "impuestos",
+  "id": "es-vc-irpf-gastos-salud",
+  "nombre": "Deducción autonómica del IRPF por gastos de dentista, salud mental y gafas",
+  "organismo": "Generalitat Valenciana (deducción autonómica del IRPF, aplicada por la Agencia Tributaria)",
+  "resumen": "En la declaración de la Renta puedes deducir una parte de lo que gastas en dentista, salud mental y gafas. Se aplica en la Renta, no se pide aparte.",
+  "cuantia": {
+    "texto": "El 30 % de lo pagado en el año en dentista, salud mental y gafas, con un límite de 150 € en dentista y salud mental y de 100 € en gafas. Para enfermedades crónicas complejas, enfermedades raras, daño cerebral y Alzheimer, hasta 100 € (150 € en familia numerosa o monoparental).",
+    "periodicidad": "anual"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "Gastos pagados en el año en dentista, salud mental o gafas",
+    "Base liquidable: la deducción es completa por debajo de 54.000 € (individual) o 72.000 € (conjunta), y se reduce hasta 60.000 € o 78.000 €"
+  ],
+  "plazo": {
+    "tipo": "convocatoria_anual",
+    "verificado": false,
+    "nota": "La deducción se aplica en la declaración de la Renta de cada año. La fuente consultada es el Manual práctico de la Renta 2025 (actualizado el 29/09/2026), que no dice nada sobre la campaña de 2026."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Guarda las facturas de dentista, salud mental y gafas para la declaración de la Renta.",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html"
+  },
+  "como_pedirla": "Se aplica en la declaración de la Renta, no se pide aparte.",
+  "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
+  "url_oficial": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
+  "confianza": "alta"
+}

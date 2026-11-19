@@ -3,7 +3,7 @@
   "concesion": "concurrencia_competitiva",
   "area": "investigacion",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vc-gent2-eigent",
   "nombre": "EIGENT — doctores/as con experiencia internacional (Plan GenT2, convocatoria 2027)",
   "subtipo": "empleo",
@@ -44,8 +44,8 @@
     "inicio": "2026-09-28",
     "fin": "2026-10-27",
     "verificado": false,
-    "fuente": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-    "nota": "Convocatoria de 2026 cerrada el 27/10/2026, según la página de la Conselleria de Ciencia (ceice.gva.es) y la resolución publicada en el DOGV núm. 10459 de 25/09/2026. No consta una nueva convocatoria."
+    "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
+    "nota": "Convocatoria 2026 cerrada el 27/10/2026. La resolución no pone una fecha: son veinte días hábiles contados desde el día siguiente a la publicación en el DOGV (25/09/2026, núm. 10459), y ese cálculo da el 27/10/2026, la misma fecha que indica la Conselleria (ceice.gva.es). No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -64,6 +64,6 @@
   "como_pedirla": "La presenta el centro de investigación o universidad en la sede electrónica de la Generalitat (sede.gva.es) con firma digital, firmada por su representante y la persona investigadora principal.",
   "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
   "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-  "revisar_antes_de": "2027-08-01",
+  "revisar_antes_de": "2027-09-01",
   "confianza": "alta"
 }

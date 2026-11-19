@@ -2,6 +2,7 @@
 // Il codice dell'app non scrive nulla nel browser e non chiama origini diverse da quella della pagina.
 import { evaluar } from "./motor.js";
 import { renderInicio } from "./ui/inicio.js";
+import { montarExtras } from "./extras.js";
 import { renderCuestionario } from "./ui/cuestionario.js";
 import { renderResultados } from "./ui/resultados.js";
 import { renderPerfil, sanearPerfil } from "./ui/perfil.js";
@@ -41,6 +42,7 @@ function render() {
   if (!seccion) return;
   const contenedor = document.getElementById(seccion);
   contenedor.replaceChildren(RENDER[seccion](contexto()));
+  if (seccion === "inicio") montarExtras(contenedor, contexto());
   enfocaTitulo(seccion);
 }
 
@@ -60,6 +62,7 @@ function mostrar(seccion, { foco = true } = {}) {
     document.title = tituloPagina(nueva);
     const contenedor = document.getElementById(nueva);
     contenedor.replaceChildren(RENDER[nueva](contexto()));
+    if (nueva === "inicio") montarExtras(contenedor, contexto());
     if (foco) enfocaTitulo(nueva);
   }
 }

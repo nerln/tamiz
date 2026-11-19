@@ -1,0 +1,83 @@
+{
+  "id": "es-vc-aest-estancias-empresas-2027",
+  "nombre": "AEST 2027 — estancias de personal investigador doctor en empresas valencianas",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "area": "investigacion",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "persona",
+  "organismo": "Generalitat Valenciana — Conselleria de Educación, Cultura y Universidades",
+  "ambito": "ES-VC",
+  "resumen": "Ayuda para que una persona doctora de un centro de investigación valenciano haga una estancia de hasta dos años en una empresa valenciana. El centro y la empresa firman un convenio.",
+  "cuantia": {
+    "texto": "Hasta 20.000 € para el centro de investigación por persona, y un complemento salarial de 18.000 € para la persona. Duración máxima de dos años, con 300 horas en cada anualidad. Convocatoria 2027 (45 subvenciones).",
+    "periodicidad": "variable",
+    "duracion_meses_max": 24
+  },
+  "requisitos": [
+    {
+      "campo": "estudios.nivel_max",
+      "op": "==",
+      "valor": "doctorado",
+      "texto": "Tener el título de doctor/a",
+      "cita": "Anexo VII, apartado segundo 2 (resolución de 21/07/2026, DOGV 10412)"
+    },
+    {
+      "campo": "vinculos.entidad_trabajo.tipo",
+      "op": "in",
+      "valor": [
+        "universidad_publica",
+        "universidad_privada",
+        "organismo_publico_investigacion",
+        "centro_investigacion",
+        "hospital_o_instituto_sanitario"
+      ],
+      "texto": "Tener un vínculo estatutario o contractual, con un centro de investigación",
+      "cita": "Anexo VII, apartado segundo 2 y 3 (resolución de 21/07/2026, DOGV 10412)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Las bases hablan de centros de investigación de la Comunitat Valenciana. Si no estás seguro/a de que tu entidad cuente, compruébalo en el Anexo VII."
+    },
+    {
+      "campo": "vinculos.entidad_trabajo.ambito",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Que el centro de investigación esté en la Comunitat Valenciana",
+      "cita": "Anexo VII, apartado segundo 2 (resolución de 21/07/2026, DOGV 10412)",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Convenio entre el centro de investigación y la empresa valenciana donde se hace la estancia (Anexo VII, segundo).",
+    "No tener participación en el capital de la empresa de acogida (Anexo VII, segundo).",
+    "No pedir esta ayuda si ya tienes financiación vigente de la misma subvención (Anexo VII, segundo 3)."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-20",
+    "verificado": true,
+    "fuente": "https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf",
+    "nota": "Del 2 al 20/11/2026 (Anexo VII, apartado tercero.1). Cerrada a partir del 21/11/2026; no hay otra convocatoria publicada."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Si trabajas en un centro de investigación valenciano y tienes el doctorado, habla hoy con tu centro y con la empresa: el plazo acaba el 20/11/2026.",
+    "url": "https://sede.gva.es"
+  },
+  "ayuda_humana": [
+    "universitat-de-valencia"
+  ],
+  "como_pedirla": "Sede electrónica de la Generalitat (sede.gva.es) con firma digital; la presenta la persona responsable, con la conformidad del centro.",
+  "fuente": "https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf",
+  "url_oficial": "https://ceice.gva.es/va/web/ciencia/convocatories_2027",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-11-21",
+  "confianza": "alta"
+}

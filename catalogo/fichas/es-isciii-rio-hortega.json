@@ -37,10 +37,13 @@
     "El centro tiene cupo máximo de solicitudes por convocatoria y puede hacer una preselección interna"
   ],
   "plazo": {
-    "tipo": "convocatoria_anual",
-    "verificado": false,
+    "tipo": "cerrado",
+    "inicio": "2026-02-10",
+    "fin": "2026-03-05",
+    "verificado": true,
+    "fuente": "https://www.isciii.es/documents/d/guest/report_aes_2026?download=true",
     "mes_habitual": 2,
-    "nota": "Convocatoria 2026: del 10/02 al 05/03/2026 hasta las 15:00 (hora peninsular), leída en la resolución de 19/12/2025. Plazos anteriores: del 12/02 al 05/03/2025 y del 14/02 al 07/03/2024. La de 2027 no está publicada."
+    "nota": "Convocatoria 2026 cerrada (del 10/02 al 05/03/2026, según la resolución de 19/12/2025 y el calendario del ISCIII). La de 2025 fue del 12/02 al 05/03/2025: suele abrirse en febrero (orientativo). El ISCIII amplió a diez meses el plazo para resolver (resolución de 31/08/2026): la respuesta puede llegar hasta diciembre de 2026. La de 2027 no está publicada."
   },
   "compatibilidad": {
     "declarada_en_bases": false
@@ -56,7 +59,7 @@
   "fuente": "https://www.isciii.es/documents/d/guest/report_aes_2026?download=true",
   "url_oficial": "https://www.isciii.es/financiacion/aes/como-solicitar",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-12-01",
   "confianza": "alta"
 }

@@ -46,7 +46,8 @@
     "fin": "2026-02-13",
     "verificado": true,
     "fuente": "https://www.ciencia.gob.es/dam/jcr:13a7493e-be01-4992-90a4-0ea8bc4e8da6/Resolucion%20convocatoria%20ayudas%20complementarias.pdf",
-    "nota": "La convocatoria 2026 se pidió del 16/01/2026 al 13/02/2026 a las 14:00 (art. 21); las estancias debían hacerse entre el 01/03/2026 y el 31/12/2026. Cerrada; no hemos encontrado una convocatoria posterior."
+    "nota": "La convocatoria correspondiente al año 2025 (resolución de 30/12/2025) se pidió del 16/01/2026 al 13/02/2026 a las 14:00 (art. 21); las estancias debían hacerse entre el 01/03/2026 y el 31/12/2026. Cerrada; no hemos encontrado una convocatoria posterior. La edición de 2027 no está publicada al 19/11/2026.",
+    "mes_habitual": 1
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -67,7 +68,7 @@
   "url_oficial": "https://www.ciencia.gob.es/Convocatorias/2026/MovilidadFPU2026.html",
   "bdns": "879115",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-01",
   "confianza": "alta"
 }

@@ -1,0 +1,80 @@
+[
+  {
+    "fecha": "2026-11-19",
+    "id": "es-aei-fpu-2026",
+    "tipo": "cerrada",
+    "texto": "FPU 2026: el plazo de la persona cerró el 12/11/2026; la siguiente convocatoria no está anunciada."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-aei-movilidad-fpu-2026",
+    "tipo": "actualizada",
+    "texto": "Movilidad FPU: añadido el mes habitual de apertura (enero) y aclarado que la convocatoria es la del año 2025."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-isciii-rio-hortega",
+    "tipo": "actualizada",
+    "texto": "Río Hortega 2026: plazo confirmado del 10/02 al 05/03/2026; la resolución puede tardar hasta diciembre de 2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-isciii-miguel-servet",
+    "tipo": "actualizada",
+    "texto": "Miguel Servet 2026: plazo confirmado del 11/02 al 04/03/2026; la resolución puede tardar hasta diciembre de 2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-apostd-2027",
+    "tipo": "actualizada",
+    "texto": "APOSTD 2027: el plazo cierra el 20/11/2026; la convocatoria 2027 se abrió en noviembre de 2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-gent2-degent",
+    "tipo": "actualizada",
+    "texto": "DEGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-gent2-eigent",
+    "tipo": "actualizada",
+    "texto": "EIGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-gent2-jigent",
+    "tipo": "actualizada",
+    "texto": "JIGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-aei-pta-personal-tecnico-gestion-2026",
+    "tipo": "nueva",
+    "texto": "PTA 2026: ayuda AEI para contratar personal técnico o de gestión en un centro de I+D; la persona presenta su formulario del 24/11 al 10/12/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-gent2-ingent",
+    "tipo": "nueva",
+    "texto": "INGENT 2027: doctorado industrial de la Generalitat; plazo del 2 al 27/11/2026, lo presenta el centro."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-aest-estancias-empresas-2027",
+    "tipo": "nueva",
+    "texto": "AEST 2027: estancias de doctores de centros valencianos en empresas; plazo del 2 al 20/11/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-embo-scientific-exchange-grants",
+    "tipo": "nueva",
+    "texto": "EMBO Scientific Exchange Grants: sin plazo fijo; la solicitud va presentada al menos 30 días antes de la visita."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-areces-postdoc-extranjero",
+    "tipo": "nueva",
+    "texto": "Becas Fundación Ramón Areces para estudios en el extranjero: cerradas, la última se pidió del 21/01 al 23/02/2026."
+  }
+]

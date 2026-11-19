@@ -1,0 +1,124 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "id": "es-inss-prestacion-pago-unico-nacimiento-adopcion",
+  "nombre": "Prestación económica de pago único por nacimiento o adopción (familia numerosa o monoparental)",
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "organismo": "Instituto Nacional de la Seguridad Social",
+  "ambito": "ES",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Un pago de 1.000 € al nacer o adoptar un hijo, si la familia es numerosa o monoparental y los ingresos no superan un límite.",
+  "cuantia": {
+    "texto": "1.000 € en un único pago. Si los ingresos superan el límite, puede pagarse la diferencia, hasta 1.000 €, si es de al menos 10 €.",
+    "importe_eur": 1000,
+    "periodicidad": "unica"
+  },
+  "requisitos": [
+    {
+      "any_of": [
+        {
+          "campo": "hogar.familia_numerosa",
+          "op": "in",
+          "valor": [
+            "general",
+            "especial"
+          ],
+          "texto": "Ser familia numerosa, o pasar a serlo con este nacimiento o adopción",
+          "cita": "LGSS art. 357 (BOE, texto consolidado)",
+          "no_concluyente": [
+            "no_cumple"
+          ],
+          "aclaracion": "Si no eres familia numerosa ni monoparental, puede aplicarse si la madre tiene una discapacidad del 65 % o más. El sitio no pregunta por discapacidad: consulta las bases."
+        },
+        {
+          "campo": "hogar.monoparental",
+          "op": "==",
+          "valor": true,
+          "texto": "Ser familia monoparental: un solo adulto a cargo del hijo",
+          "cita": "LGSS art. 357 (BOE, texto consolidado)",
+          "no_concluyente": [
+            "no_cumple"
+          ]
+        }
+      ],
+      "texto": "Familia numerosa, que lo pasa a ser con este hijo, o familia monoparental"
+    },
+    {
+      "campo": "situacion_administrativa.tipo",
+      "op": "in",
+      "valor": [
+        "nacional",
+        "ciudadano_ue",
+        "ciudadano_ue_permanente",
+        "ciudadano_ue_sin_registro",
+        "familiar_ue",
+        "familiar_ue_permanente",
+        "residencia_temporal",
+        "residencia_larga_duracion",
+        "residencia_larga_duracion_ue",
+        "proteccion_internacional_solicitante",
+        "proteccion_internacional",
+        "proteccion_temporal",
+        "residencia_art50_tue"
+      ],
+      "texto": "Tener residencia legal en España",
+      "cita": "LGSS art. 357 (BOE, texto consolidado)",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    },
+    {
+      "campo": "calc.ingresos_hogar",
+      "op": "<=",
+      "valor": 15356,
+      "texto": "Tener ingresos anuales de la familia por debajo de 15.356 €",
+      "cita": "Real Decreto-ley 3/2026 (límite general)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El límite sube en familias numerosas (23.109 €) y con más hijos: comprueba la tabla oficial."
+    },
+    {
+      "campo": "calc.hijos_menores_3",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Haber tenido o adoptado un hijo hace menos de 5 años (el sitio solo mira si hay un hijo menor de 3 años)",
+      "cita": "LGSS art. 357 (BOE, texto consolidado)",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Comprueba que el nacimiento o la adopción sea en España y que la solicitud se presente en los cinco años siguientes."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el nacimiento o la adopción sea en España, y que la solicitud se presente en los cinco años siguientes.",
+    "Si no eres familia numerosa ni monoparental: que la madre tenga una discapacidad de al menos el 65 %.",
+    "No recibir otra prestación de la misma naturaleza de otro régimen público (LGSS art. 361).",
+    "Si el hijo más pequeño tiene 3 o 4 años, puede aplicarse igualmente: el sitio no lo cuenta."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/85",
+    "nota": "Se puede pedir en cualquier momento, hasta cinco años después del nacimiento o la adopción."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide el pago único en la sede electrónica de la Seguridad Social dentro de los cinco años siguientes al nacimiento o la adopción.",
+    "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/85"
+  },
+  "como_pedirla": "Online, en la sede electrónica de la Seguridad Social.",
+  "fuente": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/85",
+  "url_oficial": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/85",
+  "confianza": "alta"
+}

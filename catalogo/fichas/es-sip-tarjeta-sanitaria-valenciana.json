@@ -8,7 +8,7 @@
   "solicita": "persona",
   "organismo": "Conselleria de Sanitat (Generalitat Valenciana)",
   "ambito": "ES-VC",
-  "resumen": "La tarjeta SIP te identifica ante la sanidad pública valenciana. Se pide en el centro de salud o por internet con certificado digital o Cl@ve. Las personas sin cobertura pueden pedir la Asistencia Sanitaria Universal (3 meses de residencia efectiva) o el convenio especial (1 año).",
+  "resumen": "La tarjeta SIP te identifica ante la sanidad pública valenciana. Se pide en el centro de salud o por internet con certificado digital o Cl@ve. Sin cobertura: Asistencia Sanitaria Universal (3 meses de residencia efectiva) o convenio especial (1 año). Sin residencia legal, el Real Decreto 180/2026 da atención sanitaria con declaración responsable y 90 días de residencia.",
   "cuantia": {
     "texto": "La página no menciona ningún coste para la tarjeta SIP. Convenio especial (para quien no tiene otra cobertura): 60 €/mes con menos de 65 años y 157 €/mes con 65 o más, sin incluir farmacia.",
     "periodicidad": "no_monetaria"
@@ -47,8 +47,8 @@
   "fuente": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
   "url_oficial": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-27",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "confianza": "alta",
   "informativa": false
 }

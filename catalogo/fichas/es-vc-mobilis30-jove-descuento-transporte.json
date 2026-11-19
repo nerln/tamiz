@@ -1,0 +1,89 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-12-15",
+  "id": "es-vc-mobilis30-jove-descuento-transporte",
+  "nombre": "Móbilis30 Jove: descuentos en el transporte público del área de València (ATMV)",
+  "tipo": "derecho",
+  "subtipo": "descuento",
+  "concesion": "no_aplica",
+  "organismo": "Autoridad de Transporte Metropolitano de València (ATMV), Generalitat Valenciana",
+  "ambito": "ES-VC",
+  "area": "jovenes_ocio",
+  "informativa": false,
+  "resumen": "En el área de València, la tarjeta Móbilis30 da viajes gratis a los menores de 15 años y descuentos a los jóvenes hasta 30 años. Vale hasta el 31/12/2026 salvo prórroga.",
+  "cuantia": {
+    "texto": "Gratis hasta 14 años. Para jóvenes de 15 a 30 años, la página oficial dice: descuento del 50 % en los títulos para jóvenes y del 40 % en abonos y títulos multiviaje. El precio depende de la zona: consúltalo en atmv.gva.es.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.region",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Vivir en la Comunitat Valenciana, dentro del área de transporte de València",
+      "cita": "Sede de la Generalitat, trámite 22936",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo vale en el área metropolitana de València. El sitio no sabe en qué municipio vives: comprueba la lista en el ATMV."
+    },
+    {
+      "campo": "calc.edad",
+      "op": "<",
+      "valor": 31,
+      "texto": "Tener menos de 31 años en el momento de pedir la tarjeta",
+      "cita": "Sede de la Generalitat, trámite 22936"
+    },
+    {
+      "campo": "situacion_administrativa.tipo",
+      "op": "in",
+      "valor": [
+        "nacional",
+        "ciudadano_ue",
+        "ciudadano_ue_permanente",
+        "ciudadano_ue_sin_registro",
+        "familiar_ue",
+        "familiar_ue_permanente",
+        "residencia_temporal",
+        "residencia_larga_duracion",
+        "residencia_larga_duracion_ue",
+        "proteccion_internacional_solicitante",
+        "proteccion_internacional",
+        "proteccion_temporal",
+        "residencia_art50_tue"
+      ],
+      "texto": "Tener nacionalidad española o residencia legal en España",
+      "cita": "Sede de la Generalitat, trámite 22936",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Si tienes más de 14 años, necesitas el Carnet Jove.",
+    "Tener una sola tarjeta personalizada activa.",
+    "Presentar DNI, NIE o pasaporte al pedir la tarjeta."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://atmv.gva.es/es/reduccions-temporals-de-tarifes",
+    "nota": "Las reducciones valen hasta el 31/12/2026 (Decreto Ley 6/2026). No hay prórroga anunciada para 2027."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide la tarjeta Móbilis30 Jove online en atmv.gva.es con firma electrónica avanzada.",
+    "url": "https://atmv.gva.es/es/reduccions-temporals-de-tarifes"
+  },
+  "como_pedirla": "Online en atmv.gva.es con firma electrónica avanzada. En persona solo si no estás obligado a usar el canal electrónico. Información: 961 923 292.",
+  "fuente": "https://atmv.gva.es/es/reduccions-temporals-de-tarifes",
+  "url_oficial": "https://atmv.gva.es/es/reduccions-temporals-de-tarifes",
+  "confianza": "alta"
+}

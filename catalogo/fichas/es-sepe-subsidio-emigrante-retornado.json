@@ -8,15 +8,15 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
   "area": "empleo",
   "id": "es-sepe-subsidio-emigrante-retornado",
   "nombre": "Subsidio por desempleo para personas emigrantes retornadas",
   "organismo": "SEPE - Servicio Público de Empleo Estatal",
   "resumen": "Subsidio para personas españolas que vuelven a España para vivir, sin empleo, tras trabajar al menos 12 meses en los últimos 6 años en un país fuera del Espacio Económico Europeo o sin convenio de protección por desempleo. Hasta 18 meses.",
   "cuantia": {
-    "texto": "Porcentaje del IPREM mensual: 95 % los primeros 180 días, 90 % del día 181 al 360 y 80 % desde el día 361 (la página no da el importe en euros). Duración máxima: 18 meses, en periodos trimestrales prorrogables.",
+    "texto": "Porcentaje del IPREM mensual: 95 % los primeros 180 días, 90 % del día 181 al 360 y 80 % desde el día 361. En euros al mes (IPREM 2026 de 600 €): 570 € los primeros 180 días, 540 € del día 181 al 360 y 480 € desde el día 361. Duración máxima: 18 meses, en periodos trimestrales prorrogables.",
     "periodicidad": "mensual",
     "duracion_meses_max": 18
   },

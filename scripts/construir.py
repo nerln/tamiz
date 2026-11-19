@@ -171,8 +171,17 @@ def main(argv):
     for p in PERFILES_EJEMPLO:
         shutil.copyfile(p, EJEMPLOS_DESTINO / p.name)
     if FUENTE_I18N.exists():
-        shutil.copyfile(FUENTE_I18N, DESTINO_I18N)
-        print(f"Copiato {_rel(FUENTE_I18N)} in {_rel(DESTINO_I18N)}")
+        # en.json più i file di en.d/ (uno per lotto, così due lotti non toccano lo stesso file):
+        # stesso formato, {testo spagnolo: testo inglese}; a parità di chiave vince il file di en.d/.
+        traducciones = _leggi(FUENTE_I18N)
+        extra = sorted((FUENTE_I18N.parent / "en.d").glob("*.json"))
+        for path in extra:
+            parte = _leggi(path)
+            if not isinstance(parte, dict):
+                sys.exit(f"ERRORE  {_rel(path)}: deve essere un oggetto JSON {{testo spagnolo: testo inglese}}")
+            traducciones.update(parte)
+        DESTINO_I18N.write_text(json.dumps(traducciones, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Copiato {_rel(FUENTE_I18N)} (più {len(extra)} file di en.d/) in {_rel(DESTINO_I18N)}")
     else:
         print(f"AVVISO  {_rel(FUENTE_I18N)} non c'è: web/data/i18n-en.json non è stato aggiornato.")
     informative = sum(1 for f in fichas if f.get("informativa") is True)

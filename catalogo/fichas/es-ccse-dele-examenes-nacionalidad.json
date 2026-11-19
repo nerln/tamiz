@@ -1,0 +1,48 @@
+{
+  "tipo": "derecho",
+  "subtipo": "tramite_ventaja",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "ambito": "ES",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-07",
+  "confianza": "alta",
+  "area": "extranjeria",
+  "id": "es-ccse-dele-examenes-nacionalidad",
+  "informativa": true,
+  "nombre": "Exámenes CCSE y DELE A2 para la nacionalidad española",
+  "organismo": "Instituto Cervantes (norma: Ministerio de Justicia)",
+  "resumen": "Para pedir la nacionalidad por residencia hay que aprobar el examen CCSE de conocimientos constitucionales y socioculturales y, salvo dispensa, el DELE A2 de español. Las inscripciones para 2027 abren en noviembre de 2026.",
+  "cuantia": {
+    "texto": "Sin importe de ayuda. El precio de los exámenes no está comprobado aquí. La tasa de la solicitud de nacionalidad es 104,05 € (modelo 790-026).",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "Aprobar el CCSE, y el DELE A2 salvo dispensa: no lo piden quien tiene un DELE A2 o superior, ni los nacionales de países como Argentina, Colombia, México o Venezuela (art. 6.5 RD 1004/2015)",
+    "Estar en uno de los caminos a la nacionalidad por residencia: 1, 2 o 10 años, según tu caso"
+  ],
+  "plazo": {
+    "tipo": "convocatoria_anual",
+    "verificado": true,
+    "fuente": "https://examenes.cervantes.es/es/ccse/inscribirse",
+    "mes_habitual": 11,
+    "nota": "CCSE 2027: inscripción desde el 23/11/2026; primer examen 28/01/2027 (cierre de inscripción 07/01/2027). DELE A2 2027: inscripción desde el 18/11/2026; primer examen 05/03/2027 (cierre 20/01/2027)."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Mira el calendario del Instituto Cervantes y reserva el CCSE y el DELE A2 en tu área personal de examenes.cervantes.es cuando se abra la inscripción.",
+    "url": "https://examenes.cervantes.es/es/ccse/inscribirse"
+  },
+  "ayuda_humana": [
+    "oficina-extranjeria-valencia",
+    "accem",
+    "cepaim"
+  ],
+  "como_pedirla": "Inscripción online en el área personal de examenes.cervantes.es. La página estaba en mantenimiento al consultarla: comprueba antes de inscribirte.",
+  "fuente": "https://examenes.cervantes.es/es/ccse/inscribirse",
+  "url_oficial": "https://examenes.cervantes.es/es/ccse/inscribirse"
+}

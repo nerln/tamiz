@@ -1,0 +1,110 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-03-31",
+  "id": "es-mec-becas-generales-postobligatorias",
+  "nombre": "Becas generales del Ministerio de Educación para estudios postobligatorios (curso 2026-2027)",
+  "tipo": "derecho",
+  "subtipo": "beca",
+  "concesion": "reglada",
+  "organismo": "Ministerio de Educación, Formación Profesional y Deportes",
+  "ambito": "ES",
+  "area": "estudios",
+  "informativa": false,
+  "resumen": "Ayuda para estudiar Bachillerato, FP, enseñanzas artísticas o deportivas y estudios universitarios. Depende de la renta de la familia y de tus notas. La edición 2026-2027 está cerrada.",
+  "cuantia": {
+    "texto": "Cuantía fija ligada a la renta: 1.700 €. Cuantía fija ligada a la residencia lejos del domicilio familiar: 2.700 €. Beca básica de 300 € (350 € en Grado Básico). Beca de excelencia de 50 a 125 € según la nota media. Beca de matrícula: el precio público de los créditos de la primera matrícula.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "estudios.matriculado_en",
+      "op": "in",
+      "valor": [
+        "secundaria",
+        "fp",
+        "grado",
+        "master"
+      ],
+      "texto": "Estar matriculado en Bachillerato, FP, un grado o un máster",
+      "cita": "Real Decreto 179/2026, arts. 3 y 8",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El código secundaria incluye ESO y Bachillerato. La beca no es para la ESO."
+    },
+    {
+      "campo": "situacion_administrativa.tipo",
+      "op": "in",
+      "valor": [
+        "nacional",
+        "ciudadano_ue",
+        "ciudadano_ue_permanente",
+        "ciudadano_ue_sin_registro",
+        "familiar_ue",
+        "familiar_ue_permanente",
+        "residencia_temporal",
+        "residencia_larga_duracion",
+        "residencia_larga_duracion_ue",
+        "proteccion_internacional_solicitante",
+        "proteccion_internacional",
+        "proteccion_temporal",
+        "residencia_art50_tue"
+      ],
+      "texto": "Tener nacionalidad española o residencia legal en España",
+      "cita": "Real Decreto 179/2026",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    },
+    {
+      "campo": "residencia.pais",
+      "op": "==",
+      "valor": "ES",
+      "texto": "Vivir en España",
+      "cita": "Real Decreto 179/2026",
+      "aclaracion": "En Cataluña la gestión puede ser de la Generalitat: mira la convocatoria de tu comunidad."
+    },
+    {
+      "campo": "calc.ingresos_hogar",
+      "op": "<=",
+      "valor": 14818,
+      "texto": "Tener una renta familiar dentro de los umbrales de la beca (dependen del número de miembros)",
+      "cita": "Real Decreto 179/2026, art. 8",
+      "no_concluyente": [
+        "cumple",
+        "no_cumple"
+      ],
+      "aclaracion": "Con 1 miembro hay tres umbrales: 8.843 a 9.315 €, 13.898 € y desde 14.818 €. Los tramos suben con más miembros y se fijan en la convocatoria: comprueba tu caso."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Renta de la unidad familiar dentro de los umbrales del Real Decreto 179/2026 (art. 8): para 1 miembro, 8.843 a 9.315 € en el primer umbral, 13.898 € en el segundo y desde 14.818 € el tercero. Los umbrales suben con el número de miembros y se fijan en la convocatoria.",
+    "Patrimonio dentro de los límites del artículo 11 del Real Decreto 179/2026.",
+    "Cumplir las condiciones de créditos superados y rendimiento académico de la convocatoria."
+  ],
+  "plazo": {
+    "tipo": "cerrado",
+    "inicio": "2026-04-07",
+    "fin": "2026-05-19",
+    "mes_habitual": 4,
+    "verificado": false,
+    "fuente": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html",
+    "nota": "Solicitud 2026-2027 cerrada: del 07/04 al 19/05/2026, con prórroga por incidencia técnica. Actualización de datos cerrada el 28/09/2026. La próxima edición suele abrirse en abril."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Cuando salga la convocatoria 2027-2028, prepara los datos de la renta de 2025 y tus notas.",
+    "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html"
+  },
+  "como_pedirla": "Solo en la sede electrónica del Ministerio, con Cl@ve o usuario y contraseña.",
+  "fuente": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html",
+  "url_oficial": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html",
+  "confianza": "alta"
+}

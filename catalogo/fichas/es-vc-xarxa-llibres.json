@@ -1,0 +1,60 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-04-30",
+  "id": "es-vc-xarxa-llibres",
+  "nombre": "Xarxa Llibres (Banc de Llibres de texto), curso 2026-2027",
+  "tipo": "derecho",
+  "subtipo": "servicio_gratuito",
+  "concesion": "reglada",
+  "organismo": "Conselleria de Educación, Cultura y Universidades (Generalitat Valenciana)",
+  "ambito": "ES-VC",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Los libros de texto se prestan a través del centro y se devuelven al final del curso. En 1.º y 2.º de Primaria se da además un cheque-libro de 160 €.",
+  "cuantia": {
+    "texto": "Préstamo gratuito de los libros de texto. En 1.º y 2.º de Primaria, cheque-libro de 160 € por alumno (curso 2026-2027, según la nota de la Generalitat de 17/06/2026).",
+    "importe_eur": 160,
+    "periodicidad": "unica"
+  },
+  "requisitos": [
+    {
+      "campo": "calc.hijos_menores_18",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener un hijo matriculado en Primaria, Educación Especial, ESO, Grado Básico o Bachillerato",
+      "cita": "Programa Xarxa Llibres, curso 2026-2027",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo cuenta si tu hijo está en uno de estos niveles en un centro que participa. Es un dato del centro."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el centro participe en el programa y que el alumno esté matriculado en un nivel incluido.",
+    "Entregar el lote de libros completo del curso anterior (salvo en 1.º de Primaria).",
+    "Presentar la solicitud de participación en el centro, en persona, una vez por alumno.",
+    "Devolver los libros al final del curso."
+  ],
+  "plazo": {
+    "tipo": "convocatoria_anual",
+    "verificado": false,
+    "fuente": "https://comunica.gva.es/es/detalle?id=411381864&site=373430869",
+    "nota": "Las fechas de la convocatoria 2026-2027 no se han leído en la resolución. Pregunta en el centro cuándo se presenta la solicitud."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pregunta en el centro escolar si participa en el Banc de Llibres y qué plazo hay.",
+    "url": "https://ceice.gva.es/xarxallibres"
+  },
+  "como_pedirla": "En el centro escolar, en persona, con la solicitud de participación.",
+  "fuente": "https://comunica.gva.es/es/detalle?id=411381864&site=373430869",
+  "url_oficial": "https://comunica.gva.es/es/detalle?id=411381864&site=373430869",
+  "confianza": "alta"
+}

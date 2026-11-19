@@ -32,10 +32,13 @@
     "La segunda fase de hasta 2 años se accede tras una evaluación positiva según los criterios R3 del HRS4R"
   ],
   "plazo": {
-    "tipo": "convocatoria_anual",
-    "verificado": false,
+    "tipo": "cerrado",
+    "inicio": "2026-02-11",
+    "fin": "2026-03-04",
+    "verificado": true,
+    "fuente": "https://www.isciii.es/documents/d/guest/report_aes_2026?download=true",
     "mes_habitual": 2,
-    "nota": "Convocatoria 2026: del 11/02 al 04/03/2026, leída en la resolución de 19/12/2025. Plazos anteriores: del 13/02 al 06/03 en 2025 y en 2024. La de 2027 no está publicada."
+    "nota": "Convocatoria 2026 cerrada (del 11/02 al 04/03/2026, según la resolución de 19/12/2025). Plazos anteriores: del 13/02 al 06/03 en 2025 y en 2024 (suele abrirse en febrero, orientativo). El ISCIII amplió a diez meses el plazo para resolver (resolución de 31/08/2026): la respuesta puede llegar hasta diciembre de 2026. La de 2027 no está publicada."
   },
   "compatibilidad": {
     "declarada_en_bases": false
@@ -51,7 +54,7 @@
   "fuente": "https://www.isciii.es/documents/d/guest/report_aes_2026?download=true",
   "url_oficial": "https://www.isciii.es/financiacion/aes/como-solicitar",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-12-01",
   "confianza": "alta"
 }

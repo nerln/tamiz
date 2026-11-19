@@ -1,0 +1,98 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-15",
+  "id": "es-asignacion-hijo-a-cargo",
+  "nombre": "Asignación económica por hijo o menor a cargo (Seguridad Social)",
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "organismo": "Instituto Nacional de la Seguridad Social",
+  "ambito": "ES",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Un pago al año por cada hijo o menor a cargo, si los ingresos de la familia no superan un límite. No se cobra por un hijo que ya dé derecho al complemento del IMV.",
+  "cuantia": {
+    "texto": "588 € al año por cada hijo o menor a cargo (2026), o 637,92 € al año si los ingresos de la familia están por debajo de la tabla reducida del BOE. Si el hijo tiene discapacidad, el importe es mayor: consulta la tabla oficial.",
+    "importe_eur": 588,
+    "periodicidad": "anual"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.pais",
+      "op": "==",
+      "valor": "ES",
+      "texto": "Vivir en España",
+      "cita": "LGSS art. 352.1 (BOE, texto consolidado)"
+    },
+    {
+      "campo": "calc.hijos_menores_18",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener al menos un hijo o menor a cargo de menos de 18 años",
+      "cita": "Real Decreto-ley 3/2026 y LGSS art. 352.1",
+      "aclaracion": "Los hijos con discapacidad pueden tener otro límite de edad: consulta las bases."
+    },
+    {
+      "campo": "situacion_administrativa.tipo",
+      "op": "in",
+      "valor": [
+        "nacional",
+        "ciudadano_ue",
+        "ciudadano_ue_permanente",
+        "ciudadano_ue_sin_registro",
+        "familiar_ue",
+        "familiar_ue_permanente",
+        "residencia_temporal",
+        "residencia_larga_duracion",
+        "residencia_larga_duracion_ue",
+        "proteccion_internacional_solicitante",
+        "proteccion_internacional",
+        "proteccion_temporal",
+        "residencia_art50_tue"
+      ],
+      "texto": "Tener residencia legal en España",
+      "cita": "LGSS art. 352.1 (BOE, texto consolidado)",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    },
+    {
+      "campo": "calc.ingresos_hogar",
+      "op": "<=",
+      "valor": 15356,
+      "texto": "Tener ingresos anuales de la familia por debajo de 15.356 €",
+      "cita": "Real Decreto-ley 3/2026 (límite general)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El límite sube en familias numerosas (23.109 €) y con más hijos: comprueba la tabla oficial."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que ni el padre ni la madre tenga derecho a una prestación de la misma naturaleza en otro régimen público de protección social.",
+    "No se cobra por un hijo que ya dé derecho al complemento de ayuda a la infancia del IMV, salvo que el hijo tenga discapacidad del 33 % o más.",
+    "Para los hijos con discapacidad, la cuantía y el límite de edad cambian: consulta la tabla oficial."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
+    "nota": "Se puede pedir en cualquier momento. Las cuantías de 2027 todavía no están publicadas."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide la asignación en la sede electrónica de la Seguridad Social o en un CAISS con cita previa.",
+    "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/27924"
+  },
+  "como_pedirla": "En la sede electrónica de la Seguridad Social o en un CAISS.",
+  "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
+  "url_oficial": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10967/27924",
+  "confianza": "alta"
+}

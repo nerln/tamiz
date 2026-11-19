@@ -80,12 +80,12 @@
     "Colaboración docente mínima de 90 horas repartidas durante la ayuda (art. 12.2)"
   ],
   "plazo": {
-    "tipo": "fechas",
+    "tipo": "cerrado",
     "inicio": "2026-10-20",
     "fin": "2026-11-12",
     "verificado": true,
     "fuente": "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/convocatoria%20FPU%202026_firmada.pdf",
-    "nota": "Tú (persona participante) rellenas y firmas tu formulario del 20/10 al 12/11/2026 a las 14:00 (hora peninsular). La entidad firma y presenta la solicitud hasta el 20/11/2026 a las 14:00 (art. 14)."
+    "nota": "Tú (persona participante) rellenas y firmas tu formulario del 20/10 al 12/11/2026 a las 14:00 (hora peninsular). La entidad firma y presenta la solicitud hasta el 20/11/2026 a las 14:00 (art. 14). Si no presentaste tu formulario antes del 12/11/2026, esta convocatoria ya no te sirve; la próxima FPU se convoca hacia octubre de 2027 si se mantiene el calendario (no anunciada)."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -95,7 +95,7 @@
     "fuente": "https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/2026-09/convocatoria%20FPU%202026_firmada.pdf"
   },
   "siguiente_paso": {
-    "texto": "Date de alta en el RUS de la AEI y, desde el 20/10/2026 hasta el 12/11 a las 14:00, rellena y firma tu formulario. Necesitas un/a director/a de tesis con doctorado y una entidad que presente la solicitud antes del 20/11 a las 14:00.",
+    "texto": "El plazo para la persona terminó el 12/11/2026. La próxima convocatoria no está anunciada: mira la web de la AEI hacia octubre de 2027.",
     "url": "https://www.aei.gob.es/en/announcements/announcements-finder/ayudas-formacion-profesorado-universitario-fpu-2026"
   },
   "ayuda_humana": [
@@ -106,7 +106,7 @@
   "url_oficial": "https://www.aei.gob.es/en/announcements/announcements-finder/ayudas-formacion-profesorado-universitario-fpu-2026",
   "bdns": "918659",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2026-11-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-10-01",
   "confianza": "alta"
 }

@@ -1,0 +1,69 @@
+{
+  "id": "es-areces-postdoc-extranjero",
+  "nombre": "Becas Fundación Ramón Areces para ampliar estudios en el extranjero (Ciencias de la Vida y de la Materia)",
+  "tipo": "oportunidad",
+  "subtipo": "beca",
+  "area": "investigacion",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "persona",
+  "organismo": "Fundación Ramón Areces",
+  "ambito": "ES",
+  "resumen": "Una beca de un año, prorrogable un segundo, para trabajar en una universidad o centro de investigación extranjero. Se presenta cada año en enero y febrero.",
+  "cuantia": {
+    "texto": "2.800 € netos al mes durante un año (prorrogable). Última edición (XXXVIII, curso 2026-2027): disfrute entre el 01/10/2026 y el 30/09/2027.",
+    "periodicidad": "mensual",
+    "duracion_meses_max": 24
+  },
+  "requisitos": [
+    {
+      "campo": "estudios.nivel_max",
+      "op": "==",
+      "valor": "doctorado",
+      "texto": "Tener el título de doctor/a en el momento de presentar la solicitud",
+      "cita": "Bases de la convocatoria XXXVIII (página de la Fundación Ramón Areces)"
+    },
+    {
+      "campo": "persona.nacionalidades",
+      "op": "contains",
+      "valor": "ES",
+      "texto": "Tener la nacionalidad española",
+      "cita": "Bases I de la convocatoria XXXVIII (página de la Fundación Ramón Areces)"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Título de doctor de una universidad española o extranjera; las bases dan preferencia a los doctorados obtenidos entre 2022 y 2026.",
+    "Documento de aceptación de una universidad o centro de investigación extranjero.",
+    "No ser beneficiario/a de otra beca o ayuda económica para realizar estudios.",
+    "Proyecto en una de las áreas de la convocatoria, orientada a Biomedicina, Física y Matemáticas, Preservación de la Biosfera y Química."
+  ],
+  "plazo": {
+    "tipo": "cerrado",
+    "inicio": "2026-01-21",
+    "fin": "2026-02-23",
+    "verificado": true,
+    "fuente": "https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html",
+    "mes_habitual": 1,
+    "nota": "Última convocatoria (XXXVIII, curso 2026-2027): del 21/01 al 23/02/2026. La próxima no está publicada al 19/11/2026; suele abrirse en enero y febrero."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "incompatible_con": [],
+    "compatible_con": [],
+    "texto": "Es incompatible con otras ayudas económicas para realizar estudios.",
+    "fuente": "https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html"
+  },
+  "siguiente_paso": {
+    "texto": "Revisa la web de la Fundación Ramón Areces en enero. Si se abre la convocatoria, prepara la aceptación de la universidad o centro extranjero y presenta la solicitud antes de que cierre.",
+    "url": "https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html"
+  },
+  "ayuda_humana": [
+    "universitat-de-valencia"
+  ],
+  "como_pedirla": "Solicitud en línea en la web de la Fundación Ramón Areces.",
+  "fuente": "https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html",
+  "url_oficial": "https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-01",
+  "confianza": "alta"
+}

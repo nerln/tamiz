@@ -1,0 +1,78 @@
+{
+  "id": "es-vlc-pei-necesidad-social",
+  "nombre": "Ayuda de emergencia social del Ayuntamiento de València y parada de cortes de luz y agua",
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "area": "servicios_sociales",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Ayuntamiento de València (Servicios Sociales municipales)",
+  "ambito": "ES-VC",
+  "resumen": "Si vives en València y tienes una necesidad urgente que no puedes pagar (alquiler atrasado, suministros, gastos de vivienda, necesidades básicas), los Servicios Sociales municipales pueden darte una ayuda económica. También pueden pedir que no te corten la luz o el agua mientras tramitan la ayuda.",
+  "cuantia": {
+    "texto": "Ayuda económica para la necesidad urgente (alquiler atrasado, suministros, gastos de vivienda, alimentación...). El importe lo decide el informe social.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.municipio_ine",
+      "op": "==",
+      "valor": "46250",
+      "texto": "Estar empadronado y vivir en el municipio de València",
+      "cita": "BS.TP.10 Ayuntamiento de València",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "En casos excepcionales, el informe social puede dejar de lado este requisito."
+    },
+    {
+      "campo": "calc.edad",
+      "op": ">=",
+      "valor": 18,
+      "texto": "Ser mayor de edad (16 o 17 años con circunstancias especiales)",
+      "cita": "BS.TP.10 Ayuntamiento de València",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    },
+    {
+      "campo": "calc.ingresos_hogar_por_miembro",
+      "op": "<=",
+      "valor": 7200,
+      "texto": "Tener una renta por persona de 7.200 € al año o menos",
+      "cita": "BS.TP.10: 100 % del IPREM en 12 pagas",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El límite es el 100 % del IPREM en 12 pagas. Se calcula por persona del hogar. Si no estás seguro, pregunta en servicios sociales."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Informe social que acredite la necesidad urgente.",
+    "No tener acceso a otras ayudas para la misma finalidad, y aceptar un compromiso de intervención social.",
+    "Para parar un corte de luz o agua: rendimientos de capital mobiliario de hasta 500 € al año, y tramitar también la ayuda económica."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://sede.valencia.es/sede/registro/procedimiento/BS.TP.10?lang=1",
+    "nota": "Durante todo el año. Resolución en 3 meses. En el trámite de suministros (BS.PN.130) el silencio es que no procede."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide cita en el Centro de Servicios Sociales de tu barrio. Si necesitas parar un corte, dilo en la misma cita.",
+    "url": "https://sede.valencia.es/sede/registro/procedimiento/BS.TP.10?lang=1"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "En el Centro de Servicios Sociales de tu barrio.",
+  "fuente": "https://sede.valencia.es/sede/registro/procedimiento/BS.TP.10?lang=1",
+  "url_oficial": "https://sede.valencia.es/sede/registro/procedimiento/BS.TP.10?lang=1",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
+  "confianza": "alta"
+}

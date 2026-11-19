@@ -1,0 +1,62 @@
+[
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sepe-subsidio-cotizaciones-insuficientes",
+    "tipo": "actualizada",
+    "texto": "Cuantías en euros del subsidio (570, 540 y 480 €, con IPREM 2026) y límite de renta de 915,75 € al mes."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sepe-subsidio-emigrante-retornado",
+    "tipo": "actualizada",
+    "texto": "Cuantías en euros del subsidio (570, 540 y 480 €, con IPREM 2026)."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-eautom-trabajo-autonomo-mujeres-2026",
+    "tipo": "actualizada",
+    "texto": "LABORA muestra ahora la convocatoria 2026 como cerrada desde el 20/10/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-inversion-emprendimiento-2026",
+    "tipo": "actualizada",
+    "texto": "Plazo 11/06-30/06/2026 verificado en el procedimiento de la sede electrónica."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-primeros-pasos-2026",
+    "tipo": "actualizada",
+    "texto": "Plazo 08/10-27/10/2026 verificado en la página del Ayuntamiento."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sepe-subsidio-agotamiento-prestacion-contributiva",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: subsidio para quien ha agotado el paro contributivo y tiene pocas rentas."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sepe-subsidio-mayores-52",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: subsidio hasta la jubilación para personas de 52 años o más sin empleo."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sepe-compatibilidad-prestacion-autonomo",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: cobrar el paro y trabajar como autónomo a la vez."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-oep-2026-generalitat",
+    "tipo": "nueva",
+    "texto": "Nueva ficha informativa: oferta de empleo público 2026 de la Generalitat, con 2.671 plazas."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-irpf-gastos-salud",
+    "tipo": "nueva",
+    "texto": "Nueva ficha informativa: deducción autonómica por gastos de dentista, salud mental y gafas."
+  }
+]

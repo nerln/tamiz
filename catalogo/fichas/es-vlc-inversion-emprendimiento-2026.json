@@ -5,7 +5,7 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vlc-inversion-emprendimiento-2026",
   "nombre": "Subvención a la inversión para el emprendimiento 2026 (Ajuntament de València)",
   "tipo": "oportunidad",
@@ -58,8 +58,9 @@
     "tipo": "cerrado",
     "inicio": "2026-06-11",
     "fin": "2026-06-30",
-    "verificado": false,
-    "nota": "Fechas de la convocatoria 2026 tomadas de la ficha del trámite en la sede electrónica y de la página municipal (extracto en el BOP n.º 109 de 10/06/2026), ya terminadas."
+    "verificado": true,
+    "nota": "Fechas de la convocatoria 2026 leídas en la ficha del trámite de la sede electrónica (publicación en el BOP n.º 109 de 10/06/2026). Ya terminadas.",
+    "fuente": "https://sede.valencia.es/sede/registro/procedimiento/AE.IE.245?lang=1"
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -75,6 +76,6 @@
   "como_pedirla": "Solo por vía telemática en la sede electrónica del Ajuntament de València («Iniciar trámite»), con firma electrónica avanzada.",
   "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010209190",
   "url_oficial": "https://sede.valencia.es/sede/registro/procedimiento/AE.IE.245?lang=1",
-  "revisar_antes_de": "2027-01-12",
+  "revisar_antes_de": "2027-05-31",
   "confianza": "alta"
 }

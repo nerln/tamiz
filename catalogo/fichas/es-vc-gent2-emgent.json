@@ -3,7 +3,7 @@
   "concesion": "concurrencia_competitiva",
   "area": "investigacion",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vc-gent2-emgent",
   "nombre": "EMGENT — doctores/as en empresas y administraciones (Plan GenT2, convocatoria 2027)",
   "subtipo": "empleo",
@@ -63,6 +63,6 @@
   "como_pedirla": "La presenta el centro de investigación o universidad en la sede electrónica de la Generalitat (sede.gva.es) con firma digital.",
   "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
   "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
-  "revisar_antes_de": "2026-11-27",
+  "revisar_antes_de": "2026-11-28",
   "confianza": "alta"
 }

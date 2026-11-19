@@ -1,0 +1,101 @@
+{
+  "id": "es-aval-ico-primera-vivienda",
+  "nombre": "Aval del ICO para la compra de la primera vivienda",
+  "tipo": "derecho",
+  "subtipo": "tramite_ventaja",
+  "area": "vivienda",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "ICO (Instituto de Crédito Oficial), con el banco adherido",
+  "ambito": "ES",
+  "resumen": "El Estado avala hasta el 20 % del préstamo hipotecario (25 % si la vivienda tiene calificación energética D o mejor), de modo que el banco pueda financiar más y tú necesites menos ahorros. Lo piden jóvenes hasta 35 años o familias con menores a cargo que compran su primera vivienda.",
+  "cuantia": {
+    "texto": "Aval del Estado de hasta el 20 % del préstamo (25 % si la vivienda tiene calificación energética D o mejor). Es una garantía, no dinero que recibes. El aval cubre los primeros 10 años.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [
+    {
+      "any_of": [
+        {
+          "campo": "calc.edad",
+          "op": "<=",
+          "valor": 35,
+          "texto": "Tener 35 años o menos",
+          "cita": "ICO: línea de avales para la primera vivienda",
+          "aclaracion": "Ninguno de los compradores puede haber cumplido 36 años al firmar. Además hay un límite de ingresos según el IPREM de tu provincia, que aquí no se puede comprobar.",
+          "no_concluyente": [
+            "cumple"
+          ]
+        },
+        {
+          "campo": "calc.hijos_menores_18",
+          "op": ">=",
+          "valor": 1,
+          "texto": "Tener hijos menores a tu cargo",
+          "cita": "ICO: línea de avales para la primera vivienda",
+          "no_concluyente": [
+            "cumple"
+          ],
+          "aclaracion": "Además hay un límite de ingresos según el IPREM de tu provincia, que aquí no se puede comprobar."
+        }
+      ],
+      "texto": "Ser joven de hasta 35 años o tener hijos menores a tu cargo"
+    },
+    {
+      "campo": "calc.anios_residencia_legal",
+      "op": ">=",
+      "valor": 2,
+      "texto": "Tener residencia legal en España desde hace al menos 2 años, sin interrupciones",
+      "cita": "ICO: línea de avales para la primera vivienda"
+    },
+    {
+      "campo": "calc.patrimonio_sin_vivienda",
+      "op": "<=",
+      "valor": 150000,
+      "texto": "No tener un patrimonio neto superior a 150.000 €",
+      "cita": "ICO: línea de avales para la primera vivienda",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Se miden ahorros y bienes sin contar tu vivienda. Las deudas no se restan aquí."
+    },
+    {
+      "campo": "vivienda.regimen",
+      "op": "not_in",
+      "valor": [
+        "propiedad",
+        "hipoteca"
+      ],
+      "texto": "No ser propietario de otra vivienda",
+      "cita": "ICO: línea de avales para la primera vivienda"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el banco apruebe el préstamo hipotecario.",
+    "Ingresos máximos: un múltiplo del IPREM de tu provincia, que sube con hijos o en familia monoparental. Precio máximo de la vivienda según tu comunidad. Máximo dos compradores. Ver la tabla del ICO."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "fin": "2027-12-31",
+    "verificado": true,
+    "fuente": "https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vivienda",
+    "nota": "El plazo para firmar los préstamos con el banco acaba el 31/12/2027. El aval cubre los primeros 10 años."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide el préstamo en un banco adherido a la línea del ICO. El banco te dice si te ajustas a sus condiciones y a los límites del aval.",
+    "url": "https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vivienda"
+  },
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "como_pedirla": "En el banco adherido a la línea del ICO.",
+  "fuente": "https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vivienda",
+  "url_oficial": "https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vivienda",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-02-17",
+  "confianza": "alta"
+}

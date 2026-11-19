@@ -1,0 +1,45 @@
+{
+  "id": "es-vc-aportacion-farmaceutica-exenciones",
+  "nombre": "Lo que pagas por los medicamentos con receta (copago) y quién no paga",
+  "tipo": "derecho",
+  "subtipo": "descuento",
+  "area": "salud_cuidados",
+  "informativa": true,
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Sistema Nacional de Salud; en la Comunitat Valenciana, Conselleria de Sanidad",
+  "ambito": "ES",
+  "resumen": "Pagas una parte del precio de los medicamentos con receta, según tu renta. Si trabajas: el 40 %, el 45 %, el 50 % o el 60 %. Si eres pensionista: el 10 %. Hay topes al mes para pensionistas y para rentas bajas, y personas que no pagan nada. Las cifras cambiaron en mayo de 2026.",
+  "cuantia": {
+    "texto": "Si trabajas, pagas el 40 % del precio con una renta de menos de 18.000 €, el 45 % de 18.000 a 60.000 €, el 50 % de 60.000 a 100.000 € y el 60 % con 100.000 € o más. Tope al mes: 8,23 € con renta de menos de 9.000 €, 18,52 € de 9.000 a 18.000 € y 61,75 € de 18.000 a 35.000 €. Los pensionistas pagan el 10 %, con tope al mes de 8,23 € (menos de 18.000 €), 13,37 € (de 18.000 a 60.000 €) o 18,52 € (de 60.000 a 100.000 €); con 100.000 € o más pagan el 60 % con tope de 61,75 €.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "La renta que cuenta es la base liquidable general y del ahorro de tu declaración de la renta (art. 102.5).",
+    "No pagan nada: quien cobra el ingreso mínimo vital, una renta de inserción o una pensión no contributiva; las personas en paro que han agotado el subsidio; los menores con una discapacidad del 33 % o más; los pensionistas con complemento a mínimos; y los tratamientos por accidente de trabajo o enfermedad profesional (art. 102.8).",
+    "Si pagas más que tu tope mensual, la comunidad autónoma te devuelve la diferencia, como máximo cada seis meses (art. 102.7)."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343",
+    "nota": "Sin fecha de cierre. Porcentajes y topes del artículo 102 de la Ley de garantías y uso racional de los medicamentos, en la redacción del Real Decreto-ley 11/2026, de 12 de mayo."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Mira en tu tarjeta sanitaria o pregunta en tu centro de salud qué porcentaje pagas y si estás entre las personas que no pagan.",
+    "url": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343",
+  "url_oficial": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-15",
+  "confianza": "alta"
+}

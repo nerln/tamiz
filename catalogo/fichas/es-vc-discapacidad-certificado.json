@@ -1,7 +1,7 @@
 {
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-27",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "area": "salud_cuidados",
   "informativa": true,
   "solicita": "persona",
@@ -12,7 +12,7 @@
   "concesion": "reglada",
   "organismo": "Generalitat Valenciana - Conselleria de Servicios Sociales, Familia e Infancia",
   "ambito": "ES-VC",
-  "resumen": "Trámite para pedir el reconocimiento del grado de discapacidad si estás empadronado en la Comunitat Valenciana. Valoran tu caso los centros CVOD de València, Alicante y Castellón.",
+  "resumen": "Trámite para pedir el reconocimiento del grado de discapacidad si estás empadronado en la Comunitat Valenciana. Valoran tu caso los centros CVOD de València, Alicante y Castellón. Si ya tienes reconocido un grado de dependencia, desde la Ley 4/2026 cuenta como discapacidad del 33 % (grado I) o del 65 % (grados II y III) para los efectos que fije la ley, sin otro trámite.",
   "cuantia": {
     "texto": "No es una ayuda en dinero: es el reconocimiento oficial (certificado y tarjeta con un 33 % o más) que da acceso a otras medidas.",
     "periodicidad": "no_monetaria"
@@ -36,7 +36,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": true,
     "fuente": "https://sede.gva.es/en/detall-tramit?id_proc=376",
-    "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses, reducido a 3 por la Ley 9/2016 (procedimiento de emergencia), según la ficha oficial (revisada el 27/10/2026); pasado el plazo, el silencio es desestimatorio. La ficha menciona también «45 días hábiles», pero en el párrafo sobre la reclamación previa, sin aclarar a qué se refiere. Si se reconoce, el grado cuenta desde la fecha de la solicitud."
+    "nota": "Se puede presentar todo el año. Plazo máximo para resolver: 6 meses, reducido a 3 por la Ley 9/2016 (procedimiento de emergencia), según la ficha oficial (revisada el 27/10/2026); pasado el plazo, el silencio es desestimatorio. La ficha menciona también «45 días hábiles», pero en el párrafo sobre la reclamación previa, sin aclarar a qué se refiere. Si se reconoce, el grado cuenta desde la fecha de la solicitud. La revisión a instancia de parte exige 2 años desde la resolución."
   },
   "compatibilidad": {
     "declarada_en_bases": false

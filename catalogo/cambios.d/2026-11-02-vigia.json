@@ -1,0 +1,62 @@
+[
+  {
+    "fecha": "2026-10-16",
+    "id": "es-discovereu-2026",
+    "tipo": "cerrada",
+    "texto": "DiscoverEU: la ronda de otoño de 2026 ha cerrado."
+  },
+  {
+    "fecha": "2026-10-21",
+    "id": "es-vc-eautom-trabajo-autonomo-mujeres-2026",
+    "tipo": "cerrada",
+    "texto": "Ayudas de LABORA a mujeres autónomas 2026: el plazo cerró el 20/10/2026."
+  },
+  {
+    "fecha": "2026-10-22",
+    "id": "es-vc-discapacidad-certificado",
+    "tipo": "actualizada",
+    "texto": "Certificado de discapacidad: añadido el plazo de resolución que indica la sede de la Generalitat."
+  },
+  {
+    "fecha": "2026-10-27",
+    "id": "es-aei-doctorados-industriales-2026",
+    "tipo": "cerrada",
+    "texto": "Doctorados Industriales 2026: el plazo cerró el 26/10/2026."
+  },
+  {
+    "fecha": "2026-10-28",
+    "id": "es-vc-gent2-degent",
+    "tipo": "cerrada",
+    "texto": "GenT (DEGENT): el plazo cerró el 27/10/2026."
+  },
+  {
+    "fecha": "2026-10-28",
+    "id": "es-vc-gent2-eigent",
+    "tipo": "cerrada",
+    "texto": "GenT (EIGENT): el plazo cerró el 27/10/2026."
+  },
+  {
+    "fecha": "2026-10-28",
+    "id": "es-vc-gent2-jigent",
+    "tipo": "cerrada",
+    "texto": "GenT (JIGENT): el plazo cerró el 27/10/2026."
+  },
+  {
+    "fecha": "2026-10-28",
+    "id": "es-vlc-primeros-pasos-2026",
+    "tipo": "cerrada",
+    "texto": "Primeros Pasos (València): el plazo cerró el 27/10/2026."
+  },
+  {
+    "fecha": "2026-10-30",
+    "id": "es-aei-torres-quevedo-2026",
+    "tipo": "cerrada",
+    "texto": "Torres Quevedo 2026: el plazo cerró el 29/10/2026."
+  },
+  {
+    "fecha": "2026-11-02",
+    "id": "es-estatal-bono-cultural-joven-2026",
+    "tipo": "cerrada",
+    "texto": "Bono Cultural Joven 2026: el plazo cerró el 31/10/2026."
+  }
+]

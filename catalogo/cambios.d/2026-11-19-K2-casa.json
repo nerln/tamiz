@@ -1,0 +1,116 @@
+[
+  {
+    "fecha": "2026-11-19",
+    "id": "es-alquiler-prorroga-extraordinaria-tope-2-rdl-29-2026",
+    "tipo": "nueva",
+    "texto": "Prórroga extraordinaria del alquiler y tope del 2 % en la subida de la renta (RDL 29/2026): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-asistencia-juridica-gratuita",
+    "tipo": "nueva",
+    "texto": "Asistencia jurídica gratuita: nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-asistencia-sanitaria-extranjeros-sin-residencia-rd-180-2026",
+    "tipo": "nueva",
+    "texto": "Asistencia sanitaria pública para personas extranjeras sin residencia legal (RD 180/2026): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-aval-ico-primera-vivienda",
+    "tipo": "nueva",
+    "texto": "Aval del ICO para la compra de la primera vivienda: nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026",
+    "tipo": "nueva",
+    "texto": "Deducción estatal del 10 % del alquiler en el IRPF (RDL 29/2026): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-pnc-jubilacion",
+    "tipo": "nueva",
+    "texto": "Pensión no contributiva de jubilación: nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-suspension-desahucios-vulnerables-rdl-29-2026",
+    "tipo": "nueva",
+    "texto": "Suspensión de desahucios de personas vulnerables (RDL 29/2026): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-aportacion-farmaceutica-exenciones",
+    "tipo": "nueva",
+    "texto": "Copago de medicamentos: nueva ficha con los porcentajes y topes en vigor desde mayo de 2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-dana-adam-vivienda-enseres-realojo-2026",
+    "tipo": "nueva",
+    "texto": "Ayuda por la dana Adam: enseres, vivienda y alquiler por realojo: nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-evha-vivienda-publica-alquiler",
+    "tipo": "nueva",
+    "texto": "Registro de demandantes de vivienda pública de alquiler (EVHA): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-incendios-2026-ayudas-vivienda-enseres",
+    "tipo": "nueva",
+    "texto": "Ayudas por los incendios forestales de 2026 (vivienda, enseres, vehículo y realojo): nueva. El plazo del incendio del 25/07 acaba el 10/11/2026 salvo prórroga."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-pei-necesidad-social",
+    "tipo": "nueva",
+    "texto": "Ayuda de emergencia social del Ayuntamiento de València (PEI): nueva."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-dependencia-reconocimiento-grado",
+    "tipo": "actualizada",
+    "texto": "Reconocimiento del grado de dependencia: el RDL 36/2026 fija 3 meses entre solicitud y resolución de la prestación desde el 12/11/2026, y la Ley 4/2026 cambia los equivalentes de discapacidad."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-dependencia-reconocimiento-grado",
+    "tipo": "actualizada",
+    "texto": "Reconocimiento del grado de dependencia en València: el RDL 36/2026 fija 3 meses desde el 12/11/2026 y la Ley 4/2026 cambia los equivalentes de discapacidad."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-dependencia-grado-pia",
+    "tipo": "actualizada",
+    "texto": "Grado de dependencia y PIA en la Comunitat Valenciana: el RDL 36/2026 fija 3 meses desde el 12/11/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-dependencia-revision-pia",
+    "tipo": "actualizada",
+    "texto": "Revisión del PIA de dependencia en València: el RDL 36/2026 fija 3 meses desde el 12/11/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-renta-valenciana-inclusion",
+    "tipo": "actualizada",
+    "texto": "Renta Valenciana de Inclusión: la Ley 2/2026 baja la edad a 31 años (antes 23 a 30 con requisitos de independencia), con entrada en vigor el 20/10/2026."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-sip-tarjeta-sanitaria-valenciana",
+    "tipo": "actualizada",
+    "texto": "Tarjeta sanitaria SIP: añadido el régimen del RD 180/2026 para personas sin residencia legal con 90 días de residencia."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vc-discapacidad-certificado",
+    "tipo": "actualizada",
+    "texto": "Certificado de discapacidad: tener reconocido un grado de dependencia cuenta como discapacidad del 33 %."
+  }
+]

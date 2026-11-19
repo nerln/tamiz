@@ -1,0 +1,14 @@
+{
+  "autonoma-38": [
+    {"id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026", "porque": "Alquila su vivienda habitual y su ingreso bruto individual esta entre 25.001 y 30.000 euros, asi que puede tener una base imponible inferior a 33.007,20 euros. La condicion de no tener otra vivienda a menos de 50 km no se mide, como ya ocurre en la deduccion autonomica admitida."}
+  ],
+  "doctoranda-28-ue": [
+    {"id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026", "porque": "Alquila su vivienda habitual y su ingreso bruto individual (9.001-12.000 euros) esta muy por debajo de 33.007,20 euros. La condicion de la otra vivienda a menos de 50 km no se mide."},
+    {"id": "es-asistencia-juridica-gratuita", "porque": "Vive sola (un miembro del hogar) con ingresos entre 9.001 y 12.000 euros, por debajo de 16.800 euros: cumple el limite de ingresos de la Ley 1/1996. El patrimonio no se mide aqui."},
+    {"id": "es-vc-evha-vivienda-publica-alquiler", "porque": "Vive en la Comunitat Valenciana, alquila y sus ingresos estan por debajo de 37.800 euros (4,5 veces el IPREM con 14 pagas; cifra no verificada en el Decreto 106/2021): puede optar a la inscripcion. La necesidad de vivienda, la residencia legal y los ingresos netos no se miden aqui."}
+  ],
+  "parado-50-alquiler": [
+    {"id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026", "porque": "Alquila su vivienda habitual y su ingreso bruto (21.001-25.000 euros) esta por debajo de 33.007,20 euros: puede tener una base imponible dentro del limite. La condicion de la otra vivienda a menos de 50 km no se mide."},
+    {"id": "es-vc-evha-vivienda-publica-alquiler", "porque": "Vive en la Comunitat Valenciana, alquila y sus ingresos estan por debajo de 37.800 euros (cifra no verificada en el Decreto 106/2021): puede optar a la inscripcion. La necesidad de vivienda, la residencia legal y los ingresos netos no se miden aqui."}
+  ]
+}

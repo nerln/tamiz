@@ -1,0 +1,79 @@
+{
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "ambito": "ES",
+  "ayuda_humana": [
+    "labora",
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
+  "area": "empleo",
+  "id": "es-sepe-subsidio-mayores-52",
+  "nombre": "Subsidio por desempleo para personas de 52 años o más",
+  "organismo": "SEPE - Servicio Público de Empleo Estatal",
+  "resumen": "Subsidio hasta la jubilación para personas de 52 años o más sin empleo, con pocas rentas y que cumplen los requisitos de pensión por cotizaciones.",
+  "cuantia": {
+    "texto": "80 % del IPREM: 480 € al mes durante todo el periodo reconocido (IPREM 2026 de 600 €).",
+    "periodicidad": "mensual"
+  },
+  "requisitos": [
+    {
+      "campo": "calc.edad",
+      "op": ">=",
+      "valor": 52,
+      "texto": "Tener 52 años o más en la fecha en que empezaste a estar en desempleo",
+      "cita": "SEPE, subsidio para personas desempleadas de 52 años o más: tener 52 años en la fecha de la situación de desempleo",
+      "aclaracion": "Se mide a esa fecha, no a hoy. Si no estás seguro, mira la página oficial."
+    },
+    {
+      "campo": "empleo.situaciones",
+      "op": "contains",
+      "valor": "desempleado",
+      "texto": "Estar en desempleo",
+      "cita": "SEPE, subsidio para personas de 52 años: situación legal de desempleo",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El SEPE también admite trabajar a tiempo parcial con una suma de jornadas inferior a una jornada completa. Si es tu caso, mira la página oficial."
+    },
+    {
+      "campo": "empleo.meses_cotizados_6_anios",
+      "op": ">=",
+      "valor": 72,
+      "texto": "Haber cotizado por desempleo al menos seis años",
+      "cita": "SEPE, subsidio para personas de 52 años o más: seis años de cotizaciones por desempleo a lo largo de la vida laboral",
+      "no_concluyente": [
+        "cumple",
+        "no_cumple"
+      ],
+      "aclaracion": "Aquí miramos solo los últimos 6 años. Además hay que tener todos los requisitos de la pensión de jubilación salvo la edad, entre ellos 15 años cotizados en total: confírmalo en la página oficial."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Estar en situación legal de desempleo desde el 1 de noviembre de 2024 o después y haber cotizado al menos 90 días, o haber agotado una prestación contributiva por desempleo el 1 de noviembre de 2024 o después",
+    "Cumplir todos los requisitos de una pensión contributiva de jubilación, salvo la edad, y haber cotizado en España por desempleo al menos seis años a lo largo de la vida laboral",
+    "Carencia de rentas propias (límite de 915,75 € al mes, 75 % del SMI 2026) en la fecha de la solicitud",
+    "No haber percibido ni agotado la Renta Activa de Inserción, la prestación por cese de actividad o el subsidio extraordinario por desempleo"
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/tengo-mas-de-52.html",
+    "nota": "Se pide en los quince días siguientes a la situación de desempleo. La declaración de rentas se repite cada 12 meses."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide el subsidio en la sede electrónica del SEPE o con cita previa, en los quince días siguientes a quedarte sin empleo.",
+    "url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/solicitud-de-prestaciones.html"
+  },
+  "como_pedirla": "Sede electrónica del SEPE (certificado digital, DNI electrónico o Cl@ve) o cita previa en una oficina de prestaciones.",
+  "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/tengo-mas-de-52.html",
+  "url_oficial": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/tengo-mas-de-52.html",
+  "confianza": "alta"
+}

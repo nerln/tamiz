@@ -1,0 +1,64 @@
+{
+  "id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026",
+  "nombre": "Deducción estatal del 10 % del alquiler de la vivienda habitual en el IRPF (RDL 29/2026)",
+  "tipo": "derecho",
+  "subtipo": "deduccion_fiscal",
+  "area": "vivienda",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Agencia Tributaria (declaración de la Renta)",
+  "ambito": "ES",
+  "resumen": "Si pagas alquiler por tu vivienda habitual y tu base imponible es menor de 33.007,20 € al año, puedes deducirte el 10 % de lo pagado en la declaración de la Renta.",
+  "cuantia": {
+    "texto": "El 10 % de lo pagado en alquiler durante el año. La base de la deducción es como máximo de 11.630 €, así que la deducción llega como mucho a 1.163 € al año.",
+    "importe_eur": 1163,
+    "periodicidad": "anual"
+  },
+  "requisitos": [
+    {
+      "campo": "vivienda.regimen",
+      "op": "==",
+      "valor": "alquiler",
+      "texto": "Pagar alquiler de tu vivienda habitual",
+      "cita": "Art. 6 Cuatro RDL 29/2026 (art. 68.6 Ley 35/2006)"
+    },
+    {
+      "campo": "calc.ingresos_individuales",
+      "op": "<=",
+      "valor": 33007.2,
+      "texto": "Tener una base imponible inferior a 33.007,20 € al año",
+      "cita": "Art. 6 Cuatro RDL 29/2026 (art. 68.6 Ley 35/2006)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Lo que se mide es la base imponible: el bruto menos gastos y reducciones. Un bruto más alto puede dar una base más baja."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "No tener en propiedad otra vivienda a menos de 50 km de la alquilada, durante al menos la mitad del año."
+  ],
+  "plazo": {
+    "tipo": "convocatoria_anual",
+    "mes_habitual": 4,
+    "verificado": false,
+    "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+    "nota": "La Renta 2026 se presenta en 2027, y las fechas de la campaña aún no están publicadas. La campaña suele abrirse en abril. El RDL dice que los cambios valen desde el 08/10/2026; no está claro si la deducción cuenta todo el año 2026."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Revisa la deducción en el borrador de la Renta, en la sede de la Agencia Tributaria, cuando abra la campaña.",
+    "url": "https://sede.agenciatributaria.gob.es"
+  },
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "como_pedirla": "En la declaración de la Renta, con el borrador de la Agencia Tributaria.",
+  "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+  "url_oficial": "https://sede.agenciatributaria.gob.es",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-03-31",
+  "confianza": "alta"
+}

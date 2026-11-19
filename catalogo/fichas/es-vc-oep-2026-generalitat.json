@@ -1,0 +1,44 @@
+{
+  "tipo": "oportunidad",
+  "subtipo": "empleo",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "persona",
+  "ambito": "ES-VC",
+  "ayuda_humana": [
+    "labora",
+    "ccoo-pv"
+  ],
+  "informativa": true,
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
+  "area": "empleo_publico",
+  "id": "es-vc-oep-2026-generalitat",
+  "nombre": "Oferta de Empleo Público 2026 de la Generalitat Valenciana",
+  "organismo": "Generalitat Valenciana - Conselleria de Economía, Hacienda y Administración Pública (Función Pública)",
+  "resumen": "La Generalitat ofrece 2.671 plazas en 2026, 1.603 de turno libre. Cada cuerpo tiene su convocatoria, con sus propias fechas, en el DOGV.",
+  "cuantia": {
+    "texto": "El sueldo depende del cuerpo o escala. Lo indica cada convocatoria.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "Los requisitos de cada cuerpo los fija su convocatoria, publicada en el DOGV"
+  ],
+  "plazo": {
+    "tipo": "convocatoria_anual",
+    "verificado": false,
+    "nota": "Cada cuerpo abre su plazo en su convocatoria, publicada en el DOGV. La oferta de 2026 se publicó el 9/02/2026."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Mira la oferta y sigue las convocatorias de cada cuerpo en el DOGV.",
+    "url": "https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110054"
+  },
+  "como_pedirla": "Según la convocatoria de cada cuerpo, normalmente por la sede electrónica de la Generalitat.",
+  "fuente": "https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110054",
+  "url_oficial": "https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110054",
+  "confianza": "alta"
+}

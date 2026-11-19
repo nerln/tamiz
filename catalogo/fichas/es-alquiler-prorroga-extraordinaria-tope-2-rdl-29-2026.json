@@ -1,0 +1,70 @@
+{
+  "id": "es-alquiler-prorroga-extraordinaria-tope-2-rdl-29-2026",
+  "nombre": "Prórroga extraordinaria del alquiler y tope del 2 % en la subida de la renta (RDL 29/2026)",
+  "tipo": "derecho",
+  "subtipo": "tramite_ventaja",
+  "area": "vivienda",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Gobierno de España (RDL 29/2026): se aplica entre inquilino y arrendador",
+  "ambito": "ES",
+  "resumen": "Si tu contrato de alquiler de vivienda habitual acaba antes del 31/12/2028 y estás al corriente de pago, puedes pedir hasta 2 años más con las mismas condiciones. El arrendador puede negarse si ha comunicado que necesita la vivienda. Y hasta el 31/12/2027 la subida anual de la renta no puede pasar del 2 % si no hay un nuevo pacto.",
+  "cuantia": {
+    "texto": "Hasta 2 años más de contrato, con las mismas condiciones. Las subidas de renta no pueden pasar del 2 % hasta el 31/12/2027, salvo nuevo acuerdo.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [
+    {
+      "campo": "vivienda.regimen",
+      "op": "==",
+      "valor": "alquiler",
+      "texto": "Alquilar una vivienda entera como vivienda habitual",
+      "cita": "Disp. final 5.ª RDL 29/2026",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Para la prórroga también hay que mirar la fecha de fin del contrato y el pago al corriente: esos datos no se miden aquí."
+    },
+    {
+      "campo": "vivienda.contrato_a_su_nombre",
+      "op": "==",
+      "valor": true,
+      "texto": "Tener el contrato a tu nombre (solo o con otra persona)",
+      "cita": "Disp. final 5.ª RDL 29/2026",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Para la prórroga también hay que mirar la fecha de fin del contrato y el pago al corriente: esos datos no se miden aquí."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el contrato sea de vivienda habitual de la LAU, vigente el 08/10/2026, y que su prórroga acabe antes del 31/12/2028 (o termine la tácita).",
+    "Estar al corriente de pago de la renta, y haberlo estado cada mes durante los ocho meses anteriores.",
+    "No aplica si se acuerda una renta nueva inferior en al menos un 5 %.",
+    "El arrendador puede negarse a la prórroga si ha comunicado que necesita ocupar la vivienda (disposición final 5.1).",
+    "Si la renta ya supera el límite del índice de referencia, no hay ningún aumento (disposición final 6.a)."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+    "nota": "Sin fecha de cierre. La prórroga vale para contratos que acaben antes del 31/12/2028. El tope del 2 % vale para las subidas entre el 08/10/2026 y el 31/12/2027. En vigor desde el 08/10/2026."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide por escrito al arrendador la prórroga extraordinaria, con copia del contrato, y guarda la prueba de envío.",
+    "url": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "Comunicación por escrito al arrendador, con copia del contrato.",
+  "fuente": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+  "url_oficial": "https://www.boe.es/eli/es/rdl/2026/10/06/29",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "confianza": "alta"
+}

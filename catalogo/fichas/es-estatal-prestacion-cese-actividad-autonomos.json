@@ -5,7 +5,7 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-estatal-prestacion-cese-actividad-autonomos",
   "nombre": "Prestación por cese de actividad de los autónomos",
   "tipo": "derecho",
@@ -83,6 +83,6 @@
   "como_pedirla": "A la mutua colaboradora con la Seguridad Social con la que tengas la cobertura de contingencias profesionales (o la entidad gestora).",
   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
   "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
-  "revisar_antes_de": "2027-01-27",
+  "revisar_antes_de": "2027-01-02",
   "confianza": "alta"
 }

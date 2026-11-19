@@ -5,8 +5,8 @@
   "solicita": "persona",
   "ambito": "ES",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "confianza": "alta",
   "area": "extranjeria",
   "id": "es-arraigo-socioformativo",
@@ -14,7 +14,7 @@
   "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones - Oficinas de Extranjería",
   "resumen": "Permiso de residencia de un año para quien lleva al menos 2 años en España de forma continuada y está matriculado en estudios reglados (secundaria postobligatoria, certificados profesionales de FP o educación de personas adultas) o se compromete a una formación de los servicios públicos de empleo, con informe de integración social. Permite trabajar por cuenta ajena hasta 30 horas semanales.",
   "cuantia": {
-    "texto": "Un año de autorización de residencia temporal (art. 125.2 y 132 del Reglamento), prorrogable. La tasa es el modelo 790 código 052, epígrafe 2.3.1; el importe no está comprobado aquí.",
+    "texto": "Un año de autorización de residencia temporal (art. 125.2 y 132 del Reglamento), prorrogable. Tasa: modelo 790 código 052, epígrafe 2.3.1, 38,28 € (Orden PJC/617/2025). Después, la tarjeta (TIE) cuesta 16,08 € (modelo 790 código 012).",
     "periodicidad": "no_monetaria",
     "duracion_meses_max": 12
   },
@@ -108,7 +108,8 @@
     "Las ausencias de España durante los 2 años de permanencia no pueden pasar de 90 días (Hoja informativa del Ministerio, abril de 2026)",
     "Carecer de antecedentes penales en España y en los países donde has residido los 5 últimos años, por delitos que también lo sean en España (art. 126.d y 130.2 Reglamento)",
     "No suponer una amenaza para el orden público, la seguridad o la salud pública, no figurar como rechazable en países con convenio y no estar dentro de un plazo de compromiso de no retorno (art. 126.c, e, f)",
-    "Pagar la tasa (modelo 790 código 052, epígrafe 2.3.1) en los 10 días hábiles siguientes a presentar la solicitud (Hoja informativa del Ministerio)"
+    "Pagar la tasa (modelo 790 código 052, epígrafe 2.3.1) en los 10 días hábiles siguientes a presentar la solicitud (Hoja informativa del Ministerio)",
+    "En València, el informe lo emite el Ayuntamiento (procedimiento BS.IM.15). Pide competencias básicas en castellano o valenciano y una formación (escuela de acogida o estudios reglados de al menos un curso completo)."
   ],
   "plazo": {
     "tipo": "abierto_todo_el_ano",
@@ -120,7 +121,7 @@
     "declarada_en_bases": false
   },
   "siguiente_paso": {
-    "texto": "Reúne los documentos de la Hoja informativa y presenta el formulario EX-10 en la Oficina de Extranjería de tu provincia o por la sede electrónica del Ministerio de Política Territorial y Memoria Democrática (Mercurio).",
+    "texto": "Reúne los documentos de la Hoja informativa y presenta el formulario EX-10 en la Oficina de Extranjería de tu provincia o por la sede electrónica del Ministerio de Política Territorial y Memoria Democrática (Mercurio). En València, mira también el informe de integración (BS.IM.15).",
     "url": "https://www.inclusion.gob.es/web/migraciones/w/30.-autorizacion-residencia-temporal-por-circunstancias-excepcionales.-arraigo-socioformativo"
   },
   "ayuda_humana": [

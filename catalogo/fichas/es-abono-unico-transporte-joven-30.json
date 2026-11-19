@@ -1,0 +1,100 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-15",
+  "id": "es-abono-unico-transporte-joven-30",
+  "nombre": "Abono Único de transporte para jóvenes hasta 26 años (Cercanías, Media Distancia y autobuses estatales)",
+  "tipo": "derecho",
+  "subtipo": "descuento",
+  "concesion": "no_aplica",
+  "organismo": "Ministerio de Transportes y Movilidad Sostenible",
+  "ambito": "ES",
+  "area": "jovenes_ocio",
+  "informativa": false,
+  "resumen": "Un abono mensual para Cercanías, Media Distancia y autobuses interurbanos estatales. Los jóvenes hasta 26 años pagan un precio reducido.",
+  "cuantia": {
+    "texto": "Descuento para jóvenes hasta 26 años sobre el precio del abono de adulto. No hemos podido comprobar el importe exacto en transportes.gob.es: consúltalo allí o en los canales de Renfe.",
+    "periodicidad": "mensual"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.pais",
+      "op": "==",
+      "valor": "ES",
+      "texto": "Vivir en España",
+      "cita": "Orden TRM/910/2026 (BOE-A-2026-18418)"
+    },
+    {
+      "any_of": [
+        {
+          "campo": "calc.edad",
+          "op": "<=",
+          "valor": 25,
+          "texto": "Tener hasta 25 años",
+          "cita": "Orden TRM/910/2026 (BOE-A-2026-18418)"
+        },
+        {
+          "campo": "calc.edad",
+          "op": "==",
+          "valor": 26,
+          "texto": "Tener 26 años: entra solo si naciste en 2000 o después",
+          "cita": "Orden TRM/910/2026 (BOE-A-2026-18418)",
+          "no_concluyente": [
+            "cumple"
+          ],
+          "aclaracion": "La orden cuenta el año en que tienes 26 años. Si naciste en 1999 no entras; si naciste en 2000 sí. Consulta la orden."
+        }
+      ],
+      "texto": "Tener hasta 26 años (cuenta el año en que tienes 26)"
+    },
+    {
+      "campo": "situacion_administrativa.tipo",
+      "op": "in",
+      "valor": [
+        "nacional",
+        "ciudadano_ue",
+        "ciudadano_ue_permanente",
+        "ciudadano_ue_sin_registro",
+        "familiar_ue",
+        "familiar_ue_permanente",
+        "residencia_temporal",
+        "residencia_larga_duracion",
+        "residencia_larga_duracion_ue",
+        "proteccion_internacional_solicitante",
+        "proteccion_internacional",
+        "proteccion_temporal",
+        "residencia_art50_tue"
+      ],
+      "texto": "Tener nacionalidad española o residencia legal en España",
+      "cita": "Orden TRM/910/2026 (BOE-A-2026-18418)",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Solo vale para Cercanías, Media Distancia (no alta velocidad) y autobuses estatales.",
+    "Es un abono nominativo: se compra a nombre de la persona que lo usa."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18418",
+    "nota": "La Orden no fija fecha de fin. Vale desde el 02/09/2026. Mira si hay novedades para 2027."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Consulta cómo comprar el abono en los canales de Renfe y del Ministerio de Transportes.",
+    "url": "https://sede.transportes.gob.es/"
+  },
+  "como_pedirla": "Se compra en los canales de Renfe y del Ministerio de Transportes.",
+  "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18418",
+  "url_oficial": "https://sede.transportes.gob.es/",
+  "confianza": "alta"
+}

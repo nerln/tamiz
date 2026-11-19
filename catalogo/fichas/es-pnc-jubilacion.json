@@ -1,0 +1,80 @@
+{
+  "id": "es-pnc-jubilacion",
+  "nombre": "Pensión no contributiva de jubilación",
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "area": "servicios_sociales",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Imserso y Generalitat Valenciana (Conselleria de Servicios Sociales, Familia e Infancia)",
+  "ambito": "ES",
+  "resumen": "Pensión para personas de 65 años o más con ingresos bajos y residencia en España de al menos 10 años, dos de ellos seguidos justo antes de pedirla.",
+  "cuantia": {
+    "texto": "Hasta 8.803,20 € al año en 2026 (14 pagas de 628,80 €). El mínimo es 2.200,80 € al año.",
+    "importe_eur": 8803.2,
+    "periodicidad": "anual"
+  },
+  "requisitos": [
+    {
+      "campo": "calc.edad",
+      "op": ">=",
+      "valor": 65,
+      "texto": "Tener 65 años o más",
+      "cita": "Imserso: requisitos de jubilación"
+    },
+    {
+      "campo": "calc.anios_residencia_legal",
+      "op": ">=",
+      "valor": 10,
+      "texto": "Haber vivido en España 10 años, dos de ellos seguidos justo antes de pedirla",
+      "cita": "Imserso: requisitos de jubilación",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Los 10 años se cuentan desde los 16 años de edad, no solo con la residencia legal actual. Tu perfil mide la residencia legal."
+    },
+    {
+      "campo": "calc.ingresos_individuales",
+      "op": "<",
+      "valor": 8803.2,
+      "texto": "Tener ingresos anuales propios inferiores a 8.803,20 € (si vives con otras personas, el límite cambia)",
+      "cita": "Imserso: carencia de rentas 2026",
+      "no_concluyente": [
+        "cumple",
+        "no_cumple"
+      ],
+      "aclaracion": "Si convives con otras personas, se miran los ingresos de toda la unidad económica y el límite cambia: aquí solo se mira tu ingreso, así que no se puede decidir."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Ingresos y patrimonio de toda la unidad económica: los límites son más altos si convives con otras personas.",
+    "Tener residencia legal en España con el documento en vigor."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos",
+    "nota": "Se puede pedir todo el año. El importe de 2027 no está publicado: se revisará cuando se apruebe."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "compatible_con": [],
+    "incompatible_con": [],
+    "texto": "No se puede cobrar a la vez la pensión de jubilación y la de invalidez no contributiva, ni la asignación por hijo con discapacidad de 65 % o más.",
+    "fuente": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos"
+  },
+  "siguiente_paso": {
+    "texto": "Pide la pensión en la Conselleria de Servicios Sociales, Familia e Infancia. Antes, pide orientación en los servicios sociales de tu ayuntamiento.",
+    "url": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "Solicitud en la Conselleria de Servicios Sociales, Familia e Infancia (Comunitat Valenciana).",
+  "fuente": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos",
+  "url_oficial": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-15",
+  "confianza": "alta"
+}

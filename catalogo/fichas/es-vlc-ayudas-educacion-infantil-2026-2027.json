@@ -1,0 +1,72 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-03-01",
+  "id": "es-vlc-ayudas-educacion-infantil-2026-2027",
+  "nombre": "Ayudas de Educación Infantil 0-3 y 3-5 años (Ayuntamiento de València), curso 2026-2027",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "concesion": "desconocida",
+  "organismo": "Ayuntamiento de València, Servicio de Educación",
+  "ambito": "ES-VC",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Ayudas de comedor, horario anticipado y escuela de verano para los de 0 a 3 años, y ayuda a la cuota mensual para los de 3 a 5, en escuelas de la ciudad. La solicitud 2026-2027 ya está cerrada.",
+  "cuantia": {
+    "texto": "El importe lo fija la convocatoria de 2026, que no hemos podido leer: consúltalo en las bases del Ayuntamiento.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.municipio_ine",
+      "op": "==",
+      "valor": "46250",
+      "texto": "Estar empadronado en València",
+      "cita": "Procedimiento ED.AY.55 del Ayuntamiento de València",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Hay excepciones para quien se muda por trabajo o adopción. Compruébalo en las bases."
+    },
+    {
+      "campo": "calc.hijos_menores_18",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener un hijo de 0 a 5 años en una escuela infantil",
+      "cita": "Procedimiento ED.AY.55 del Ayuntamiento de València",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo cuenta si el niño tiene entre 0 y 5 años y va a una escuela autorizada del término municipal."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que la escuela esté en el término municipal de València y esté autorizada por la Conselleria.",
+    "Que el menor y los padres estén empadronados en València desde la solicitud hasta el final del curso, con excepciones.",
+    "Estar al corriente con Hacienda y con la Seguridad Social, y sin deudas con el Ayuntamiento.",
+    "Cumplir el límite de renta anual familiar de las bases (las cifras no se han leído)."
+  ],
+  "plazo": {
+    "tipo": "cerrado",
+    "inicio": "2026-03-27",
+    "fin": "2026-04-27",
+    "mes_habitual": 3,
+    "verificado": false,
+    "fuente": "https://sede.valencia.es/sede/registro/procedimiento/ED.AY.55?lang=1",
+    "nota": "Solicitud 2026-2027 cerrada: del 27/03 al 27/04/2026. Subsanación del 06 al 21/10/2026. Resolución en tres meses; sin respuesta, se entiende denegada."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Consulta la sede del Ayuntamiento en marzo de 2027, cuando suele abrirse la convocatoria del curso siguiente.",
+    "url": "https://sede.valencia.es/sede/registro/procedimiento/ED.AY.55?lang=1"
+  },
+  "fuente": "https://sede.valencia.es/sede/registro/procedimiento/ED.AY.55?lang=1",
+  "url_oficial": "https://sede.valencia.es/sede/registro/procedimiento/ED.AY.55?lang=1",
+  "confianza": "alta"
+}

@@ -1,0 +1,84 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-03-02",
+  "id": "es-vlc-ayuda-natalidad-conciliacion-2026",
+  "nombre": "Ayuda de natalidad y conciliación familiar (València, 2026)",
+  "tipo": "derecho",
+  "subtipo": "subvencion",
+  "concesion": "reglada",
+  "organismo": "Ayuntamiento de València, Derechos Sociales e Inclusión",
+  "ambito": "ES-VC",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "El Ayuntamiento de València da 400 € por cada menor nacido, adoptado o acogido en 2026, si la familia vive en la ciudad. Se pide dentro de dos meses desde el nacimiento.",
+  "cuantia": {
+    "texto": "400 € por cada menor nacido, adoptado o acogido en 2026. Es un pago único por menor.",
+    "importe_eur": 400,
+    "periodicidad": "unica"
+  },
+  "requisitos": [
+    {
+      "campo": "calc.hijos_menores_3",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener un hijo o hija de menos de 3 años",
+      "cita": "Acuerdo de la Junta de Gobierno Local del 24/10/2025 (procedimiento PA.AY.15)",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo cuenta si el menor nació, fue adoptado o acogido en 2026. El sitio no tiene la fecha exacta."
+    },
+    {
+      "campo": "residencia.municipio_ine",
+      "op": "==",
+      "valor": "46250",
+      "texto": "Estar empadronado en València",
+      "cita": "Procedimiento PA.AY.15 del Ayuntamiento de València",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Si te mudaste a València después del nacimiento, mira las bases."
+    },
+    {
+      "campo": "calc.anios_empadronado",
+      "op": ">=",
+      "valor": 4,
+      "texto": "Llevar al menos 4 años empadronado en València al nacer el menor",
+      "cita": "Procedimiento PA.AY.15 del Ayuntamiento de València",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "El sitio mide el empadronamiento en tu municipio actual, no en el momento del nacimiento."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el menor esté empadronado en València, y que la persona solicitante sea su madre, padre, adoptante, acogedor o tutor.",
+    "Que la solicitud se presente dentro de los dos meses desde el nacimiento, la adopción o el acogimiento, y como máximo el 01/03/2027.",
+    "Estar al corriente con Hacienda y con la Seguridad Social, y sin subvenciones municipales sin justificar.",
+    "Ser titular de la cuenta donde se ingresa la ayuda, o que el otro progenitor lo autorice."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-01-01",
+    "fin": "2027-03-01",
+    "verificado": false,
+    "fuente": "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1",
+    "nota": "Abierta del 01/01/2026 al 01/03/2027 inclusive, y en todo caso dentro de los dos meses desde el nacimiento. Resolución en tres meses; sin respuesta, se entiende denegada."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide la ayuda online con firma digital en la sede electrónica del Ayuntamiento, o en persona con el formulario oficial.",
+    "url": "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1"
+  },
+  "como_pedirla": "Online con firma digital en la sede electrónica, o en persona con el modelo oficial (en algunos casos con cita previa). Documentos: DNI, NIE o pasaporte; libro de familia o certificado de nacimiento; titularidad de la cuenta; anexos de declaraciones y autorizaciones. Contacto: ayudasnatalidad@valencia.es.",
+  "fuente": "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1",
+  "url_oficial": "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1",
+  "confianza": "alta"
+}

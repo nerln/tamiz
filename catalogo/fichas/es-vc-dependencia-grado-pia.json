@@ -1,8 +1,8 @@
 {
   "solicita": "persona",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-27",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "id": "es-vc-dependencia-grado-pia",
   "area": "salud_cuidados",
   "informativa": true,
@@ -35,7 +35,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": true,
     "fuente": "https://sede.gva.es/es/detall-tramit?id_proc=G3256",
-    "nota": "Se puede pedir durante todo el año. Resolución del grado: 3 meses desde el registro de entrada; PIA: 3 meses desde la resolución de grado. Pasados 6 meses sin resolución, la sede indica silencio estimatorio."
+    "nota": "Se puede pedir durante todo el año. Resolución del grado: 3 meses desde el registro de entrada; PIA: 3 meses desde la resolución de grado. Pasados 6 meses sin resolución, la sede indica silencio estimatorio. Desde el 12/11/2026 la ley estatal fija 3 meses (no 6) entre la solicitud y la resolución de la prestación (Real Decreto-ley 36/2026, disposición final 1.ª); la sede de la Generalitat seguía indicando 6 meses el 19/11/2026."
   },
   "compatibilidad": {
     "declarada_en_bases": false

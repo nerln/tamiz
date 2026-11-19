@@ -1,0 +1,92 @@
+[
+  {
+    "fecha": "2026-11-19",
+    "id": "es-arraigo-social",
+    "tipo": "actualizada",
+    "texto": "Tasa de 38,28 € (modelo 790 código 052) y aviso del informe de integración social en València."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-arraigo-socioformativo",
+    "tipo": "actualizada",
+    "texto": "Tasa de 38,28 € (modelo 790 código 052) y aviso del informe de integración social en València."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-arraigo-sociolaboral",
+    "tipo": "actualizada",
+    "texto": "Tasa de 38,28 € (modelo 790 código 052) y TIE de 16,08 € añadidas a la ficha."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-certificado-registro-ciudadano-ue",
+    "tipo": "actualizada",
+    "texto": "Tasa de 12 € (modelo 790 código 012), antes sin importe."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-nacionalidad-residencia-2-anos-iberoamericanos",
+    "tipo": "actualizada",
+    "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-nacionalidad-residencia-1-ano",
+    "tipo": "actualizada",
+    "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-nacionalidad-residencia-10-anos",
+    "tipo": "actualizada",
+    "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-homologacion-titulo-universitario-extranjero",
+    "tipo": "actualizada",
+    "texto": "Las nuevas solicitudes están suspendidas de forma temporal (sede cerrada desde el 22/10/2026): el plazo ya no figura como abierto todo el año y no se indica fecha de reapertura."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-reagrupacion-familiar",
+    "tipo": "actualizada",
+    "texto": "Tasa de 10,94 € y TIE de 16,08 € en la primera concesión."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-residencia-larga-duracion-derechos",
+    "tipo": "actualizada",
+    "texto": "Tasa de 21,87 € y TIE de larga duración de 21,87 €."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-arraigo-familiar",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: arraigo familiar para madres, padres o tutores de menores de la UE, del EEE o de Suiza."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-arraigo-segunda-oportunidad",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: permiso de un año y trabajo para quien tuvo una autorización en los dos últimos años."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-tarjeta-residencia-familiar-ciudadano-ue",
+    "tipo": "nueva",
+    "texto": "Nueva ficha informativa: tarjeta para familiares de ciudadanos de la UE, con tasa de 12 €."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-vlc-informe-integracion-social-arraigo",
+    "tipo": "nueva",
+    "texto": "Nueva ficha: informe de integración social del Ayuntamiento de València para el arraigo."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "es-ccse-dele-examenes-nacionalidad",
+    "tipo": "nueva",
+    "texto": "Nueva ficha informativa: exámenes CCSE y DELE para la nacionalidad; inscripciones 2027 desde el 18 y el 23 de noviembre de 2026."
+  }
+]

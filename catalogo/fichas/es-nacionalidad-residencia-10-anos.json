@@ -5,8 +5,8 @@
   "solicita": "persona",
   "ambito": "ES",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-07",
   "confianza": "alta",
   "area": "extranjeria",
   "id": "es-nacionalidad-residencia-10-anos",
@@ -14,7 +14,7 @@
   "organismo": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes - Dirección General de Seguridad Jurídica y Fe Pública",
   "resumen": "Es el plazo general para pedir la nacionalidad por residencia: 10 años de residencia legal, continuada e inmediatamente anterior a la solicitud. Hay que probar buena conducta cívica e integración (exámenes CCSE y DELE A2, con dispensas) y renunciar a la nacionalidad anterior, salvo excepciones. Hay plazos más cortos para otros grupos.",
   "cuantia": {
-    "texto": "Sin importe de ayuda. Se pagan la tasa de la solicitud y los exámenes del Instituto Cervantes; los importes actuales no están comprobados aquí: míralos en la sede del Ministerio y en el Instituto Cervantes.",
+    "texto": "Tasa de la solicitud (modelo 790-026): 104,05 €. Los exámenes del Instituto Cervantes tienen un precio propio, que aquí no está comprobado.",
     "periodicidad": "no_monetaria"
   },
   "requisitos": [
@@ -69,7 +69,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": true,
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047",
-    "nota": "No hay convocatoria: el procedimiento empieza cuando presentas la solicitud (art. 4 del RD 1004/2015). Se resuelve en máximo 1 año; si pasa sin respuesta expresa, se entiende desestimada (art. 11.3)."
+    "nota": "No hay convocatoria: el procedimiento empieza cuando presentas la solicitud (art. 4 del RD 1004/2015). Se resuelve en máximo 1 año; si pasa sin respuesta expresa, se entiende desestimada (art. 11.3). Inscripciones 2027: el CCSE abre el 23/11/2026 y el DELE el 18/11/2026 (Instituto Cervantes)."
   },
   "compatibilidad": {
     "declarada_en_bases": true,

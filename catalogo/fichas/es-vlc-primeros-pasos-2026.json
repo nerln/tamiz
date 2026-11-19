@@ -5,7 +5,7 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vlc-primeros-pasos-2026",
   "nombre": "Primeros Pasos 2026: ayuda a autónomos por nacimiento o adopción (Ajuntament de València)",
   "tipo": "oportunidad",
@@ -64,9 +64,10 @@
     "tipo": "cerrado",
     "inicio": "2026-10-08",
     "fin": "2026-10-27",
-    "verificado": false,
+    "verificado": true,
     "mes_habitual": 10,
-    "nota": "Convocatoria de 2026 cerrada el 27/10/2026 (20 días naturales desde el día siguiente a la publicación del extracto en el BOP n.º 193 de 07/10/2026, base 6.3), según la página del Ajuntament de València. No consta una nueva convocatoria."
+    "nota": "Convocatoria de 2026 cerrada el 27/10/2026 (20 días naturales desde el día siguiente a la publicación del extracto en el BOP n.º 193 de 07/10/2026, base 6.3), según la página del Ajuntament de València. No consta una nueva convocatoria.",
+    "fuente": "https://www.valencia.es/cas/campa%C3%B1as-municipales/-/content/subvencion-autonomos-nacimiento-adopcion-primeros-pasos"
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -82,6 +83,6 @@
   "como_pedirla": "Solo por vía telemática en la sede electrónica del Ajuntament de València («Iniciar trámite»), con firma electrónica avanzada.",
   "fuente": "https://sede.valencia.es/sede/descarga/doc/DOCUMENT_1_20260010704231",
   "url_oficial": "https://www.valencia.es/cas/campañas-municipales/-/content/subvencion-autonomos-nacimiento-adopcion-primeros-pasos",
-  "revisar_antes_de": "2027-09-01",
+  "revisar_antes_de": "2027-09-30",
   "confianza": "alta"
 }

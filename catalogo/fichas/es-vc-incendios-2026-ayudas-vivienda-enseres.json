@@ -1,0 +1,63 @@
+{
+  "id": "es-vc-incendios-2026-ayudas-vivienda-enseres",
+  "nombre": "Ayudas por los incendios forestales de 2026: vivienda, enseres, vehículo y alquiler por realojo",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "area": "vivienda",
+  "concesion": "orden_de_llegada",
+  "solicita": "persona",
+  "organismo": "Generalitat Valenciana (Presidencia, Conselleria de Vivienda, AVSRE y Agencia Tributaria Valenciana)",
+  "ambito": "ES-VC",
+  "resumen": "Ayudas directas para quien perdió o dañó su vivienda, sus enseres o su coche en los incendios de julio y agosto de 2026 en esos municipios, y para quien tuvo que alquilar otra vivienda. Una sola solicitud sirve para pedir varias ayudas.",
+  "cuantia": {
+    "texto": "Destrucción total de la vivienda habitual: 20.000 €. Daños estructurales: 15.000 €. Daños no estructurales: 6.000 €. Enseres en la vivienda habitual: 3.000 € por persona. Realojo: 800 € al mes, hasta 14 mensualidades. Los vehículos tienen importe según el anexo II.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "campo": "residencia.region",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Vivir en la Comunitat Valenciana, en uno de los municipios afectados del anexo I",
+      "cita": "Art. undécimo Decreto 114/2026",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo se mira la comunidad. El municipio afectado (anexo I) no se puede comprobar aquí."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que la vivienda, los enseres o el vehículo estén en uno de los municipios del anexo I: incendio de julio (La Vall d'Uixó, Betxí, Onda, La Vilavella, Artana, Eslida, Aín, Alcudia de Veo, Tales, Alfondeguilla, Nules, Chóvar), de Tírig (Tírig, Catí, Albocàsser, Culla, La Salzadella) y de Segorbe (Segorbe, Gátova).",
+    "Tener la vivienda en propiedad, usufructo, alquiler u ocupación con título suficiente, o tener daños en enseres o en un vehículo en la fecha del incendio.",
+    "Para el realojo: no tener otra vivienda adecuada ni segunda residencia a más de 30 km."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-08-10",
+    "fin": "2026-11-10",
+    "verificado": false,
+    "fuente": "https://sede.gva.es/es/inicio/procedimientos?id_proc=G113419",
+    "nota": "Incendio del 25/07 (12 municipios principales, art. vigesimo segundo Decreto 114/2026, sede G113419): plazo de tres meses desde el 10/08/2026, cerrado el 10/11/2026 salvo prórroga. Tírig y Segorbe: la sede muestra abierto hasta el 07/12/2026. Resolución en dos meses desde el día siguiente al fin del plazo de presentación; si no hay respuesta, se entiende desestimada."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "compatible_con": [],
+    "incompatible_con": [],
+    "texto": "La ayuda por enseres se puede combinar con la de vivienda. Las de destrucción total, daños estructurales y daños no estructurales no se pueden cobrar a la vez por la misma vivienda.",
+    "fuente": "https://dogv.gva.es/datos/2026/08/01/pdf/2026_26120_es.pdf"
+  },
+  "siguiente_paso": {
+    "texto": "Para el incendio del 25/07 el plazo acabó el 10/11/2026 salvo prórroga. Si tu vivienda está en Tírig o Segorbe, confirma en la sede electrónica el plazo hasta el 07/12/2026. Pide orientación en el ayuntamiento.",
+    "url": "https://sede.gva.es/es/inicio/procedimientos?id_proc=G113419"
+  },
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "como_pedirla": "Por la sede electrónica de la Generalitat, con una sola solicitud.",
+  "fuente": "https://dogv.gva.es/datos/2026/08/01/pdf/2026_26120_es.pdf",
+  "url_oficial": "https://sede.gva.es/es/inicio/procedimientos?id_proc=G113419",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-12-07",
+  "confianza": "alta"
+}

@@ -1,5 +1,6 @@
 // La pagina di apertura: che cos'è, cosa non è, i prossimi plazos con data e area, i link alle altre pagine.
 import { el, fechaLarga, giorniTra, esFinTecnico, sinFinTecnicoEn, simbolo, areaValida, nombreArea } from "./dom.js";
+import { hueco } from "../extras.js";
 
 export function renderInicio(ctx) {
   const { catalogo, hoy } = ctx;
@@ -55,6 +56,8 @@ export function renderInicio(ctx) {
               onclick: () => ctx.cargarEjemplo("rodrigo") })))),
       el("div", { class: "portada-figura", "aria-hidden": "true" }, simbolo("simbolo simbolo-portada"))),
 
+    hueco(el, "buscador"),
+
     el("section", { class: "pasos", "aria-labelledby": "como-funciona" },
       el("h2", { id: "como-funciona", text: "Cómo funciona" }),
       el("ol", { class: "lista-pasos" },
@@ -68,6 +71,10 @@ export function renderInicio(ctx) {
       proximos.length
         ? el("ul", { class: "lista-plazos" }, proximos.map(({ f }) => vocePlazo(f)))
         : el("p", { text: "No hay plazos que se abran o cierren en los próximos 60 días." })),
+
+    hueco(el, "ahora"),
+    hueco(el, "guias"),
+    hueco(el, "cifras"),
 
     el("nav", { class: "accesos-bloque", "aria-labelledby": "mas-para-consultar" },
       el("h2", { id: "mas-para-consultar", text: "Más para consultar" }),

@@ -1,8 +1,8 @@
 {
   "solicita": "persona",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-27",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "area": "familia",
   "id": "es-vc-titulo-familia-monoparental",
   "nombre": "Título de familia monoparental (alta o renovación) y carné",
@@ -23,6 +23,17 @@
       "valor": "ES-VC",
       "texto": "Residir en un municipio de la Comunitat Valenciana",
       "cita": "Sede de la Generalitat, procedimiento 17032 (12 meses ininterrumpidos antes de la solicitud)"
+    },
+    {
+      "campo": "calc.meses_empadronado",
+      "op": ">=",
+      "valor": 12,
+      "texto": "Haber vivido en la Comunitat Valenciana al menos 12 meses seguidos antes de la solicitud",
+      "cita": "Sede de la Generalitat, trámite 17032 (residencia efectiva en la Comunitat Valenciana)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "El sitio mide el empadronamiento en tu municipio actual. Si llevas menos de 12 meses, puede que hayas vivido antes en la Comunitat: mira las bases."
     },
     {
       "campo": "hogar.monoparental",

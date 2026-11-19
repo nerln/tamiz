@@ -5,8 +5,8 @@
   "solicita": "persona",
   "ambito": "ES",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "confianza": "alta",
   "area": "extranjeria",
   "id": "es-reagrupacion-familiar",
@@ -14,7 +14,7 @@
   "organismo": "Ministerio de Inclusión, Seguridad Social y Migraciones - Oficinas de Extranjería",
   "resumen": "Una persona extranjera con residencia en España puede pedir que su familia viva con ella: cónyuge o pareja, hijos menores de 18 años (o mayores que no pueden valerse por sí mismos) y, en casos concretos, ascendientes mayores de 65 años a su cargo. Pide recursos fijos, vivienda adecuada y seguro de enfermedad. La solicitud la presenta la persona que reagrupa.",
   "cuantia": {
-    "texto": "Sin importe de ayuda. Recursos que hay que acreditar: el 150 % del IPREM mensual para la persona que reagrupa y un familiar, más el 50 % del IPREM por cada miembro adicional (art. 67.1 Reglamento). Para un menor, hay una cuantía menor: el 110 % de la renta garantizada anual del IMV para dos miembros, siendo uno menor, y un 10 % más por cada menor adicional. La tasa es el modelo 790 código 052, epígrafe 2.1.2; su importe no está comprobado aquí.",
+    "texto": "Sin importe de ayuda. Recursos que hay que acreditar: el 150 % del IPREM mensual para la persona que reagrupa y un familiar, más el 50 % del IPREM por cada miembro adicional (art. 67.1 Reglamento). Para un menor, hay una cuantía menor: el 110 % de la renta garantizada anual del IMV para dos miembros, siendo uno menor, y un 10 % más por cada menor adicional. Tasa: modelo 790 código 052, epígrafe 2.1.2, 10,94 € (Orden PJC/617/2025). TIE de la primera concesión: 16,08 €.",
     "periodicidad": "no_monetaria"
   },
   "requisitos": [

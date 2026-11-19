@@ -1022,6 +1022,20 @@ const ENCAJA_AMMESSE = {
     "es-vlc-empadronamiento", "es-sip-tarjeta-sanitaria-valenciana", "es-vc-labora-inscripcion-demandante"],
   "pensionista-70-propietaria": ["es-vlc-empadronamiento", "es-sip-tarjeta-sanitaria-valenciana"],
 };
+// Le schede aggiunte dopo l'ondata universale stanno in tests/guardia.d/<lotto>.json, un file per lotto
+// (così due lotti non toccano le stesse righe): { "<profilo tipico>": [{ "id": "<scheda>", "porque": "<perché
+// quel profilo può davvero chiederla>" }] }. Senza «porque» la voce non vale.
+const DIR_GUARDIA = "tests/guardia.d/";
+for (const f of readdirSync(new URL(DIR_GUARDIA, RAIZ)).filter((x) => x.endsWith(".json")).sort()) {
+  for (const [nome, voci] of Object.entries(leer(DIR_GUARDIA + f))) {
+    assert.ok(nome in ENCAJA_AMMESSE, `${f}: profilo tipico sconosciuto ${nome}`);
+    for (const v of voci) {
+      assert.ok(typeof v.id === "string" && typeof v.porque === "string" && v.porque.trim().length >= 20,
+        `${f}: ogni voce vuole id e un «porque» di almeno 20 caratteri (${JSON.stringify(v)})`);
+      ENCAJA_AMMESSE[nome].push(v.id);
+    }
+  }
+}
 const encajan = (res) => res.fichas.filter((v) => v.estado === "encaja").map((v) => v.id);
 
 describe("guardia U5: gli otto profili tipici contro il catalogo vero", () => {

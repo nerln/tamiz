@@ -8,15 +8,15 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
   "area": "empleo",
   "id": "es-sepe-subsidio-cotizaciones-insuficientes",
   "nombre": "Subsidio por desempleo por cotizaciones insuficientes (menos de un año trabajado)",
   "organismo": "SEPE - Servicio Público de Empleo Estatal",
   "resumen": "Subsidio para quien ha trabajado al menos 90 días pero no los 360 que pide el paro contributivo, está en desempleo desde el 1/11/2024 y acredita carencia de rentas y/o responsabilidades familiares.",
   "cuantia": {
-    "texto": "Porcentaje del IPREM mensual: 95 % los primeros 180 días, 90 % del día 181 al 360 y 80 % desde el día 361 (la página del SEPE no da el importe en euros). Duración sin responsabilidades familiares: 3 meses con 90 días cotizados, 4 con 120, 5 con 150 y 6 con 180; con responsabilidades familiares, hasta 21 meses.",
+    "texto": "Porcentaje del IPREM mensual: 95 % los primeros 180 días, 90 % del día 181 al 360 y 80 % desde el día 361. En euros al mes (IPREM 2026 de 600 €): 570 € los primeros 180 días, 540 € del día 181 al 360 y 480 € desde el día 361. Duración sin responsabilidades familiares: 3 meses con 90 días cotizados, 4 con 120, 5 con 150 y 6 con 180; con responsabilidades familiares, hasta 21 meses.",
     "periodicidad": "mensual",
     "duracion_meses_max": 21
   },
@@ -51,7 +51,7 @@
   ],
   "requisitos_no_evaluables": [
     "Estar en situación legal de desempleo a partir del 1/11/2024 y no tener derecho a la prestación contributiva",
-    "Carencia de rentas propias y/o responsabilidades familiares, mantenidas en la solicitud y en las prórrogas (la página remite a otra, no leída, para el límite de rentas); los 21 meses exigen responsabilidades familiares pero no carencia de rentas",
+    "Carencia de rentas propias y/o responsabilidades familiares, mantenidas en la solicitud y en las prórrogas. Límite de renta: 915,75 € al mes (75 % del SMI 2026), según la página de cuantías del SEPE; los 21 meses exigen responsabilidades familiares pero no carencia de rentas",
     "Firmar el acuerdo de actividad y estar inscrito como demandante de empleo cuando se resuelve",
     "Firmar una declaración responsable de las rentas del mes natural anterior, propias y de la unidad familiar",
     "Si has trabajado después: cese involuntario (por cuenta propia) o en situación legal de desempleo (por cuenta ajena)",

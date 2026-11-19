@@ -5,7 +5,7 @@
     "labora"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
+  "leido_por_agente": "2026-11-19",
   "id": "es-vc-eautom-trabajo-autonomo-mujeres-2026",
   "nombre": "Ayudas al mantenimiento del trabajo autónomo de mujeres 2026 (LABORA)",
   "tipo": "oportunidad",
@@ -34,7 +34,7 @@
     "fin": "2026-10-20",
     "verificado": true,
     "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
-    "nota": "Convocatoria de 2026 cerrada el 20/10/2026 (apartado sexto de la resolución del 5/10/2026). La página de LABORA aún la muestra como abierta. No consta una nueva convocatoria."
+    "nota": "Convocatoria de 2026 cerrada el 20/10/2026 (apartado sexto de la resolución del 5/10/2026). LABORA la muestra como cerrada. No consta una nueva convocatoria."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -50,6 +50,6 @@
   "como_pedirla": "Solo por vía telemática en la sede electrónica de la Generalitat (sede.gva.es), con certificado reconocido de persona física.",
   "fuente": "https://dogv.gva.es/datos/2026/10/08/pdf/2026_31508_es.pdf",
   "url_oficial": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026",
-  "revisar_antes_de": "2027-09-01",
+  "revisar_antes_de": "2027-01-31",
   "confianza": "alta"
 }

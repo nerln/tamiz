@@ -1,0 +1,73 @@
+{
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "ambito": "ES",
+  "ayuda_humana": [
+    "labora",
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "area": "empleo",
+  "id": "es-sepe-compatibilidad-prestacion-autonomo",
+  "nombre": "Compatibilidad de la prestación por desempleo con el trabajo por cuenta propia",
+  "organismo": "SEPE - Servicio Público de Empleo Estatal",
+  "resumen": "Si cobras el paro y empiezas como autónomo, la prestación se suspende mientras dura la actividad. Si te acoges a la compatibilidad, cobras el 100 % de la cuantía durante un máximo de 270 días (o lo que te quede, si es menos). Si la actividad dura 60 meses o más, la prestación se extingue.",
+  "cuantia": {
+    "texto": "Con la compatibilidad cobras el 100 % de la cuantía de la prestación durante un máximo de 270 días (o el tiempo que te quede, si es menor), con el descuento del IRPF si corresponde y sin cuotas a la Seguridad Social a cargo de la prestación.",
+    "periodicidad": "mensual"
+  },
+  "requisitos": [
+    {
+      "campo": "empleo.cobra_prestacion",
+      "op": "==",
+      "valor": true,
+      "texto": "Estar cobrando la prestación contributiva por desempleo (no un subsidio)",
+      "cita": "SEPE, trabajo como autónomo: estar cobrando una prestación contributiva e iniciar una actividad por cuenta propia",
+      "aclaracion": "Aquí no distinguimos entre prestación contributiva y subsidio. Esta ficha vale solo si cobras la prestación contributiva: si cobras un subsidio, mira la página oficial del SEPE.",
+      "no_concluyente": [
+        "cumple"
+      ]
+    },
+    {
+      "campo": "empleo.situaciones",
+      "op": "contains",
+      "valor": "autonomo",
+      "texto": "Trabajar como autónomo/a (por cuenta propia)",
+      "cita": "SEPE, trabajo como autónomo: actividad por cuenta propia",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Si todavía no has empezado la actividad, el perfil no puede saberlo: mira la página oficial del SEPE."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que la actividad por cuenta propia dure menos de 60 meses; si dura 60 meses o más, la prestación se extingue",
+    "Si cesas por completo en la actividad, tienes 15 días hábiles para volver a pedir la prestación",
+    "La compatibilidad termina si haces un trabajo por cuenta ajena, a tiempo completo o parcial",
+    "Que tu último trabajo no haya sido como autónomo/a",
+    "Que no hayas usado ni capitalizado la prestación en los 24 meses anteriores",
+    "Que no te des de alta en una sociedad mercantil",
+    "Que no tengas un contrato con tu antiguo empleador"
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html",
+    "nota": "Pide la compatibilidad en un plazo improrrogable de 15 días desde el inicio de la actividad. Para volver a cobrar la prestación después del cese en el trabajo por cuenta propia, el plazo es de 15 días hábiles desde el cese."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Consulta en el SEPE la compatibilidad antes de darte de alta como autónomo.",
+    "url": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html"
+  },
+  "como_pedirla": "Sede electrónica del SEPE o cita previa en una oficina de prestaciones.",
+  "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html",
+  "url_oficial": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html",
+  "confianza": "alta"
+}

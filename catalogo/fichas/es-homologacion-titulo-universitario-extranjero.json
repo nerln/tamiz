@@ -10,7 +10,7 @@
   "ambito": "ES",
   "resumen": "Para que un título universitario extranjero valga en España: homologación a un título español si da acceso a una profesión regulada, o declaración de equivalencia al nivel de Grado o Máster. Solo títulos oficiales ya terminados. Se pide en la sede del Ministerio de Universidades.",
   "cuantia": {
-    "texto": "Hay que pagar la tasa 107 (modelo 790), por internet o con el formulario 107; desde fuera de España, por transferencia. El Ministerio no publica el importe en las páginas que hemos leído. Una vez pagada no se devuelve, salvo error de la Administración.",
+    "texto": "Tasa 107 (modelo 790): 166,50 €, igual para homologación y para declaración de equivalencia. Se paga por internet o con el formulario 107; desde fuera de España, por transferencia. Una vez pagada no se devuelve, salvo error de la Administración.",
     "periodicidad": "unica"
   },
   "requisitos": [
@@ -55,10 +55,10 @@
     "El doctorado y las especialidades de Ciencias de la Salud siguen otros caminos (universidades y Ministerio de Sanidad)"
   ],
   "plazo": {
-    "tipo": "abierto_todo_el_ano",
+    "tipo": "cerrado",
     "verificado": false,
     "fuente": "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1030",
-    "nota": "Sin fecha límite: la sede del Ministerio lo marca como «trámite abierto permanentemente». Plazo para resolver: 6 meses desde la entrada en el registro; sin respuesta, se entiende desestimada (art. 18.3 RD 889/2022)."
+    "nota": "La sede del Ministerio figura cerrada desde el 22/10/2026. Las solicitudes nuevas están suspendidas de forma temporal, mientras pone en marcha un sistema nuevo (aviso del 13/11/2026), y la página no indica fecha de reapertura. Los expedientes en curso siguen su trámite. Plazo para resolver: 6 meses (art. 18.3 RD 889/2022); sin respuesta, se entiende desestimada."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -68,7 +68,7 @@
     "fuente": "https://universidades.sede.gob.es/fichero-publico/descargar/id/2922"
   },
   "siguiente_paso": {
-    "texto": "Elige homologación (profesión regulada) o equivalencia (nivel de Grado o Máster) y presenta la solicitud en la sede electrónica del Ministerio de Universidades, con el pago de la tasa 107.",
+    "texto": "Antes de preparar documentos, mira la página de la sede del Ministerio: la sede figura cerrada desde el 22/10/2026 y las solicitudes nuevas están suspendidas de forma temporal. Cuando vuelvan a abrir, elige homologación o equivalencia y presenta la solicitud con el pago de la tasa 107.",
     "url": "https://universidades.sede.gob.es/procedimientos/portada/ida/3513/idp/1030"
   },
   "ayuda_humana": [
@@ -78,7 +78,7 @@
   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045",
   "url_oficial": "https://universidades.sede.gob.es/",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-19",
   "confianza": "alta"
 }

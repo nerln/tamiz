@@ -1,0 +1,14 @@
+{
+  "estudiante-grado-21-habitacion": [
+    {
+      "id": "es-abono-unico-transporte-joven-30",
+      "porque": "El Abono Único vale para cualquier joven hasta 26 años con nacionalidad o residencia legal en España (Orden TRM/910/2026); un estudiante de 21 años con residencia española lo puede pedir."
+    }
+  ],
+  "joven-19-fp": [
+    {
+      "id": "es-abono-unico-transporte-joven-30",
+      "porque": "El Abono Único vale para cualquier joven hasta 26 años con nacionalidad o residencia legal en España (Orden TRM/910/2026); un joven de 19 años con nacionalidad española lo puede pedir."
+    }
+  ]
+}

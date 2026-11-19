@@ -1,0 +1,83 @@
+{
+  "id": "es-aei-pta-personal-tecnico-gestion-2026",
+  "nombre": "PTA 2026 — ayudas para contratar personal técnico y de gestión de I+D+i",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "area": "investigacion",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "otro",
+  "organismo": "Ministerio de Ciencia, Innovación y Universidades — Agencia Estatal de Investigación",
+  "ambito": "ES",
+  "resumen": "La AEI paga una parte del contrato de tres años de una persona técnica o de gestión en un centro de I+D. La persona y el centro presentan la solicitud juntos, cada uno en su plazo.",
+  "cuantia": {
+    "texto": "Ayuda anual de 19.600 € si tienes un título universitario, o de 16.300 € si tienes un Técnico Superior. El contrato debe pagar un salario bruto mínimo de 25.400 € al año (universitario) o de 21.200 € (Técnico Superior). Duración: 3 años. Convocatoria 2026 (resolución de 30/09/2026).",
+    "periodicidad": "anual",
+    "duracion_meses_max": 36
+  },
+  "requisitos": [
+    {
+      "campo": "estudios.nivel_max",
+      "op": "in",
+      "valor": [
+        "fp_superior",
+        "grado",
+        "master",
+        "doctorado"
+      ],
+      "texto": "Tener un título universitario o un Técnico Superior de FP",
+      "cita": "Art. 6.1.a de la convocatoria PTA 2026 (resolución de 30/09/2026)"
+    },
+    {
+      "campo": "vinculos.entidad_trabajo.tipo",
+      "op": "not_in",
+      "valor": [
+        "universidad_publica",
+        "universidad_privada",
+        "organismo_publico_investigacion",
+        "centro_investigacion",
+        "hospital_o_instituto_sanitario"
+      ],
+      "texto": "No estar contratado/a por el centro de I+D que presenta la solicitud",
+      "cita": "Art. 6.1.c de la convocatoria PTA 2026 (resolución de 30/09/2026)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Tamiz no sabe qué centro presentará la solicitud. Si ya trabajas en un centro de I+D, comprueba que no sea el mismo que te contrataría con la ayuda."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Firmar tu formulario dentro del plazo de la persona, hasta el 10/12/2026 a las 14:00 (art. 13).",
+    "No estar disfrutando, ni haber disfrutado, de un contrato cofinanciado por esta actuación en convocatorias anteriores (art. 6.1.b).",
+    "No tener vínculo laboral con la entidad que solicita la ayuda en la fecha de presentación (art. 6.1.c)."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-11-24",
+    "fin": "2026-12-10",
+    "verificado": true,
+    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-31902",
+    "nota": "Tú rellenas y firmas tu formulario del 24/11 al 10/12/2026 a las 14:00 (hora peninsular). El centro firma y presenta la solicitud hasta el 17/12/2026 a las 14:00. Fechas según el BOE del 02/10/2026 (BOE-B-2026-31902)."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "incompatible_con": [],
+    "compatible_con": [],
+    "texto": "Los contratos financiados son incompatibles con cualquier otro contrato laboral de la persona contratada mientras dure la ayuda (art. 11.1).",
+    "fuente": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1529804"
+  },
+  "siguiente_paso": {
+    "texto": "Habla con el centro de I+D que quiere contratarte. Del 24/11 al 10/12/2026 rellena y firma tu formulario en las aplicaciones de la AEI; el centro presenta la solicitud antes del 17/12/2026.",
+    "url": "https://www.aei.gob.es/aplicaciones-interes"
+  },
+  "ayuda_humana": [
+    "universitat-de-valencia"
+  ],
+  "como_pedirla": "Aplicaciones telemáticas de la AEI. La persona firma su formulario; la entidad presenta la solicitud con la firma electrónica de su representante legal (art. 13).",
+  "fuente": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1529804",
+  "url_oficial": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-personal-tecnico-gestion-idi-2026-0",
+  "bdns": "918648",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-12-11",
+  "confianza": "alta"
+}

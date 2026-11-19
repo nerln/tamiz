@@ -10,7 +10,7 @@
   "ambito": "ES",
   "resumen": "Quien es nacional de origen de un país iberoamericano (también Andorra, Filipinas, Guinea Ecuatorial o Portugal) solo necesita 2 años de residencia legal en vez de 10, y no tiene que renunciar a su nacionalidad. Hay que aprobar el examen CCSE; los paraguayos no hacen el DELE A2. El Ministerio puede denegarla por orden público o interés nacional.",
   "cuantia": {
-    "texto": "Sin importe de ayuda. Se paga la tasa de la solicitud (modelo 790-026) y el examen CCSE del Instituto Cervantes; los importes actuales no están comprobados aquí: míralos en la sede del Ministerio y en el Instituto Cervantes.",
+    "texto": "Tasa de la solicitud (modelo 790-026): 104,05 €. Los exámenes del Instituto Cervantes tienen un precio propio, que aquí no está comprobado.",
     "periodicidad": "no_monetaria"
   },
   "requisitos": [
@@ -71,7 +71,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": true,
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047",
-    "nota": "No hay convocatoria: el procedimiento empieza cuando la persona presenta la solicitud (art. 4 del RD 1004/2015). Se resuelve en máximo 1 año; si pasa sin respuesta expresa, se entiende desestimada (art. 11.3). Tras la concesión hay 180 días para la jura o promesa y la inscripción en el Registro Civil (FAQ del Ministerio, 24/03/2026)."
+    "nota": "No hay convocatoria: el procedimiento empieza cuando la persona presenta la solicitud (art. 4 del RD 1004/2015). Se resuelve en máximo 1 año; si pasa sin respuesta expresa, se entiende desestimada (art. 11.3). Tras la concesión hay 180 días para la jura o promesa y la inscripción en el Registro Civil (FAQ del Ministerio, 24/03/2026). Inscripciones 2027: el CCSE abre el 23/11/2026 y el DELE el 18/11/2026 (Instituto Cervantes)."
   },
   "compatibilidad": {
     "declarada_en_bases": true,
@@ -92,7 +92,7 @@
   "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
   "url_oficial": "https://sede.mjusticia.gob.es/es/tramites/nacionalidad-espanola",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-12",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-07",
   "confianza": "alta"
 }

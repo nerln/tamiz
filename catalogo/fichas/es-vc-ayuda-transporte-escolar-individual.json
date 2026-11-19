@@ -4,8 +4,8 @@
     "servicios-sociales-valencia"
   ],
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-01-27",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-06-30",
   "id": "es-vc-ayuda-transporte-escolar-individual",
   "nombre": "Ayudas individuales de transporte escolar (Generalitat Valenciana)",
   "tipo": "oportunidad",
@@ -53,7 +53,8 @@
     "fin": "2026-07-31",
     "mes_habitual": 7,
     "verificado": false,
-    "nota": "Curso 2026/2027: solicitud del 02 al 31/07/2026, cerrada. Quien se incorpore por circunstancias excepcionales puede pedirla en 10 días hábiles desde la matrícula, si hay fondos. Se abrió en julio; orientativo. El DOGV 10395 (resuelvo cuarto, punto 3) fija el plazo ordinario desde el día siguiente a la publicación (02/07/2026) hasta que acabe el periodo de matrícula del centro; la sede lo muestra cerrado el 31/07/2026."
+    "nota": "Curso 2026/2027: solicitud del 02 al 31/07/2026, cerrada. Quien se incorpore por circunstancias excepcionales puede pedirla en 10 días hábiles desde la matrícula, si hay fondos. Se abrió en julio; orientativo. El DOGV 10395 (resuelvo cuarto, punto 3) fija el plazo ordinario desde el día siguiente a la publicación (02/07/2026) hasta que acabe el periodo de matrícula del centro; la sede lo muestra cerrado el 31/07/2026.",
+    "fuente": "https://sede.gva.es/es/detall-tramit?id_proc=G1244"
   },
   "compatibilidad": {
     "declarada_en_bases": true,

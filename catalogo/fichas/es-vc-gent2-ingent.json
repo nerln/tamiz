@@ -1,0 +1,93 @@
+{
+  "id": "es-vc-gent2-ingent",
+  "nombre": "INGENT 2027 — doctorado industrial de excelencia (Plan GenT2, Generalitat Valenciana)",
+  "tipo": "oportunidad",
+  "subtipo": "formacion_remunerada",
+  "area": "investigacion",
+  "concesion": "concurrencia_competitiva",
+  "solicita": "otro",
+  "organismo": "Generalitat Valenciana — Conselleria de Educación, Cultura y Universidades",
+  "ambito": "ES-VC",
+  "resumen": "La Generalitat financia un contrato predoctoral de hasta tres años para hacer la tesis dentro de un proyecto de una empresa o de una administración valenciana. Al final, la empresa o la administración debe contratarte al menos un año.",
+  "cuantia": {
+    "texto": "Contribución máxima de 43.000 € el primer año y de 41.000 € los siguientes, con un costo anual del contrato de 38.600 € y un salario bruto mínimo de 29.692 € al año. Matrícula de doctorado: hasta 2.000 € el primer año. Estancias fuera de la Comunitat Valenciana: hasta 2.400 € al año. Duración máxima: 36 meses.",
+    "periodicidad": "anual",
+    "duracion_meses_max": 36
+  },
+  "requisitos": [
+    {
+      "campo": "estudios.nivel_max",
+      "op": "in",
+      "valor": [
+        "grado",
+        "master"
+      ],
+      "texto": "Tener una licenciatura, ingeniería, grado o diplomatura, o un máster",
+      "cita": "Art. 45 de la Orden 7/2025 (DOGV 10098, 30/04/2025)"
+    },
+    {
+      "campo": "estudios.nivel_max",
+      "op": "!=",
+      "valor": "doctorado",
+      "texto": "No tener el título de doctor/a",
+      "cita": "Art. 45.2.b de la Orden 7/2025 (DOGV 10098, 30/04/2025)"
+    },
+    {
+      "campo": "estudios.matriculado_en",
+      "op": "==",
+      "valor": "doctorado",
+      "texto": "Estar admitido/a o preadmitido/a en un programa de doctorado de una universidad valenciana",
+      "cita": "Art. 45.2.a de la Orden 7/2025 (DOGV 10098, 30/04/2025)",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Tamiz no sabe si ya te han admitido o preadmitido. Si todavía no tienes la admisión, compruébalo con el programa de doctorado de una universidad valenciana."
+    },
+    {
+      "campo": "vinculos.entidad_estudios.ambito",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Estudiar el doctorado en una universidad valenciana",
+      "cita": "Art. 45.2.a de la Orden 7/2025 y Anexo IV, tercero.3.b de la convocatoria",
+      "no_concluyente": [
+        "no_cumple"
+      ],
+      "aclaracion": "Tamiz no sabe en qué comunidad está tu programa de doctorado. Compruébalo con la universidad."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Tener un proyecto de tesis doctoral en una empresa o administración pública valenciana, con convenio (art. 44.4).",
+    "Tener un director o directora de tesis con título de doctor y vínculo con el centro de investigación o la universidad.",
+    "No haber disfrutado antes de una ayuda o beca predoctoral por más de un año (art. 45.2.c).",
+    "Compromiso de la empresa o administración de contratarte al menos un año al terminar la ayuda."
+  ],
+  "plazo": {
+    "tipo": "fechas",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-27",
+    "verificado": true,
+    "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
+    "nota": "Del 2 al 27/11/2026 (resuelvo cuarto.d de la resolución de 23/09/2026). La presenta el centro o la universidad, con el director o directora de tesis, en la sede electrónica de la Generalitat."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": true,
+    "incompatible_con": [],
+    "compatible_con": [],
+    "texto": "Es incompatible con cualquier otra subvención, beca o contrato de naturaleza análoga (Anexo IV, segundo.1).",
+    "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf"
+  },
+  "siguiente_paso": {
+    "texto": "Habla con una universidad valenciana y con una empresa o administración valenciana que pueda contratarte. Antes del 27/11/2026 el centro o la universidad presenta la solicitud en la sede electrónica de la Generalitat.",
+    "url": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1"
+  },
+  "ayuda_humana": [
+    "universitat-de-valencia"
+  ],
+  "como_pedirla": "Sede electrónica de la Generalitat (sede.gva.es), presentada por el centro o la universidad con firma electrónica.",
+  "fuente": "https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf",
+  "url_oficial": "https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2026-11-28",
+  "confianza": "alta"
+}

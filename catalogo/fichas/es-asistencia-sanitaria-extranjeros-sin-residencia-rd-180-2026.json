@@ -1,0 +1,48 @@
+{
+  "id": "es-asistencia-sanitaria-extranjeros-sin-residencia-rd-180-2026",
+  "nombre": "Asistencia sanitaria pública para personas extranjeras sin residencia legal (Real Decreto 180/2026)",
+  "tipo": "derecho",
+  "subtipo": "servicio_gratuito",
+  "area": "salud_cuidados",
+  "informativa": true,
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Ministerio de Sanidad y Conselleria de Sanidad (Generalitat Valenciana)",
+  "ambito": "ES",
+  "resumen": "Si vives en España sin permiso de residencia pero puedes probar que llevas aquí al menos 90 días, puedes pedir la atención sanitaria pública con una declaración responsable. La resolución llega en 3 meses y, si no contestan, se entiende concedida.",
+  "cuantia": {
+    "texto": "Atención sanitaria pública. No tiene importe en dinero.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [],
+  "requisitos_no_evaluables": [
+    "No tener permiso de residencia en vigor.",
+    "Vivir en España al menos 90 días y poder demostrarlo.",
+    "No poder exportar la cobertura sanitaria desde tu país, ni tener obligación de acreditar cobertura por otra vía.",
+    "Documentos: pasaporte u otro documento de identidad y volante de empadronamiento en un municipio de una comunidad autónoma. Si no te puedes empadronar, se admiten otras pruebas (matrícula escolar, registro de servicios sociales, facturas de suministros...)."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": true,
+    "fuente": "https://www.boe.es/eli/es/rd/2026/03/11/180",
+    "nota": "Se puede pedir todo el año. La resolución se dicta en 3 meses; si no contestan, se entiende concedida."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide cita en tu centro de salud y lleva la declaración responsable, tu documento y el volante de empadronamiento.",
+    "url": "https://www.boe.es/eli/es/rd/2026/03/11/180"
+  },
+  "ayuda_humana": [
+    "accem",
+    "cepaim"
+  ],
+  "como_pedirla": "En el centro de salud, con declaración responsable.",
+  "fuente": "https://www.boe.es/eli/es/rd/2026/03/11/180",
+  "url_oficial": "https://www.boe.es/eli/es/rd/2026/03/11/180",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "confianza": "alta"
+}

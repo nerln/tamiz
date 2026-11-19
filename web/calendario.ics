@@ -10,91 +10,28 @@ X-WR-CALDESC:Plazos leídos en el texto oficial. Compruébalos siempre en l
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:es-vc-eautom-trabajo-autonomo-mujeres-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Plazo: Ayudas al mantenimiento del trabajo autónomo de mujeres 202
- 6 — solicitud de la persona
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-eautom-trabaj
- o-autonomo-mujeres-2026. Fecha leída en el texto oficial el 14/10/2026\; 
- compruébala en la fuente: https://dogv.gva.es/datos/2026/10/08/pdf/2026_3
- 1508_es.pdf. No es un texto oficial.
-URL:https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-o
- cupacio-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-aei-doctorados-industriales-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:Plazo: Doctorados Industriales 2026 — la presenta la empresa
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-doctorados-i
- ndustriales-2026. Fecha leída en el texto oficial el 14/10/2026\; compru
- ébala en la fuente: https://www.aei.gob.es/sites/default/files/convocator
- y_info/file/2026-09/Resoluci%C3%B3n%20convocatoria%20DIN%202026_fda.pdf. N
- o es un texto oficial.
-URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-cont
- ratos-formacion-doctores-doctoras-empresas-otras-20
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-aei-torres-quevedo-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:Plazo: Torres Quevedo 2026 — la presenta la empresa
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-torres-queve
- do-2026. Fecha leída en el texto oficial el 14/10/2026\; compruébala en 
- la fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/ass
- istants/2026-09/Resoluci%C3%B3n%20convocatoria%20PTQ%202026_firmada_0.pdf.
-  No es un texto oficial.
-URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-cont
- ratos-torres-quevedo-ptq-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-estatal-bono-cultural-joven-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Plazo: Bono Cultural Joven 2026 — solicitud de la persona
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-estatal-bono-cul
- tural-joven-2026. Fecha leída en el texto oficial el 14/10/2026\; compru
- ébala en la fuente: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-2
- 1271. No es un texto oficial.
-URL:https://bonoculturajoven.gob.es/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-aei-fpu-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Plazo: FPU 2026 — solicitud de la persona
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-fpu-2026. Fe
- cha leída en el texto oficial el 14/10/2026\; compruébala en la fuente: 
- https://www.aei.gob.es/sites/default/files/convocatory_info/assistants/202
- 6-09/convocatoria%20FPU%202026_firmada.pdf. No es un texto oficial.
-URL:https://www.aei.gob.es/en/announcements/announcements-finder/ayudas-for
- macion-profesorado-universitario-fpu-2026
+UID:es-vc-aest-estancias-empresas-2027.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Plazo: AEST 2027 — solicitud de la persona
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-aest-estancia
+ s-empresas-2027. Fecha leída en el texto oficial el 19/11/2026\; comprué
+ bala en la fuente: https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.
+ pdf. No es un texto oficial.
+URL:https://ceice.gva.es/va/web/ciencia/convocatories_2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:es-vc-apostd-2027.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Plazo: APOSTD — solicitud de la persona
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-apostd-2027. 
- Fecha leída en el texto oficial el 14/10/2026\; compruébala en la fuente
+ Fecha leída en el texto oficial el 19/11/2026\; compruébala en la fuente
  : https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf. No es un tex
  to oficial.
 URL:https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf
@@ -102,14 +39,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:es-aei-pid2026-predoctorales.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Plazo: Proyectos de Generación de Conocimiento 2026 y contratos pr
  edoctorales asociados — la presenta la universidad
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-pid2026-pred
- octorales. Fecha leída en el texto oficial el 14/10/2026\; compruébala e
+ octorales. Fecha leída en el texto oficial el 19/11/2026\; compruébala e
  n la fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/f
  ile/2026-10/Convocatoria_ProyectosGeneraci%C3%B3nConocimiento_Predoc_2026_
  fda.pdf. No es un texto oficial.
@@ -119,14 +56,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:es-aei-juan-de-la-cierva-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Plazo: Juan de la Cierva 2026 — la presenta otra entidad: mira la
   ficha
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-juan-de-la-c
- ierva-2026. Fecha leída en el texto oficial el 14/10/2026\; compruébala 
+ ierva-2026. Fecha leída en el texto oficial el 19/11/2026\; compruébala 
  en la fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/
  assistants/2026-09/Convocatoria%20JDC%202026_firmada.pdf. No es un texto o
  ficial.
@@ -136,27 +73,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:es-vc-gent2-emgent.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Plazo: EMGENT — la presenta otra entidad: mira la ficha
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-gent2-emgent.
-  Fecha leída en el texto oficial el 14/10/2026\; compruébala en la fuent
+  Fecha leída en el texto oficial el 19/11/2026\; compruébala en la fuent
  e: https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf. No es un te
  xto oficial.
 URL:https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:es-vc-gent2-ingent.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Plazo: INGENT 2027 — la presenta otra entidad: mira la ficha
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-gent2-ingent.
+  Fecha leída en el texto oficial el 19/11/2026\; compruébala en la fuent
+ e: https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf. No es un te
+ xto oficial.
+URL:https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-aei-pta-personal-tecnico-gestion-2026.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Plazo: PTA 2026 — la presenta otra entidad: mira la ficha
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-pta-personal
+ -tecnico-gestion-2026. Fecha leída en el texto oficial el 19/11/2026\; co
+ mpruébala en la fuente: https://www.boe.es/diario_boe/xml.php?id=BOE-B-20
+ 26-31902. No es un texto oficial.
+URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-cont
+ ratos-personal-tecnico-gestion-idi-2026-0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:es-aei-ramon-y-cajal-2026.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Plazo: Ramón y Cajal 2026 — solicitud de la persona
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-ramon-y-caja
- l-2026. Fecha leída en el texto oficial el 14/10/2026\; compruébala en l
+ l-2026. Fecha leída en el texto oficial el 19/11/2026\; compruébala en l
  a fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/file
  /2026-09/convocatoria%20RYC%202026_.pdf. No es un texto oficial.
 URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-cont
@@ -165,16 +131,47 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:es-vc-acif-2027.nerln.github.io
-DTSTAMP:20261014T000000Z
-LAST-MODIFIED:20261014T000000Z
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Plazo: ACIF — solicitud de la persona
 DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-acif-2027. Fe
- cha leída en el texto oficial el 14/10/2026\; compruébala en la fuente: 
+ cha leída en el texto oficial el 19/11/2026\; compruébala en la fuente: 
  https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf. No es un texto
   oficial.
 URL:https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-vc-dana-adam-vivienda-enseres-realojo-2026.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Plazo: Ayuda por la dana Adam — solicitud de la persona
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-dana-adam-viv
+ ienda-enseres-realojo-2026. Fecha leída en el texto oficial el 19/11/2026
+ \; compruébala en la fuente: https://dogv.gva.es/datos/consolidacion/2026
+ /2026_33008_20261022_es.pdf. No es un texto oficial.
+URL:https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/aj
+ udes-convocatories-2026/ajuda-lloguer-per-reallotjament-a-causa-de-la-dana
+ -adam-18-19-octubre-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-aval-ico-primera-vivienda.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Plazo: Aval del ICO para la compra de la primera vivienda — solic
+ itud de la persona
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aval-ico-primera
+ -vivienda. Fecha leída en el texto oficial el 19/11/2026\; compruébala e
+ n la fuente: https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vi
+ vienda. No es un texto oficial.
+URL:https://www.ico.es/web/guest/linea-avales-hipoteca-primera-vivienda
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

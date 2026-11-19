@@ -1,0 +1,148 @@
+{
+  "id": "es-asistencia-juridica-gratuita",
+  "nombre": "Asistencia jurídica gratuita",
+  "tipo": "derecho",
+  "subtipo": "servicio_gratuito",
+  "area": "servicios_sociales",
+  "concesion": "reglada",
+  "solicita": "persona",
+  "organismo": "Colegio de Abogados de tu provincia y juzgados (Ley 1/1996)",
+  "ambito": "ES",
+  "resumen": "Si tus ingresos y tu patrimonio no superan ciertos límites, puedes tener abogado y procurador gratis en un proceso. El límite depende de tu familia: 2 veces el IPREM si vives solo, 2,5 si tu familia tiene menos de 4 miembros y 3 si son 4 o más o eres familia numerosa.",
+  "cuantia": {
+    "texto": "Abogado y procurador gratuitos en un proceso. No es dinero: el límite de ingresos depende de cuántas personas viven en tu hogar.",
+    "periodicidad": "no_monetaria"
+  },
+  "requisitos": [
+    {
+      "any_of": [
+        {
+          "all_of": [
+            {
+              "campo": "hogar.miembros",
+              "op": "==",
+              "valor": 1,
+              "texto": "Vivir solo"
+            },
+            {
+              "campo": "calc.ingresos_hogar",
+              "op": "<=",
+              "valor": 16800,
+              "texto": "Ingresos brutos del hogar de 16.800 € al año o menos",
+              "cita": "Art. 3 Ley 1/1996"
+            }
+          ],
+          "texto": "Vivir solo y tener ingresos de hasta 16.800 € al año"
+        },
+        {
+          "all_of": [
+            {
+              "campo": "hogar.miembros",
+              "op": ">=",
+              "valor": 2,
+              "texto": "Ser 2 o más personas en el hogar"
+            },
+            {
+              "campo": "hogar.miembros",
+              "op": "<=",
+              "valor": 3,
+              "texto": "Ser 3 personas como máximo en el hogar"
+            },
+            {
+              "campo": "calc.ingresos_hogar",
+              "op": "<=",
+              "valor": 21000,
+              "texto": "Ingresos brutos de la unidad familiar de 21.000 € al año o menos",
+              "cita": "Art. 3 Ley 1/1996",
+              "no_concluyente": [
+                "cumple",
+                "no_cumple"
+              ],
+              "aclaracion": "El límite se mide sobre la unidad familiar (IRPF), no sobre el hogar: si vives con personas que no son de tu familia, aquí no se puede decidir."
+            }
+          ],
+          "texto": "Familia de 2 o 3 personas con ingresos de hasta 21.000 € al año"
+        },
+        {
+          "all_of": [
+            {
+              "campo": "hogar.miembros",
+              "op": ">=",
+              "valor": 4,
+              "texto": "Ser 4 personas o más en el hogar"
+            },
+            {
+              "campo": "calc.ingresos_hogar",
+              "op": "<=",
+              "valor": 25200,
+              "texto": "Ingresos brutos de la unidad familiar de 25.200 € al año o menos",
+              "cita": "Art. 3 Ley 1/1996",
+              "no_concluyente": [
+                "cumple",
+                "no_cumple"
+              ],
+              "aclaracion": "El límite se mide sobre la unidad familiar (IRPF), no sobre el hogar: si vives con personas que no son de tu familia, aquí no se puede decidir."
+            }
+          ],
+          "texto": "Familia de 4 o más personas con ingresos de hasta 25.200 € al año"
+        },
+        {
+          "all_of": [
+            {
+              "campo": "hogar.familia_numerosa",
+              "op": "in",
+              "valor": [
+                "general",
+                "especial"
+              ],
+              "texto": "Tener título de familia numerosa"
+            },
+            {
+              "campo": "calc.ingresos_hogar",
+              "op": "<=",
+              "valor": 25200,
+              "texto": "Ingresos brutos de la unidad familiar de 25.200 € al año o menos",
+              "cita": "Art. 3 Ley 1/1996",
+              "no_concluyente": [
+                "cumple",
+                "no_cumple"
+              ],
+              "aclaracion": "El límite se mide sobre la unidad familiar (IRPF), no sobre el hogar: si vives con personas que no son de tu familia, aquí no se puede decidir."
+            }
+          ],
+          "texto": "Familia numerosa con ingresos de hasta 25.200 € al año"
+        }
+      ],
+      "texto": "Ingresos de la unidad familiar dentro del límite según el número de personas"
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "No tener patrimonio suficiente: cuentan los bienes que no son tu vivienda habitual y los rendimientos del capital mobiliario (art. 4.2).",
+    "Necesitar abogado y procurador para un proceso concreto.",
+    "Hay casos sin mirar los ingresos, por ejemplo víctimas de violencia de género o de trata (art. 2).",
+    "Ingresos de la unidad familiar (IRPF) según el artículo 3 de la Ley 1/1996: si vives con personas de otra familia, el hogar no es la unidad familiar y aquí no se decide."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750",
+    "nota": "Se pide en cualquier momento. Los límites se calculan con el IPREM: revisa el valor vigente antes de presentar la solicitud."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide cita en el Servicio de Orientación Jurídica del Colegio de Abogados de tu provincia, o pide la ayuda en el juzgado.",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750"
+  },
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "como_pedirla": "En el Servicio de Orientación Jurídica del Colegio de Abogados o en el juzgado.",
+  "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750",
+  "url_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750",
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-01-31",
+  "confianza": "alta"
+}

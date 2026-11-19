@@ -1,0 +1,86 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "ccoo-pv"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
+  "id": "es-inss-prestacion-nacimiento-cuidado-menor",
+  "nombre": "Prestación por nacimiento y cuidado de menor (Seguridad Social)",
+  "tipo": "derecho",
+  "subtipo": "prestacion",
+  "concesion": "reglada",
+  "organismo": "Instituto Nacional de la Seguridad Social",
+  "ambito": "ES",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Sustituye tu sueldo durante el permiso por nacimiento, adopción o acogida de un menor, si trabajas y tienes cotizaciones. Se pide online en la Seguridad Social.",
+  "cuantia": {
+    "texto": "El 100 % de tu base reguladora (lo que se cotizaba) durante el permiso. Si no tienes cotizaciones suficientes, subsidio no contributivo del 100 % del IPREM.",
+    "periodicidad": "variable"
+  },
+  "requisitos": [
+    {
+      "any_of": [
+        {
+          "campo": "empleo.situaciones",
+          "op": "contains",
+          "valor": "asalariado",
+          "texto": "Trabajar por cuenta ajena",
+          "cita": "LGSS art. 178 (BOE, texto consolidado)",
+          "no_concluyente": [
+            "no_cumple"
+          ],
+          "aclaracion": "Si no trabajas, puede que tengas derecho igualmente a un subsidio no contributivo: pregunta en la Seguridad Social."
+        },
+        {
+          "campo": "empleo.situaciones",
+          "op": "contains",
+          "valor": "autonomo",
+          "texto": "Trabajar por cuenta propia",
+          "cita": "LGSS art. 178 (BOE, texto consolidado)",
+          "no_concluyente": [
+            "no_cumple"
+          ],
+          "aclaracion": "Si no trabajas, puede que tengas derecho igualmente a un subsidio no contributivo: pregunta en la Seguridad Social."
+        }
+      ],
+      "texto": "Trabajar por cuenta ajena o por cuenta propia, con cotizaciones a la Seguridad Social"
+    },
+    {
+      "campo": "calc.hijos_menores_3",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener un hijo o hija menor de 3 años (nacido, adoptado o acogido)",
+      "cita": "LGSS art. 177 y 178 (BOE, texto consolidado)",
+      "no_concluyente": [
+        "cumple"
+      ],
+      "aclaracion": "Solo cuenta el permiso por nacimiento, adopción o acogida de este menor, no otros permisos."
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Que el permiso sea por nacimiento, adopción, guarda con fines de adopción o acogimiento de un menor.",
+    "Si tienes menos de 21 años, no hace falta un mínimo de días cotizados (LGSS art. 178.1).",
+    "Si tienes entre 21 y 25 años: 90 días cotizados en los 7 años anteriores, o 180 días cotizados en toda tu vida laboral (LGSS art. 178.1).",
+    "Si tienes 26 años o más: el mínimo de días cotizados del artículo 178.1 de la LGSS. Consulta la cifra exacta en la Seguridad Social."
+  ],
+  "plazo": {
+    "tipo": "abierto_todo_el_ano",
+    "verificado": false,
+    "fuente": "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html",
+    "nota": "Se puede pedir en cualquier momento. La cuantía depende de tus cotizaciones."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Pide la prestación en la sede electrónica de la Seguridad Social.",
+    "url": "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html"
+  },
+  "como_pedirla": "Online, en la sede electrónica de la Seguridad Social.",
+  "fuente": "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html",
+  "url_oficial": "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html",
+  "confianza": "alta"
+}

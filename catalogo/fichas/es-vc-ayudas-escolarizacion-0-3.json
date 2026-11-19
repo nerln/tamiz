@@ -1,0 +1,68 @@
+{
+  "solicita": "persona",
+  "ayuda_humana": [
+    "servicios-sociales-valencia"
+  ],
+  "verificado_el": null,
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-06-30",
+  "id": "es-vc-ayudas-escolarizacion-0-3",
+  "nombre": "Ayudas de escolarización 0-3 años (Generalitat Valenciana), curso 2026-2027",
+  "tipo": "oportunidad",
+  "subtipo": "subvencion",
+  "concesion": "desconocida",
+  "organismo": "Conselleria de Educación, Cultura y Universidades",
+  "ambito": "ES-VC",
+  "area": "familia",
+  "informativa": false,
+  "resumen": "Ayuda para pagar la plaza de un niño de 0 a 3 años en un centro autorizado de la Comunitat Valenciana. La convocatoria 2026-2027 ya está cerrada.",
+  "cuantia": {
+    "texto": "Ayuda mensual por alumno para el curso 2026-2027. El importe lo fija la resolución del 13/07/2026 (DOGV 10405), que no hemos podido leer: consúltalo en la sede.",
+    "periodicidad": "mensual"
+  },
+  "requisitos": [
+    {
+      "campo": "calc.hijos_menores_3",
+      "op": ">=",
+      "valor": 1,
+      "texto": "Tener un hijo menor de 3 años",
+      "cita": "Sede de la Generalitat, trámite G16885",
+      "aclaracion": "Hay que haber nacido antes del 31/12/2026 y estar en el primer ciclo de Educación Infantil."
+    },
+    {
+      "campo": "residencia.region",
+      "op": "==",
+      "valor": "ES-VC",
+      "texto": "Vivir en la Comunitat Valenciana",
+      "cita": "Sede de la Generalitat, trámite G16885",
+      "no_concluyente": [
+        "no_cumple"
+      ]
+    }
+  ],
+  "requisitos_no_evaluables": [
+    "Estar matriculado en el primer ciclo de Educación Infantil en un centro autorizado de la Comunitat Valenciana en el curso 2026-2027.",
+    "Ser tutor legal del niño o niña.",
+    "Estar al corriente con Hacienda y con la Seguridad Social.",
+    "No recibir otra ayuda para la misma finalidad."
+  ],
+  "plazo": {
+    "tipo": "cerrado",
+    "inicio": "2026-07-16",
+    "fin": "2026-07-30",
+    "mes_habitual": 7,
+    "verificado": false,
+    "fuente": "https://sede.gva.es/en/detall-tramit?id_proc=G16885",
+    "nota": "Plazo ordinario cerrado el 30/07/2026; para afectados por el incendio de La Vall d'Uixó, hasta el 06/08/2026. Reposición cerrada el 16/11/2026."
+  },
+  "compatibilidad": {
+    "declarada_en_bases": false
+  },
+  "siguiente_paso": {
+    "texto": "Mira la ficha de la sede en julio de 2027, por si se abre la convocatoria del curso 2027-2028.",
+    "url": "https://sede.gva.es/en/detall-tramit?id_proc=G16885"
+  },
+  "fuente": "https://sede.gva.es/en/detall-tramit?id_proc=G16885",
+  "url_oficial": "https://sede.gva.es/en/detall-tramit?id_proc=G16885",
+  "confianza": "alta"
+}

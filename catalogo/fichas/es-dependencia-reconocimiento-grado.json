@@ -1,8 +1,8 @@
 {
   "solicita": "persona",
   "verificado_el": null,
-  "leido_por_agente": "2026-10-14",
-  "revisar_antes_de": "2027-04-30",
+  "leido_por_agente": "2026-11-19",
+  "revisar_antes_de": "2027-05-19",
   "id": "es-dependencia-reconocimiento-grado",
   "area": "salud_cuidados",
   "informativa": true,
@@ -12,7 +12,7 @@
   "concesion": "reglada",
   "organismo": "IMSERSO / comunidades autónomas",
   "ambito": "ES",
-  "resumen": "Procedimiento para que la comunidad autónoma donde vives reconozca si estás en situación de dependencia y en qué grado (I, II o III). El grado abre el acceso a servicios y prestaciones del sistema público. La resolución vale en todo el Estado.",
+  "resumen": "Procedimiento para que la comunidad autónoma donde vives reconozca si estás en situación de dependencia y en qué grado (I, II o III). El grado abre el acceso a servicios y prestaciones del sistema público. La resolución vale en todo el Estado. Desde la Ley 4/2026, el grado I cuenta como discapacidad del 33 % y los grados II y III del 65 %, solo para los efectos que fijen las leyes.",
   "cuantia": {
     "texto": "El reconocimiento del grado no es una cantidad de dinero: la resolución fija qué servicios o prestaciones corresponden según el grado. Las cuantías las fija cada administración y no se han leído en esta ficha.",
     "periodicidad": "no_monetaria"
@@ -37,7 +37,7 @@
     "tipo": "abierto_todo_el_ano",
     "verificado": false,
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990",
-    "nota": "El procedimiento se inicia a instancia de la persona afectada o de su representante, con un plazo máximo de 3 meses para resolver (art. 28.1). El plazo máximo hasta la resolución de la prestación es de 6 meses (disposición final primera, apartado 2)."
+    "nota": "El procedimiento se inicia a instancia de la persona afectada o de su representante, con un plazo máximo de 3 meses para resolver (art. 28.1). Desde el 12/11/2026 el plazo máximo entre la solicitud y la resolución de reconocimiento de la prestación es de 3 meses (disposición final primera, apartado 2 de la Ley 39/2006, nueva redacción del Real Decreto-ley 36/2026, https://www.boe.es/eli/es/rdl/2026/11/10/36), y el derecho de acceso se genera tras esos 3 meses si no hay resolución expresa."
   },
   "compatibilidad": {
     "declarada_en_bases": false

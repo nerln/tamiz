@@ -1,0 +1,17 @@
+[
+  {"fecha": "2026-11-19", "id": "es-discovereu-2026", "tipo": "actualizada", "texto": "DiscoverEU: la ronda de otoño cerró el 15/10/2026; se quita la fecha de la próxima ronda que no está confirmada y se añade el periodo de viaje 2027-2028."},
+  {"fecha": "2026-11-19", "id": "es-vc-ayuda-transporte-escolar-individual", "tipo": "actualizada", "texto": "Añadida la fuente de la sede de la Generalitat para el plazo: solicitud del 02 al 31/07/2026, ya cerrada."},
+  {"fecha": "2026-11-19", "id": "es-vc-beca-manuela-solis", "tipo": "actualizada", "texto": "A 19/11/2026 no hay convocatoria 2026-2027 publicada; se anota la concesión 2025-2026 y que la ventana habitual es noviembre."},
+  {"fecha": "2026-11-19", "id": "es-vc-beca-uned-centros-asociados", "tipo": "actualizada", "texto": "Recurso de reposición abierto del 30/10 al 30/11/2026, anotado en el plazo."},
+  {"fecha": "2026-11-19", "id": "es-vc-titulo-familia-monoparental", "tipo": "actualizada", "texto": "Nuevo requisito: 12 meses de residencia en la Comunitat Valenciana, con aviso porque el dato del empadronamiento no basta."},
+  {"fecha": "2026-11-19", "id": "es-vlc-ayuda-natalidad-conciliacion-2026", "tipo": "nueva", "texto": "Nueva ayuda de natalidad de València: 400 € por menor nacido, adoptado o acogido en 2026, con plazo hasta el 01/03/2027."},
+  {"fecha": "2026-11-19", "id": "es-inss-prestacion-nacimiento-cuidado-menor", "tipo": "nueva", "texto": "Nueva ficha de la prestación por nacimiento y cuidado de menor: sustituye el sueldo durante el permiso, según las cotizaciones."},
+  {"fecha": "2026-11-19", "id": "es-asignacion-hijo-a-cargo", "tipo": "nueva", "texto": "Nueva ficha de la asignación por hijo a cargo: 588 € al año, con límite de ingresos."},
+  {"fecha": "2026-11-19", "id": "es-inss-prestacion-pago-unico-nacimiento-adopcion", "tipo": "nueva", "texto": "Nueva ficha del pago único de 1.000 € por nacimiento o adopción para familias numerosas o monoparentales, con límite de ingresos."},
+  {"fecha": "2026-11-19", "id": "es-abono-unico-transporte-joven-30", "tipo": "nueva", "texto": "Nueva ficha del Abono Único estatal para jóvenes hasta 26 años, vigente desde el 02/09/2026."},
+  {"fecha": "2026-11-19", "id": "es-vc-mobilis30-jove-descuento-transporte", "tipo": "nueva", "texto": "Nueva ficha de los descuentos Móbilis30 Jove en el área de València, vigentes hasta el 31/12/2026."},
+  {"fecha": "2026-11-19", "id": "es-vc-xarxa-llibres", "tipo": "nueva", "texto": "Nueva ficha del banco de libros Xarxa Llibres del curso 2026-2027, con cheque-libro de 160 € en 1.º y 2.º de Primaria."},
+  {"fecha": "2026-11-19", "id": "es-mec-becas-generales-postobligatorias", "tipo": "nueva", "texto": "Nueva ficha de las becas generales del Ministerio para el curso 2026-2027: edición cerrada, la próxima suele abrirse en abril."},
+  {"fecha": "2026-11-19", "id": "es-vc-ayudas-escolarizacion-0-3", "tipo": "nueva", "texto": "Nueva ficha de las ayudas de escolarización 0-3 de la Generalitat para el curso 2026-2027: plazo cerrado el 30/07/2026."},
+  {"fecha": "2026-11-19", "id": "es-vlc-ayudas-educacion-infantil-2026-2027", "tipo": "nueva", "texto": "Nueva ficha de las ayudas de Educación Infantil del Ayuntamiento de València para el curso 2026-2027: solicitud cerrada el 27/04/2026."}
+]
