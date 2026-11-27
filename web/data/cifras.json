@@ -1,0 +1,159 @@
+{
+  "generado_el": "2026-11-27",
+  "cifras": [
+    {
+      "id": "iprem_dia_2026",
+      "nombre": "IPREM diario",
+      "valor": 20,
+      "unidad": "euros al día",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "Valor diario del IPREM, la referencia de renta que usan muchas ayudas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+      "norma": "Ley 31/2022, disposición adicional nonagésima. Cifra de 2023. Para 2026, prórroga de la Ley 31/2022 (Real Decreto-ley 3/2026)."
+    },
+    {
+      "id": "iprem_mes_2026",
+      "nombre": "IPREM mensual",
+      "valor": 600,
+      "unidad": "euros al mes",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "Valor mensual del IPREM, la referencia de renta que usan muchas ayudas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+      "norma": "Ley 31/2022, disposición adicional nonagésima. Cifra de 2023. Para 2026, prórroga de la Ley 31/2022 (Real Decreto-ley 3/2026)."
+    },
+    {
+      "id": "iprem_anual_12_2026",
+      "nombre": "IPREM anual en 12 pagas",
+      "valor": 7200,
+      "unidad": "euros al año",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "El IPREM de un año contando 12 pagas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+      "norma": "Ley 31/2022, disposición adicional nonagésima. Cifra de 2023. Para 2026, prórroga de la Ley 31/2022 (Real Decreto-ley 3/2026)."
+    },
+    {
+      "id": "iprem_anual_14_2026",
+      "nombre": "IPREM anual en 14 pagas",
+      "valor": 8400,
+      "unidad": "euros al año",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "El IPREM de un año contando 14 pagas. Solo se usa cuando la norma de cada ayuda lo dice.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+      "norma": "Ley 31/2022, disposición adicional nonagésima, letra d. Cifra de 2023. Para 2026, prórroga de la Ley 31/2022 (Real Decreto-ley 3/2026)."
+    },
+    {
+      "id": "smi_dia_2026",
+      "nombre": "Salario mínimo interprofesional (SMI) diario",
+      "valor": 40.7,
+      "unidad": "euros al día",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "Salario mínimo por día que fija el Gobierno cada año.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+      "norma": "Real Decreto 126/2026, artículo 1."
+    },
+    {
+      "id": "smi_mes_2026",
+      "nombre": "Salario mínimo interprofesional (SMI) mensual",
+      "valor": 1221,
+      "unidad": "euros al mes",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "Salario mínimo por mes que fija el Gobierno cada año.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+      "norma": "Real Decreto 126/2026, artículo 1."
+    },
+    {
+      "id": "smi_anual_2026",
+      "nombre": "Salario mínimo interprofesional (SMI) anual",
+      "valor": 17094,
+      "unidad": "euros al año en 14 pagas",
+      "periodo": "de 1 de enero a 31 de diciembre de 2026",
+      "anio": 2026,
+      "explicacion": "Salario mínimo de un año, contando 14 pagas.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+      "norma": "Real Decreto 126/2026, artículo 3."
+    },
+    {
+      "id": "smi_dia_2027",
+      "nombre": "Salario mínimo interprofesional (SMI) diario",
+      "valor": 42.87,
+      "unidad": "euros al día",
+      "periodo": "de 1 de enero a 31 de diciembre de 2027",
+      "anio": 2027,
+      "explicacion": "Salario mínimo por día que fija el Gobierno para 2027.",
+      "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189",
+      "norma": "Real Decreto 1013/2026, artículo 1. Entra en vigor el 1 de enero de 2027."
+    },
+    {
+      "id": "smi_mes_2027",
+      "nombre": "Salario mínimo interprofesional (SMI) mensual",
+      "valor": 1286,
+      "unidad": "euros al mes",
+      "periodo": "de 1 de enero a 31 de diciembre de 2027",
+      "anio": 2027,
+      "explicacion": "Salario mínimo por mes que fija el Gobierno para 2027.",
+      "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189",
+      "norma": "Real Decreto 1013/2026, artículo 1. Entra en vigor el 1 de enero de 2027."
+    },
+    {
+      "id": "smi_anual_2027",
+      "nombre": "Salario mínimo interprofesional (SMI) anual",
+      "valor": 18004,
+      "unidad": "euros al año en 14 pagas",
+      "periodo": "de 1 de enero a 31 de diciembre de 2027",
+      "anio": 2027,
+      "explicacion": "Salario mínimo de un año para 2027, contando 14 pagas.",
+      "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189",
+      "norma": "Real Decreto 1013/2026, artículo 3."
+    },
+    {
+      "id": "imv_adulto_mes_2026",
+      "nombre": "Ingreso Mínimo Vital, renta garantizada de una persona sola",
+      "valor": 733.6,
+      "unidad": "euros al mes",
+      "periodo": "2026",
+      "anio": 2026,
+      "explicacion": "Lo máximo que da el Ingreso Mínimo Vital a una persona que vive sola, antes de descontar los ingresos del hogar.",
+      "fuente": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
+      "norma": "Ley 19/2021, artículo 13.2.a. Cifra de 2026 publicada por la Seguridad Social."
+    },
+    {
+      "id": "pnc_anual_2026",
+      "nombre": "Pensión no contributiva, jubilación e invalidez",
+      "valor": 8803.2,
+      "unidad": "euros al año",
+      "periodo": "2026",
+      "anio": 2026,
+      "explicacion": "Importe anual de la pensión no contributiva de jubilación e invalidez.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
+      "norma": "Real Decreto-ley 3/2026, artículo 2.5."
+    },
+    {
+      "id": "pension_minima_65_2026",
+      "nombre": "Pensión mínima de jubilación, 65 años o más, sin cónyuge (unidad económica unipersonal)",
+      "valor": 13106.8,
+      "unidad": "euros al año",
+      "periodo": "2026",
+      "anio": 2026,
+      "explicacion": "Importe anual mínimo de la pensión de jubilación a partir de 65 años para la unidad económica unipersonal, sin cónyuge.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548",
+      "norma": "Real Decreto-ley 3/2026, anexo I."
+    },
+    {
+      "id": "interes_legal_2026",
+      "nombre": "Interés legal del dinero",
+      "valor": 3.25,
+      "unidad": "por ciento al año",
+      "periodo": "2026",
+      "anio": 2026,
+      "explicacion": "Porcentaje de interés que se aplica al dinero que se debe, en el año.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+      "norma": "Ley 31/2022, disposición adicional cuadragésima segunda. Valor de 2023. Para 2026, prórroga de la Ley 31/2022."
+    }
+  ]
+}

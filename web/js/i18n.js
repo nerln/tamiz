@@ -62,8 +62,43 @@ const CONVALIDA = [
 ];
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
+// Un numero dell'interfaccia spagnola in formato inglese: «14.400» → «14,400», «1,71» → «1.71», «13.106,80» → «13,106.80».
+// Il punto delle migliaia diventa virgola, la virgola dei decimali diventa punto.
+function enNum(s) {
+  const c = s.lastIndexOf(",");
+  const intera = (c >= 0 ? s.slice(0, c) : s).replace(/\./g, "");
+  const decimali = c >= 0 ? s.slice(c + 1) : "";
+  const gruppi = intera.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return decimali ? `${gruppi}.${decimali}` : gruppi;
+}
+// Lotto F6: frasi composte delle pagine Guías, Cifras, Ahora e buscador. Le cifre si traducono nel formato inglese
+// (enNum), si traducono solo le parole intorno. «veces» diventa «times», «vez» diventa «time».
+const enVeces = (u) => (u === "vez" ? "time" : "times");
+function enRes(r) {
+  return r
+    .replace(/(\d[\d.,]*) (veces|vez) el IPREM de (\d{4}) en 12 pagas y (\d[\d.,]*) (veces|vez) en 14 pagas\./,
+      (_, a, u, y, b, v) => `${enNum(a)} ${enVeces(u)} the IPREM of ${y} in 12 payments and ${enNum(b)} ${enVeces(v)} in 14 payments.`)
+    .replace(/Son (\d[\d.,]*) (veces|vez) el SMI de (\d{4}) \(en 14 pagas\)\./,
+      (_, a, u, y) => `That is ${enNum(a)} ${enVeces(u)} the SMI of ${y} (in 14 payments).`);
+}
+// La riga dello SMI: «1.184 € al mes en 2027 y 1.120 € al mes en 2026». Gli importi passano per enNum, gli anni no.
+const enSmi = (s) => s.replace(/(\d[\d.,]*) € al mes en (\d{4})/g, (_, n, y) => `${enNum(n)} € per month in ${y}`)
+  .replace(/ y (?=\d)/g, " and ");
+
 // Modelli delle frasi con parti variabili (numeri, date, nomi): la traduzione può usare le parti catturate.
 const PATRONES = [
+  // Lotto F6: buscador, guías, cifras e «Ahora» (frasi con numeri, date o nomi).
+  [R("Hemos encontrado (\\d+) (resultados?)\\."), (_, n, w) => `We found ${n} ${w === "resultado" ? "result" : "results"}.`],
+  [R("(Fichas|Guías|Cifras|Convocatorias del índice) \\((\\d+)\\)"), (_, a, n) => `${enVoce(a)} (${n})`],
+  [R("Ver en (.+)"), (_, h) => `See on ${h}`],
+  [R("Revisado el ", FE, "\\."), (_, f) => `Reviewed on ${enFecha(f)}.`],
+  [R("(.+) · (\\d{1,2} de [a-záéíóú]+ de \\d{4})"), (_, a, f) => `${enVoce(a)} · ${enFecha(f)}`],
+  [R("IPREM de (\\d{4}) \\(prorrogado\\): (\\d[\\d.,]*) € al mes\\. Es la referencia de renta que usan muchas ayudas\\."),
+    (_, a, n) => `IPREM of ${a} (extended): ${enNum(n)} € per month. It is the income reference that many aids use.`],
+  [R("SMI: (.+)\\. Es el salario mínimo que fija el Gobierno cada año\\."),
+    (_, s) => `SMI: ${enSmi(s)}. It is the minimum wage the Government sets each year.`],
+  [/^Con (\d[\d.,]*) € al año, tus ingresos son ([\s\S]+)$/, (_, n, r) => `With ${enNum(n)} € a year, your income is ${enRes(r)}`],
+  [R("Umbrales del IPREM de (\\d{4}) y dónde están tus ingresos"), (_, a) => `Thresholds of the ${a} IPREM and where your income is`],
   // Frasi composte dal codice con un'etichetta o un numero dentro (ultimo giro, coordinatore).
   [/^(.+): año \(4 cifras\)$/, (_, e) => `${enVoce(e)}: year (4 digits)`],
   [/^(.+): mes \(1 a 12, opcional\)$/, (_, e) => `${enVoce(e)}: month (1 to 12, optional)`],
@@ -99,11 +134,16 @@ const PATRONES = [
   [R(FE), (_, a) => enFecha(a)],
   [R("Actualizado el ", FN, " a las (\\d{1,2}:\\d{2})\\."), (_, a, h) => `Updated on ${enFecha(a)} at ${h}.`],
   [R("Fuente: (.+?)(?: · publicada el ", FN, ")?"), (_, f, p) => `Source: ${f}${p ? ` · published on ${enFecha(p)}` : ""}`],
+  // Importi e percentuali delle schede e delle tabelle: «600 €», «1.221 €», «3,25 %», «1,5 veces».
+  [R("(\\d[\\d.,]*) €"), (_, n) => `${enNum(n)} €`],
+  [R("(\\d[\\d.,]*) %"), (_, n) => `${enNum(n)}%`],
+  [R("(\\d[\\d.,]*) (veces|vez)"), (_, n, u) => `${enNum(n)} ${enVeces(u)}`],
+  [R("(?:\\d{1,3}(?:\\.\\d{3})+(?:,\\d+)?|\\d+,\\d+)"), (n) => enNum(n)],
   // Importi: cifra in euro, periodicità.
-  [R("(\\d[\\d.,]*) € al año"), (_, n) => `${n} € per year`],
-  [R("(\\d[\\d.,]*) € al mes"), (_, n) => `${n} € per month`],
-  [R("(\\d[\\d.,]*) €, pago único"), (_, n) => `${n} €, one-off payment`],
-  [R("(\\d[\\d.,]*) € \\(variable\\)"), (_, n) => `${n} € (variable)`],
+  [R("(\\d[\\d.,]*) € al año"), (_, n) => `${enNum(n)} € per year`],
+  [R("(\\d[\\d.,]*) € al mes"), (_, n) => `${enNum(n)} € per month`],
+  [R("(\\d[\\d.,]*) €, pago único"), (_, n) => `${enNum(n)} €, one-off payment`],
+  [R("(\\d[\\d.,]*) € \\(variable\\)"), (_, n) => `${enNum(n)} € (variable)`],
   // Date scritte solo con mese e anno, il municipio di un suggerimento, l'ora di un aggiornamento.
   [/^([a-záéíóú]+) de (\d{4})$/, (m, mes, anno) => (MESI_ES.includes(mes) ? `${MESI_EN[MESI_ES.indexOf(mes)]} ${anno}` : m)],
   [R("Datos actualizados el ", FE, ", (\\d{2}:\\d{2})\\."), (_, a, h) => `Data updated on ${enFecha(a)}, ${h}.`],
@@ -111,14 +151,14 @@ const PATRONES = [
   [R("Pregunta: (.+)"), (_, e) => `Question: ${enVoce(e)}`],
   // Conteggi di convocatorias e fichas (indice, risultati).
   [R("([\\d.,]+) (convocatorias?)(?:, se muestran ([\\d.,]+))?"), (_, n, c, m) =>
-    `${n} ${c === "convocatoria" ? "call" : "calls"}${m ? `, showing ${m}` : ""}`],
+    `${enNum(n)} ${c === "convocatoria" ? "call" : "calls"}${m ? `, showing ${enNum(m)}` : ""}`],
   [R("Esta vista deja fuera ([\\d.,]+) de ([\\d.,]+) convocatorias: ([\\d.,]+) sin fechas en la fuente \\(plazo según las bases, pueden estar abiertas\\), ([\\d.,]+) que abren más adelante y ([\\d.,]+) cerradas\\. Están todas en «Todas»\\."),
-    (_, a, b, c, d, e) => `This view leaves out ${a} of ${b} calls: ${c} with no dates in the source (the deadline is in the rules, they may be open), ${d} that open later and ${e} closed. All of them are under “All”.`],
+    (_, a, b, c, d, e) => `This view leaves out ${enNum(a)} of ${enNum(b)} calls: ${enNum(c)} with no dates in the source (the deadline is in the rules, they may be open), ${enNum(d)} that open later and ${enNum(e)} closed. All of them are under “All”.`],
   [R("Esta vista deja fuera ([\\d.,]+) de ([\\d.,]+) convocatorias, las que no tienen una fecha de apertura futura\\. Están todas en «Todas»\\."),
-    (_, a, b) => `This view leaves out ${a} of ${b} calls, the ones without a future opening date. All of them are under “All”.`],
+    (_, a, b) => `This view leaves out ${enNum(a)} of ${enNum(b)} calls, the ones without a future opening date. All of them are under “All”.`],
   [R("El índice guarda ([\\d.,]+) de ([\\d.,]+) convocatorias: quedan fuera ([\\d.,]+), las cerradas más antiguas\\."),
-    (_, a, b, c) => `The index keeps ${a} of ${b} calls: ${c} are left out, the oldest closed ones.`],
-  [R("Hay ([\\d.,]+) fichas de otros territorios que no se muestran\\."), (_, n) => `There are ${n} cards from other areas that are not shown.`],
+    (_, a, b, c) => `The index keeps ${enNum(a)} of ${enNum(b)} calls: ${enNum(c)} are left out, the oldest closed ones.`],
+  [R("Hay ([\\d.,]+) fichas de otros territorios que no se muestran\\."), (_, n) => `There are ${enNum(n)} cards from other areas that are not shown.`],
   // Testi dei controlli del questionario (convalida, etichette di campo).
   [R("(.+): escribe un número o marca «No lo sé»\\."), (_, a) => `${enVoce(a)}: write a number or mark “I don't know”.`],
   [R("(.+): escribe un número entre (\\d+) y (\\d+)\\."), (_, a, lo, hi) => `${enVoce(a)}: write a number between ${lo} and ${hi}.`],
@@ -151,7 +191,7 @@ const PATRONES = [
   // Liste, schede, plazos e note.
   [R("La BDNS dice: (.+)"), "The BDNS says: $1"],
   [R("Además, hay ([\\d.]+) plazas previstas en ([\\d.]+) (oferta|ofertas) de empleo público aprobadas\\. Están en la sección"),
-    (_, a, b) => `In addition, ${a === "1" ? "there is 1 planned place" : `there are ${a} planned places`} in ${b} approved public-employment ${b === "1" ? "offer" : "offers"}. They are in the section`],
+    (_, a, b) => `In addition, ${a === "1" ? "there is 1 planned place" : `there are ${enNum(a)} planned places`} in ${enNum(b)} approved public-employment ${b === "1" ? "offer" : "offers"}. They are in the section`],
   [R("Ver detalles de (.+)"), (_, n) => `See details of ${enVoce(n)}`],
   [R("Ver más \\((\\d+) restantes\\)"), (_, n) => `See more (${n} remaining)`],
   [R("Ver más ofertas de (.+) \\((\\d+) restantes\\)"), (_, t, n) => `See more offers in ${enVoce(t)} (${n} remaining)`],

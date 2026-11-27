@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com">
+  <title>Figures of the year and calculator · Tamiz</title>
+  <meta name="description" content="Reference figures of the year (IPREM, SMI, IMV and others) with their official source, and a calculator to see how many times your income they are.">
+  <link rel="canonical" href="https://nerln.github.io/tamiz/en/cifras.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tamiz">
+  <meta property="og:title" content="Figures of the year and calculator · Tamiz">
+  <meta property="og:description" content="Reference figures of the year with their official source, and a calculator to see how many times your income they are.">
+  <meta property="og:url" content="https://nerln.github.io/tamiz/en/cifras.html">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" hreflang="es" href="https://nerln.github.io/tamiz/cifras.html">
+  <link rel="alternate" hreflang="en" href="https://nerln.github.io/tamiz/en/cifras.html">
+  <link rel="alternate" hreflang="x-default" href="https://nerln.github.io/tamiz/cifras.html">
+  <link rel="stylesheet" href="../css/cifras.css">
+  <link rel="stylesheet" href="../css/marca.css">
+  <script type="module" src="../js/cifras.js"></script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <!--analitica:beacon-->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ee2940af484d46e494d956e6ae0181d7"}'></script>
+  <!--/analitica:beacon-->
+</head>
+<body>
+  <a class="saltar" href="#contenido">Skip to the content</a>
+
+  <div class="envoltorio">
+    <header class="cabecera">
+      <p class="marca"><svg class="marca-tamiz" viewBox="0 0 218 64" aria-hidden="true" focusable="false">
+    <circle class="tm-cabeza" cx="32" cy="11" r="7.6"/>
+  <path class="tm-brazos" d="M5 21 C9.5 25.5 18 27 32 27 C46 27 54.5 25.5 59 21"/>
+  <path class="tm-cuerpo" d="M26.75 27 H37.25 L36.5 57.5 A4.5 4.5 0 0 1 27.5 57.5 Z"/>
+  <g class="tm-letra">
+    <circle cx="88.75" cy="40.75" r="11.75"/>
+    <path d="M100.5 29 V52.5"/>
+    <path d="M115.5 52.5 V40.75 A11.75 11.75 0 0 1 139 40.75 V52.5 M139 40.75 A11.75 11.75 0 0 1 162.5 40.75 V52.5"/>
+    <path d="M177.5 29 V52.5"/>
+    <path d="M192.5 29 H212.5 L192.5 52.5 H212.5"/>
+  </g>
+  <circle class="tm-cabeza" cx="177.5" cy="11" r="7.6"/>
+  </svg><span class="solo-lector">Tamiz</span></p>
+      <a class="volver" href="index.html">Back to home</a>
+  <nav class="selector-idioma" aria-label="Language / Idioma"><a href="../cifras.html" hreflang="es" lang="es">ES</a> <span aria-hidden="true">|</span> <span lang="en" aria-current="true">EN</span></nav>
+    </header>
+
+    <main id="contenido">
+      <h1 tabindex="-1">Figures of the year and calculator</h1>
+      <p class="entrada">The figures many aids use, with their year and their official source. Further down you can see how many times your income they are.</p>
+
+      <section aria-labelledby="titulo-cifras">
+        <h2 id="titulo-cifras">Reference figures</h2>
+        <p class="pequeno">There is no Budget Law for 2026: the 2026 figures of the IPREM and of the legal interest rate are the 2023 ones, extended (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-2548">Royal Decree-law 3/2026, on boe.es</a>). The 2027 figures that are not yet published do not appear here.</p>
+        <div id="tabla-cifras">
+          <p class="pequeno">Loading the figures…</p>
+        </div>
+      </section>
+
+      <section class="calculadora" aria-labelledby="titulo-calculadora">
+        <h2 id="titulo-calculadora">Threshold calculator</h2>
+
+        <div class="aviso" role="note">
+          <p><strong>This is indicative.</strong> Each aid measures income in its own way: gross, taxable base or per household unit. Always read the rules of the aid you are interested in.</p>
+        </div>
+
+        <div class="campo">
+          <label for="ingresos">Household annual income, in euros</label>
+          <p class="pequeno" id="ayuda-ingresos">Add up what everyone in the household earns in a year, before tax. For example: 14.400.</p>
+          <input id="ingresos" type="text" inputmode="numeric" autocomplete="off" aria-describedby="ayuda-ingresos error-ingresos">
+          <p class="error" id="error-ingresos" hidden></p>
+        </div>
+
+        <p class="resumen" id="resumen" aria-live="polite"></p>
+        <div id="umbrales"></div>
+        <p class="pequeno">What you write only stays on this page: it is not saved or sent to anyone.</p>
+      </section>
+
+      <section aria-labelledby="titulo-fichas">
+        <h2 id="titulo-fichas">Aid that uses the IPREM or the SMI</h2>
+        <p class="pequeno">What each card says about these figures. Before you decide, check the official call.</p>
+        <ul class="lista-fichas" id="lista-fichas">
+          <li>Loading the cards…</li>
+        </ul>
+      </section>
+
+      <p class="fecha">Data from the official sources cited. Tamiz is not an official body.</p>
+    </main>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <nav aria-label="Pages of the site">
+        <ul>
+          <li><a href="novedades.html">Now</a></li>
+          <li><a href="guias.html">Step-by-step guides</a></li>
+          <li><a href="cifras.html" aria-current="page">Figures of the year</a></li>
+          <li><a href="estafas.html">Avoid scams</a></li>
+          <li><a href="avisos.html">Alerts and notices</a></li>
+          <li><a href="empleo.html">Job offers</a></li>
+          <li><a href="privacidad.html">Privacy</a></li>
+          <li><a href="condiciones.html">Terms of use</a></li>
+          <li><a href="quien.html">Who is behind it</a></li>
+          <li><a href="fuentes.html">Sources</a></li>
+        </ul>
+      </nav>
+      <p>Test version. This is not legal or administrative advice.</p>
+      <p class="hecho-por">By <a href="https://nerln.github.io/" rel="noopener">nerln</a></p>
+    </div>
+  </footer>
+</body>
+</html>

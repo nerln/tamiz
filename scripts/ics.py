@@ -9,6 +9,8 @@ Uso:
 Entra nel calendario solo una scheda con plazo.verificado true, con plazo.fin presente
 e plazo.fin >= hoy. Le schede verificate senza fin (diritti sempre aperti, convocatorie
 annuali) non sono plazi con data: si scartano e si contano a parte.
+Una scheda verificata con plazo.inicio futuro dà anche un evento «Se abre: <nome>» il giorno
+dell'apertura (UID con .apertura): anche quello solo se verificato.
 Il SUMMARY è generico (nome breve e chi presenta, nessun dato della persona); la
 DESCRIPTION porta il link alla scheda, la data di lettura e la fonte da controllare.
 Se non resta nessun plazo, il file contiene un solo evento segnaposto di oggi, che non
@@ -134,6 +136,42 @@ def evento(ficha, nombre_archivo, sitio_url, host):
     return "".join(r + "\r\n" for r in righe)
 
 
+def evento_apertura(ficha, nombre_archivo, sitio_url, host):
+    """Apertura di un plazo verificato con inicio futuro: «Se abre: <nome>», il giorno in cui apre.
+
+    Stesso formato del plazo di chiusura; UID diverso (fid.apertura.host) così i due eventi convivono.
+    """
+    donde = f"{nombre_archivo} ({ficha.get('id', '?')})"
+    fid = ficha["id"]
+    plazo = ficha["plazo"]
+    inicio = fecha(plazo["inicio"], donde + " plazo.inicio")
+    solicita = ficha.get("solicita", "persona")
+    if solicita not in TEXTO_SOLICITA:
+        sys.exit(f"ERRORE  {donde}: solicita {solicita!r} non previsto")
+    leido = fecha(ficha.get("leido_por_agente"), donde + " leido_por_agente")
+    marca = leido.strftime("%Y%m%dT000000Z")
+    scheda = f"{sitio_url}#ficha-{fid}"
+    fuente = plazo.get("fuente", scheda)
+    descrizione = (
+        f"Ficha: {scheda}. Fecha de apertura leída en el texto oficial el {leido:%d/%m/%Y}; "
+        f"compruébala en la fuente: {fuente}. No es un texto oficial."
+    )
+    righe = [
+        "BEGIN:VEVENT",
+        riga("UID", f"{fid}.apertura.{host}").rstrip("\r\n"),
+        riga("DTSTAMP", marca).rstrip("\r\n"),
+        riga("LAST-MODIFIED", marca).rstrip("\r\n"),
+        riga("DTSTART;VALUE=DATE", compacta(inicio)).rstrip("\r\n"),
+        riga("DTEND;VALUE=DATE", compacta(inicio + datetime.timedelta(days=1))).rstrip("\r\n"),
+        riga("SUMMARY", esc(f"Se abre: {nombre_corto(ficha['nombre'])} — {TEXTO_SOLICITA[solicita]}")).rstrip("\r\n"),
+        riga("DESCRIPTION", esc(descrizione)).rstrip("\r\n"),
+        riga("URL", ficha.get("url_oficial", scheda)).rstrip("\r\n"),
+        "TRANSP:TRANSPARENT",
+        "END:VEVENT",
+    ]
+    return "".join(r + "\r\n" for r in righe)
+
+
 def evento_segnaposto(hoy, sitio_url, host):
     """Unico evento quando non c'è nessun plazo: non è una scadenza, dice solo che non ce ne sono."""
     marca = hoy.strftime("%Y%m%dT000000Z")
@@ -168,6 +206,11 @@ def costruisci(fichas, sitio, hoy):
         if plazo.get("fin") is None:
             senza_fin += 1  # derecho abierto todo el año o convocatoria anual: nessuna data da mettere
             continue
+        # Apertura: un plazo verificato che apre dopo oggi entra nel calendario come «Se abre: <nome>».
+        inicio = plazo.get("inicio")
+        if inicio is not None and fecha(inicio, nombre_archivo + " plazo.inicio") > hoy:
+            eventos.append((inicio, ficha["id"] + ".apertura",
+                            evento_apertura(ficha, nombre_archivo, sitio_url, host)))
         if fecha(plazo["fin"], nombre_archivo) < hoy:
             scartate += 1
             continue

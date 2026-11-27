@@ -60,6 +60,15 @@ jobs:
       - name: Costruisci il catalogo
         run: python3 scripts/construir.py
 
+      # Dati delle pagine nuove (novità, guide, cifre): leggono il catalogo appena costruito e non
+      # fanno mai fallire la build.
+      - name: Novità, guide e cifre
+        continue-on-error: true
+        run: |
+          python3 scripts/novedades.py
+          python3 scripts/guias.py
+          python3 scripts/cifras.py
+
       # Il calendario delle scadenze si rifà a ogni build: una scadenza passata esce da sola.
       - name: Calendario delle scadenze
         continue-on-error: true

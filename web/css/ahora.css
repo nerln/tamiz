@@ -1,0 +1,15 @@
+/* Tamiz · riquadro «Lo último» nella pagina d'inizio. Si aggiunge da web/js/ui/ahora.js. */
+
+.ahora .pequeno { color: var(--texto-suave); font-size: 0.95rem; margin: 0.2rem 0 0.6rem; }
+.lista-ahora { list-style: none; margin: 0; padding: 0; }
+.lista-ahora > li + li { margin-top: 0.8rem; }
+.ahora-voce { border-left: 3px solid var(--borde-fuerte); padding-left: 0.8rem; }
+.ahora-cabecera {
+  display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: center;
+  margin: 0; font-size: 0.9rem; color: var(--texto-suave);
+}
+.ahora-nombre { margin: 0.2rem 0 0; font-weight: 600; }
+.ahora-enlace { margin: 0.2rem 0 0; }
+.ahora-enlace a { display: inline-flex; align-items: center; min-height: 44px; color: var(--enlace); font-weight: 600; }
+.ahora-mas { margin: 0.8rem 0 0; }
+.ahora-mas a { display: inline-flex; align-items: center; min-height: 44px; color: var(--enlace); font-weight: 600; }

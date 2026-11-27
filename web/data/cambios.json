@@ -1,0 +1,661 @@
+{
+  "generado_el": "2026-11-27",
+  "cambios": [
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-primeros-pasos-2026",
+      "tipo": "actualizada",
+      "texto": "Plazo 08/10-27/10/2026 verificado en la página del Ayuntamiento.",
+      "nombre": "Primeros Pasos 2026: ayuda a autónomos por nacimiento o adopción (Ajuntament de València)",
+      "area": "emprender"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-pei-necesidad-social",
+      "tipo": "nueva",
+      "texto": "Ayuda de emergencia social del Ayuntamiento de València (PEI): nueva.",
+      "nombre": "Ayuda de emergencia social del Ayuntamiento de València y parada de cortes de luz y agua",
+      "area": "servicios_sociales"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-inversion-emprendimiento-2026",
+      "tipo": "actualizada",
+      "texto": "Plazo 11/06-30/06/2026 verificado en el procedimiento de la sede electrónica.",
+      "nombre": "Subvención a la inversión para el emprendimiento 2026 (Ajuntament de València)",
+      "area": "emprender"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-informe-integracion-social-arraigo",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: informe de integración social del Ayuntamiento de València para el arraigo.",
+      "nombre": "Informe de integración social para la Oficina de Extranjería (València, BS.IM.15)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-dependencia-revision-pia",
+      "tipo": "actualizada",
+      "texto": "Revisión del PIA de dependencia en València: el RDL 36/2026 fija 3 meses desde el 12/11/2026.",
+      "nombre": "Revisión del grado de dependencia (BS.DP.30) y ampliación del PIA (BS.DP.40)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-dependencia-reconocimiento-grado",
+      "tipo": "actualizada",
+      "texto": "Reconocimiento del grado de dependencia en València: el RDL 36/2026 fija 3 meses desde el 12/11/2026 y la Ley 4/2026 cambia los equivalentes de discapacidad.",
+      "nombre": "Reconocimiento del grado de dependencia y acceso a servicios y prestaciones (trámite municipal)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-ayudas-educacion-infantil-2026-2027",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de las ayudas de Educación Infantil del Ayuntamiento de València para el curso 2026-2027: solicitud cerrada el 27/04/2026.",
+      "nombre": "Ayudas de Educación Infantil 0-3 y 3-5 años (Ayuntamiento de València), curso 2026-2027",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vlc-ayuda-natalidad-conciliacion-2026",
+      "tipo": "nueva",
+      "texto": "Nueva ayuda de natalidad de València: 400 € por menor nacido, adoptado o acogido en 2026, con plazo hasta el 01/03/2027.",
+      "nombre": "Ayuda de natalidad y conciliación familiar (València, 2026)",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-xarxa-llibres",
+      "tipo": "nueva",
+      "texto": "Nueva ficha del banco de libros Xarxa Llibres del curso 2026-2027, con cheque-libro de 160 € en 1.º y 2.º de Primaria.",
+      "nombre": "Xarxa Llibres (Banc de Llibres de texto), curso 2026-2027",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-titulo-familia-monoparental",
+      "tipo": "actualizada",
+      "texto": "Nuevo requisito: 12 meses de residencia en la Comunitat Valenciana, con aviso porque el dato del empadronamiento no basta.",
+      "nombre": "Título de familia monoparental (alta o renovación) y carné",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-renta-valenciana-inclusion",
+      "tipo": "actualizada",
+      "texto": "Renta Valenciana de Inclusión: la Ley 2/2026 baja la edad a 31 años (antes 23 a 30 con requisitos de independencia), con entrada en vigor el 20/10/2026.",
+      "nombre": "Renta Valenciana de Inclusión (RVI), nueva ley 2/2026",
+      "area": "servicios_sociales"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-oep-2026-generalitat",
+      "tipo": "nueva",
+      "texto": "Nueva ficha informativa: oferta de empleo público 2026 de la Generalitat, con 2.671 plazas.",
+      "nombre": "Oferta de Empleo Público 2026 de la Generalitat Valenciana",
+      "area": "empleo_publico"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-mobilis30-jove-descuento-transporte",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de los descuentos Móbilis30 Jove en el área de València, vigentes hasta el 31/12/2026.",
+      "nombre": "Móbilis30 Jove: descuentos en el transporte público del área de València (ATMV)",
+      "area": "jovenes_ocio"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-irpf-gastos-salud",
+      "tipo": "nueva",
+      "texto": "Nueva ficha informativa: deducción autonómica por gastos de dentista, salud mental y gafas.",
+      "nombre": "Deducción autonómica del IRPF por gastos de dentista, salud mental y gafas",
+      "area": "impuestos"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-incendios-2026-ayudas-vivienda-enseres",
+      "tipo": "nueva",
+      "texto": "Ayudas por los incendios forestales de 2026 (vivienda, enseres, vehículo y realojo): nueva. El plazo del incendio del 25/07 acaba el 10/11/2026 salvo prórroga.",
+      "nombre": "Ayudas por los incendios forestales de 2026: vivienda, enseres, vehículo y alquiler por realojo",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-gent2-jigent",
+      "tipo": "actualizada",
+      "texto": "JIGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV.",
+      "nombre": "JIGENT — investigadores/as júnior (Plan GenT2, convocatoria 2027)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-gent2-ingent",
+      "tipo": "nueva",
+      "texto": "INGENT 2027: doctorado industrial de la Generalitat; plazo del 2 al 27/11/2026, lo presenta el centro.",
+      "nombre": "INGENT 2027 — doctorado industrial de excelencia (Plan GenT2, Generalitat Valenciana)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-gent2-eigent",
+      "tipo": "actualizada",
+      "texto": "EIGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV.",
+      "nombre": "EIGENT — doctores/as con experiencia internacional (Plan GenT2, convocatoria 2027)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-gent2-degent",
+      "tipo": "actualizada",
+      "texto": "DEGENT: el cierre del 27/10/2026 se calcula con los veinte días hábiles de la resolución del DOGV.",
+      "nombre": "DEGENT (Plan GenT2): doctores y doctoras de excelencia en la Comunitat Valenciana",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-evha-vivienda-publica-alquiler",
+      "tipo": "nueva",
+      "texto": "Registro de demandantes de vivienda pública de alquiler (EVHA): nueva.",
+      "nombre": "Registro de demandantes de vivienda pública de alquiler (EVHA)",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-eautom-trabajo-autonomo-mujeres-2026",
+      "tipo": "actualizada",
+      "texto": "LABORA muestra ahora la convocatoria 2026 como cerrada desde el 20/10/2026.",
+      "nombre": "Ayudas al mantenimiento del trabajo autónomo de mujeres 2026 (LABORA)",
+      "area": "emprender"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-discapacidad-certificado",
+      "tipo": "actualizada",
+      "texto": "Certificado de discapacidad: tener reconocido un grado de dependencia cuenta como discapacidad del 33 %.",
+      "nombre": "Certificado de discapacidad en la Comunitat Valenciana (reconocimiento, declaración y calificación del grado)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-dependencia-grado-pia",
+      "tipo": "actualizada",
+      "texto": "Grado de dependencia y PIA en la Comunitat Valenciana: el RDL 36/2026 fija 3 meses desde el 12/11/2026.",
+      "nombre": "Dependencia en la Comunitat Valenciana: grado y PIA (Decreto 62/2017)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-dana-adam-vivienda-enseres-realojo-2026",
+      "tipo": "nueva",
+      "texto": "Ayuda por la dana Adam: enseres, vivienda y alquiler por realojo: nueva.",
+      "nombre": "Ayuda por la dana Adam: enseres, vivienda y alquiler por realojo",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-beca-uned-centros-asociados",
+      "tipo": "actualizada",
+      "texto": "Recurso de reposición abierto del 30/10 al 30/11/2026, anotado en el plazo.",
+      "nombre": "Becas de grado en centros asociados de la UNED en la Comunitat Valenciana",
+      "area": "estudios"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-beca-manuela-solis",
+      "tipo": "actualizada",
+      "texto": "A 19/11/2026 no hay convocatoria 2026-2027 publicada; se anota la concesión 2025-2026 y que la ventana habitual es noviembre.",
+      "nombre": "Beca Manuela Solís (estudios universitarios, Generalitat Valenciana)",
+      "area": "estudios"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-ayudas-escolarizacion-0-3",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de las ayudas de escolarización 0-3 de la Generalitat para el curso 2026-2027: plazo cerrado el 30/07/2026.",
+      "nombre": "Ayudas de escolarización 0-3 años (Generalitat Valenciana), curso 2026-2027",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-ayuda-transporte-escolar-individual",
+      "tipo": "actualizada",
+      "texto": "Añadida la fuente de la sede de la Generalitat para el plazo: solicitud del 02 al 31/07/2026, ya cerrada.",
+      "nombre": "Ayudas individuales de transporte escolar (Generalitat Valenciana)",
+      "area": "estudios"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-apostd-2027",
+      "tipo": "actualizada",
+      "texto": "APOSTD 2027: el plazo cierra el 20/11/2026; la convocatoria 2027 se abrió en noviembre de 2026.",
+      "nombre": "APOSTD — contratos postdoctorales de la Generalitat Valenciana (convocatoria 2027)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-aportacion-farmaceutica-exenciones",
+      "tipo": "nueva",
+      "texto": "Copago de medicamentos: nueva ficha con los porcentajes y topes en vigor desde mayo de 2026.",
+      "nombre": "Lo que pagas por los medicamentos con receta (copago) y quién no paga",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-vc-aest-estancias-empresas-2027",
+      "tipo": "nueva",
+      "texto": "AEST 2027: estancias de doctores de centros valencianos en empresas; plazo del 2 al 20/11/2026.",
+      "nombre": "AEST 2027 — estancias de personal investigador doctor en empresas valencianas",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-tarjeta-residencia-familiar-ciudadano-ue",
+      "tipo": "nueva",
+      "texto": "Nueva ficha informativa: tarjeta para familiares de ciudadanos de la UE, con tasa de 12 €.",
+      "nombre": "Tarjeta de residencia de familiar de ciudadano de la Unión (Hoja 62)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-suspension-desahucios-vulnerables-rdl-29-2026",
+      "tipo": "nueva",
+      "texto": "Suspensión de desahucios de personas vulnerables (RDL 29/2026): nueva.",
+      "nombre": "Suspensión de desahucios de personas vulnerables sin alternativa de vivienda (RDL 29/2026)",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sip-tarjeta-sanitaria-valenciana",
+      "tipo": "actualizada",
+      "texto": "Tarjeta sanitaria SIP: añadido el régimen del RD 180/2026 para personas sin residencia legal con 90 días de residencia.",
+      "nombre": "Tarjeta sanitaria SIP (Sistema de Información Poblacional)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sepe-subsidio-mayores-52",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: subsidio hasta la jubilación para personas de 52 años o más sin empleo.",
+      "nombre": "Subsidio por desempleo para personas de 52 años o más",
+      "area": "empleo"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sepe-subsidio-emigrante-retornado",
+      "tipo": "actualizada",
+      "texto": "Cuantías en euros del subsidio (570, 540 y 480 €, con IPREM 2026).",
+      "nombre": "Subsidio por desempleo para personas emigrantes retornadas",
+      "area": "empleo"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sepe-subsidio-cotizaciones-insuficientes",
+      "tipo": "actualizada",
+      "texto": "Cuantías en euros del subsidio (570, 540 y 480 €, con IPREM 2026) y límite de renta de 915,75 € al mes.",
+      "nombre": "Subsidio por desempleo por cotizaciones insuficientes (menos de un año trabajado)",
+      "area": "empleo"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sepe-subsidio-agotamiento-prestacion-contributiva",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: subsidio para quien ha agotado el paro contributivo y tiene pocas rentas.",
+      "nombre": "Subsidio por desempleo por agotamiento de la prestación contributiva",
+      "area": "empleo"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-sepe-compatibilidad-prestacion-autonomo",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: cobrar el paro y trabajar como autónomo a la vez.",
+      "nombre": "Compatibilidad de la prestación por desempleo con el trabajo por cuenta propia",
+      "area": "empleo"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-residencia-larga-duracion-derechos",
+      "tipo": "actualizada",
+      "texto": "Tasa de 21,87 € y TIE de larga duración de 21,87 €.",
+      "nombre": "Autorización de residencia de larga duración (nacional y larga duración-UE)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-reagrupacion-familiar",
+      "tipo": "actualizada",
+      "texto": "Tasa de 10,94 € y TIE de 16,08 € en la primera concesión.",
+      "nombre": "Reagrupación familiar de una persona extranjera residente (Hoja 8)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-pnc-jubilacion",
+      "tipo": "nueva",
+      "texto": "Pensión no contributiva de jubilación: nueva.",
+      "nombre": "Pensión no contributiva de jubilación",
+      "area": "servicios_sociales"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-nacionalidad-residencia-2-anos-iberoamericanos",
+      "tipo": "actualizada",
+      "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027.",
+      "nombre": "Nacionalidad española por residencia en 2 años (nacionales de origen de países iberoamericanos)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-nacionalidad-residencia-10-anos",
+      "tipo": "actualizada",
+      "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027.",
+      "nombre": "Nacionalidad española por residencia en 10 años (régimen general)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-nacionalidad-residencia-1-ano",
+      "tipo": "actualizada",
+      "texto": "Tasa de solicitud de 104,05 € y fechas de inscripción de los exámenes 2027.",
+      "nombre": "Nacionalidad española por residencia en 1 año (nacidos en España, casados con español/a y otros casos)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-mec-becas-generales-postobligatorias",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de las becas generales del Ministerio para el curso 2026-2027: edición cerrada, la próxima suele abrirse en abril.",
+      "nombre": "Becas generales del Ministerio de Educación para estudios postobligatorios (curso 2026-2027)",
+      "area": "estudios"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-isciii-rio-hortega",
+      "tipo": "actualizada",
+      "texto": "Río Hortega 2026: plazo confirmado del 10/02 al 05/03/2026; la resolución puede tardar hasta diciembre de 2026.",
+      "nombre": "Contratos Río Hortega (Acción Estratégica en Salud 2026)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-isciii-miguel-servet",
+      "tipo": "actualizada",
+      "texto": "Miguel Servet 2026: plazo confirmado del 11/02 al 04/03/2026; la resolución puede tardar hasta diciembre de 2026.",
+      "nombre": "Contratos Miguel Servet (Acción Estratégica en Salud 2026)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-irpf-deduccion-alquiler-vivienda-habitual-rdl-29-2026",
+      "tipo": "nueva",
+      "texto": "Deducción estatal del 10 % del alquiler en el IRPF (RDL 29/2026): nueva.",
+      "nombre": "Deducción estatal del 10 % del alquiler de la vivienda habitual en el IRPF (RDL 29/2026)",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-inss-prestacion-pago-unico-nacimiento-adopcion",
+      "tipo": "nueva",
+      "texto": "Nueva ficha del pago único de 1.000 € por nacimiento o adopción para familias numerosas o monoparentales, con límite de ingresos.",
+      "nombre": "Prestación económica de pago único por nacimiento o adopción (familia numerosa o monoparental)",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-inss-prestacion-nacimiento-cuidado-menor",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de la prestación por nacimiento y cuidado de menor: sustituye el sueldo durante el permiso, según las cotizaciones.",
+      "nombre": "Prestación por nacimiento y cuidado de menor (Seguridad Social)",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-homologacion-titulo-universitario-extranjero",
+      "tipo": "actualizada",
+      "texto": "Las nuevas solicitudes están suspendidas de forma temporal (sede cerrada desde el 22/10/2026): el plazo ya no figura como abierto todo el año y no se indica fecha de reapertura.",
+      "nombre": "Homologación o equivalencia de títulos universitarios extranjeros",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-embo-scientific-exchange-grants",
+      "tipo": "nueva",
+      "texto": "EMBO Scientific Exchange Grants: sin plazo fijo; la solicitud va presentada al menos 30 días antes de la visita.",
+      "nombre": "EMBO Scientific Exchange Grants (intercambio científico)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-discovereu-2026",
+      "tipo": "actualizada",
+      "texto": "DiscoverEU: la ronda de otoño cerró el 15/10/2026; se quita la fecha de la próxima ronda que no está confirmada y se añade el periodo de viaje 2027-2028.",
+      "nombre": "DiscoverEU: pase de viaje en tren por Europa para jóvenes de 18 años (convocatoria de otoño 2026)",
+      "area": "jovenes_ocio"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-dependencia-reconocimiento-grado",
+      "tipo": "actualizada",
+      "texto": "Reconocimiento del grado de dependencia: el RDL 36/2026 fija 3 meses entre solicitud y resolución de la prestación desde el 12/11/2026, y la Ley 4/2026 cambia los equivalentes de discapacidad.",
+      "nombre": "Reconocimiento de la situación de dependencia (Ley 39/2006)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-certificado-registro-ciudadano-ue",
+      "tipo": "actualizada",
+      "texto": "Tasa de 12 € (modelo 790 código 012), antes sin importe.",
+      "nombre": "Certificado de registro de ciudadano de la Unión (ciudadanos de la UE, del EEE y de Suiza)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-ccse-dele-examenes-nacionalidad",
+      "tipo": "nueva",
+      "texto": "Nueva ficha informativa: exámenes CCSE y DELE para la nacionalidad; inscripciones 2027 desde el 18 y el 23 de noviembre de 2026.",
+      "nombre": "Exámenes CCSE y DELE A2 para la nacionalidad española",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-aval-ico-primera-vivienda",
+      "tipo": "nueva",
+      "texto": "Aval del ICO para la compra de la primera vivienda: nueva.",
+      "nombre": "Aval del ICO para la compra de la primera vivienda",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-asistencia-sanitaria-extranjeros-sin-residencia-rd-180-2026",
+      "tipo": "nueva",
+      "texto": "Asistencia sanitaria pública para personas extranjeras sin residencia legal (RD 180/2026): nueva.",
+      "nombre": "Asistencia sanitaria pública para personas extranjeras sin residencia legal (Real Decreto 180/2026)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-asistencia-juridica-gratuita",
+      "tipo": "nueva",
+      "texto": "Asistencia jurídica gratuita: nueva.",
+      "nombre": "Asistencia jurídica gratuita",
+      "area": "servicios_sociales"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-asignacion-hijo-a-cargo",
+      "tipo": "nueva",
+      "texto": "Nueva ficha de la asignación por hijo a cargo: 588 € al año, con límite de ingresos.",
+      "nombre": "Asignación económica por hijo o menor a cargo (Seguridad Social)",
+      "area": "familia"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-arraigo-sociolaboral",
+      "tipo": "actualizada",
+      "texto": "Tasa de 38,28 € (modelo 790 código 052) y TIE de 16,08 € añadidas a la ficha.",
+      "nombre": "Autorización de residencia por arraigo sociolaboral (Hoja 29)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-arraigo-socioformativo",
+      "tipo": "actualizada",
+      "texto": "Tasa de 38,28 € (modelo 790 código 052) y aviso del informe de integración social en València.",
+      "nombre": "Autorización de residencia por arraigo socioformativo (Hoja 30)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-arraigo-social",
+      "tipo": "actualizada",
+      "texto": "Tasa de 38,28 € (modelo 790 código 052) y aviso del informe de integración social en València.",
+      "nombre": "Autorización de residencia por arraigo social (Hoja 28)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-arraigo-segunda-oportunidad",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: permiso de un año y trabajo para quien tuvo una autorización en los dos últimos años.",
+      "nombre": "Autorización de residencia y trabajo por arraigo de segunda oportunidad (Hoja 27)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-arraigo-familiar",
+      "tipo": "nueva",
+      "texto": "Nueva ficha: arraigo familiar para madres, padres o tutores de menores de la UE, del EEE o de Suiza.",
+      "nombre": "Autorización de residencia por arraigo familiar (Hoja 31)",
+      "area": "extranjeria"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-areces-postdoc-extranjero",
+      "tipo": "nueva",
+      "texto": "Becas Fundación Ramón Areces para estudios en el extranjero: cerradas, la última se pidió del 21/01 al 23/02/2026.",
+      "nombre": "Becas Fundación Ramón Areces para ampliar estudios en el extranjero (Ciencias de la Vida y de la Materia)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-alquiler-prorroga-extraordinaria-tope-2-rdl-29-2026",
+      "tipo": "nueva",
+      "texto": "Prórroga extraordinaria del alquiler y tope del 2 % en la subida de la renta (RDL 29/2026): nueva.",
+      "nombre": "Prórroga extraordinaria del alquiler y tope del 2 % en la subida de la renta (RDL 29/2026)",
+      "area": "vivienda"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-aei-pta-personal-tecnico-gestion-2026",
+      "tipo": "nueva",
+      "texto": "PTA 2026: ayuda AEI para contratar personal técnico o de gestión en un centro de I+D; la persona presenta su formulario del 24/11 al 10/12/2026.",
+      "nombre": "PTA 2026 — ayudas para contratar personal técnico y de gestión de I+D+i",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-aei-movilidad-fpu-2026",
+      "tipo": "actualizada",
+      "texto": "Movilidad FPU: añadido el mes habitual de apertura (enero) y aclarado que la convocatoria es la del año 2025.",
+      "nombre": "Ayudas complementarias FPU 2026: estancias breves y traslados temporales",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-aei-fpu-2026",
+      "tipo": "cerrada",
+      "texto": "FPU 2026: el plazo de la persona cerró el 12/11/2026; la siguiente convocatoria no está anunciada.",
+      "nombre": "FPU 2026 — contratos predoctorales para formación de profesorado universitario",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "es-abono-unico-transporte-joven-30",
+      "tipo": "nueva",
+      "texto": "Nueva ficha del Abono Único estatal para jóvenes hasta 26 años, vigente desde el 02/09/2026.",
+      "nombre": "Abono Único de transporte para jóvenes hasta 26 años (Cercanías, Media Distancia y autobuses estatales)",
+      "area": "jovenes_ocio"
+    },
+    {
+      "fecha": "2026-11-02",
+      "id": "es-estatal-bono-cultural-joven-2026",
+      "tipo": "cerrada",
+      "texto": "Bono Cultural Joven 2026: el plazo cerró el 31/10/2026.",
+      "nombre": "Bono Cultural Joven 2026",
+      "area": "jovenes_ocio"
+    },
+    {
+      "fecha": "2026-10-30",
+      "id": "es-aei-torres-quevedo-2026",
+      "tipo": "cerrada",
+      "texto": "Torres Quevedo 2026: el plazo cerró el 29/10/2026.",
+      "nombre": "Torres Quevedo 2026 (AEI): contratos de doctores y doctoras en empresas",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-10-28",
+      "id": "es-vlc-primeros-pasos-2026",
+      "tipo": "cerrada",
+      "texto": "Primeros Pasos (València): el plazo cerró el 27/10/2026.",
+      "nombre": "Primeros Pasos 2026: ayuda a autónomos por nacimiento o adopción (Ajuntament de València)",
+      "area": "emprender"
+    },
+    {
+      "fecha": "2026-10-28",
+      "id": "es-vc-gent2-jigent",
+      "tipo": "cerrada",
+      "texto": "GenT (JIGENT): el plazo cerró el 27/10/2026.",
+      "nombre": "JIGENT — investigadores/as júnior (Plan GenT2, convocatoria 2027)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-10-28",
+      "id": "es-vc-gent2-eigent",
+      "tipo": "cerrada",
+      "texto": "GenT (EIGENT): el plazo cerró el 27/10/2026.",
+      "nombre": "EIGENT — doctores/as con experiencia internacional (Plan GenT2, convocatoria 2027)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-10-28",
+      "id": "es-vc-gent2-degent",
+      "tipo": "cerrada",
+      "texto": "GenT (DEGENT): el plazo cerró el 27/10/2026.",
+      "nombre": "DEGENT (Plan GenT2): doctores y doctoras de excelencia en la Comunitat Valenciana",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-10-27",
+      "id": "es-aei-doctorados-industriales-2026",
+      "tipo": "cerrada",
+      "texto": "Doctorados Industriales 2026: el plazo cerró el 26/10/2026.",
+      "nombre": "Doctorados Industriales 2026 (AEI)",
+      "area": "investigacion"
+    },
+    {
+      "fecha": "2026-10-22",
+      "id": "es-vc-discapacidad-certificado",
+      "tipo": "actualizada",
+      "texto": "Certificado de discapacidad: añadido el plazo de resolución que indica la sede de la Generalitat.",
+      "nombre": "Certificado de discapacidad en la Comunitat Valenciana (reconocimiento, declaración y calificación del grado)",
+      "area": "salud_cuidados"
+    },
+    {
+      "fecha": "2026-10-21",
+      "id": "es-vc-eautom-trabajo-autonomo-mujeres-2026",
+      "tipo": "cerrada",
+      "texto": "Ayudas de LABORA a mujeres autónomas 2026: el plazo cerró el 20/10/2026.",
+      "nombre": "Ayudas al mantenimiento del trabajo autónomo de mujeres 2026 (LABORA)",
+      "area": "emprender"
+    },
+    {
+      "fecha": "2026-10-16",
+      "id": "es-discovereu-2026",
+      "tipo": "cerrada",
+      "texto": "DiscoverEU: la ronda de otoño de 2026 ha cerrado.",
+      "nombre": "DiscoverEU: pase de viaje en tren por Europa para jóvenes de 18 años (convocatoria de otoño 2026)",
+      "area": "jovenes_ocio"
+    }
+  ]
+}

@@ -5,10 +5,10 @@
 // manca darebbe un 404 a ogni apertura dell'inizio. I quattro riquadri previsti (buscador, ahora,
 // guias, cifras) hanno già il loro posto in ui/inicio.js.
 const EXTRAS = [
-  // ["buscador", "./ui/buscador.js"],
-  // ["ahora", "./ui/ahora.js"],
-  // ["guias", "./ui/guias.js"],
-  // ["cifras", "./ui/cifras.js"],
+  ["buscador", "./ui/buscador.js"],
+  ["ahora", "./ui/ahora.js"],
+  ["guias", "./ui/guias.js"],
+  ["cifras", "./ui/cifras.js"],
 ];
 
 // Il riquadro vuoto di un modulo: l'inizio lo mette dove vuole che compaia.

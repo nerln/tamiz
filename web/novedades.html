@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com">
+  <meta name="description" content="Qué está abierto ahora, qué se cierra pronto, qué se abre y qué ha cambiado en las fichas de Tamiz.">
+  <title>Ahora · Tamiz</title>
+  <link rel="canonical" href="https://nerln.github.io/tamiz/novedades.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tamiz">
+  <meta property="og:title" content="Ahora · Tamiz">
+  <meta property="og:description" content="Qué está abierto ahora, qué se cierra pronto, qué se abre y qué ha cambiado en las fichas de Tamiz.">
+  <meta property="og:url" content="https://nerln.github.io/tamiz/novedades.html">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="Tamiz: novedades" href="novedades.xml">
+  <link rel="alternate" hreflang="es" href="https://nerln.github.io/tamiz/novedades.html">
+  <link rel="alternate" hreflang="en" href="https://nerln.github.io/tamiz/en/novedades.html">
+  <link rel="alternate" hreflang="x-default" href="https://nerln.github.io/tamiz/novedades.html">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/marca.css">
+  <link rel="stylesheet" href="css/novedades.css">
+  <script type="module" src="js/novedades.js"></script>
+  <!--analitica:beacon-->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ee2940af484d46e494d956e6ae0181d7"}'></script>
+  <!--/analitica:beacon-->
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+  <header class="cab">
+    <div class="contenedor cab-interna">
+      <a class="marca" href="index.html"><svg class="marca-tamiz" viewBox="0 0 218 64" aria-hidden="true" focusable="false">
+    <circle class="tm-cabeza" cx="32" cy="11" r="7.6"/>
+  <path class="tm-brazos" d="M5 21 C9.5 25.5 18 27 32 27 C46 27 54.5 25.5 59 21"/>
+  <path class="tm-cuerpo" d="M26.75 27 H37.25 L36.5 57.5 A4.5 4.5 0 0 1 27.5 57.5 Z"/>
+  <g class="tm-letra">
+    <circle cx="88.75" cy="40.75" r="11.75"/>
+    <path d="M100.5 29 V52.5"/>
+    <path d="M115.5 52.5 V40.75 A11.75 11.75 0 0 1 139 40.75 V52.5 M139 40.75 A11.75 11.75 0 0 1 162.5 40.75 V52.5"/>
+    <path d="M177.5 29 V52.5"/>
+    <path d="M192.5 29 H212.5 L192.5 52.5 H212.5"/>
+  </g>
+  <circle class="tm-cabeza" cx="177.5" cy="11" r="7.6"/>
+  </svg><span class="solo-lector">Tamiz</span></a>
+      <a class="volver" href="index.html">Volver al inicio</a>
+    </div>
+  <nav class="selector-idioma" aria-label="Idioma / Language"><span lang="es" aria-current="true">ES</span> <span aria-hidden="true">|</span> <a href="en/novedades.html" hreflang="en" lang="en">EN</a></nav>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <h1>Ahora: qué está abierto y qué ha cambiado</h1>
+    <p class="entrada">Lo que se puede pedir hoy, lo que se cierra o se abre pronto, y los cambios recientes en las fichas. Cada voz lleva un enlace a su ficha.</p>
+    <p class="aviso-datos">Orientativo: las fechas son las que hemos leído en el texto oficial. Compruébalas en la fuente antes de pedir nada.</p>
+
+    <p class="estado" id="estado" aria-live="polite">Cargando datos…</p>
+
+    <div id="ahora-listas" hidden>
+      <section class="bloque" aria-labelledby="abierto-ahora">
+        <h2 id="abierto-ahora">Abierto ahora</h2>
+        <div id="sec-abierto"></div>
+      </section>
+
+      <section class="bloque" aria-labelledby="cierra-pronto">
+        <h2 id="cierra-pronto">Se cierra pronto</h2>
+        <p class="pequeno">Plazos que terminan en los próximos 30 días.</p>
+        <div id="sec-cierra"></div>
+      </section>
+
+      <section class="bloque" aria-labelledby="abre-pronto">
+        <h2 id="abre-pronto">Se abre pronto</h2>
+        <p class="pequeno">Aperturas verificadas en los próximos 90 días, y convocatorias que suelen abrirse en estos meses.</p>
+        <div id="sec-abre"></div>
+      </section>
+
+      <section class="bloque" aria-labelledby="que-ha-cambiado">
+        <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
+        <p class="pequeno">Cambios de los últimos 60 días, del más reciente al más antiguo.</p>
+        <div id="sec-cambios"></div>
+      </section>
+    </div>
+
+    <section class="bloque seguir" aria-labelledby="seguir">
+      <h2 id="seguir">Cómo seguir las novedades</h2>
+      <p>Tamiz no te manda avisos y no guarda tu correo. Estas son las formas de enterarte, sin darnos tus datos:</p>
+      <ul class="lista-seguir">
+        <li><a href="novedades.xml">Feed de novedades (novedades.xml)</a>: los cambios de los últimos 90 días, para un lector de feeds.</li>
+        <li><a href="calendario.ics">Calendario de plazos (calendario.ics)</a>: los plazos verificados, para tu agenda.</li>
+        <li><a href="avisos.html">Avisos y alertas</a>: servicios oficiales que te avisan cuando sale una convocatoria.</li>
+      </ul>
+    </section>
+
+    <p class="fecha-datos" id="fecha-datos"></p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <nav aria-label="Páginas del sitio">
+        <ul>
+          <li><a href="novedades.html" aria-current="page">Ahora</a></li>
+          <li><a href="guias.html">Guías paso a paso</a></li>
+          <li><a href="cifras.html">Cifras del año</a></li>
+          <li><a href="estafas.html">Evita estafas</a></li>
+          <li><a href="avisos.html">Avisos y alertas</a></li>
+          <li><a href="empleo.html">Ofertas de empleo</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="condiciones.html">Condiciones de uso</a></li>
+          <li><a href="quien.html">Quién está detrás</a></li>
+          <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+      </nav>
+      <p>Versión de prueba. No es asesoramiento legal ni administrativo.</p>
+      <p class="hecho-por">Por <a href="https://nerln.github.io/" rel="noopener">nerln</a></p>
+    </div>
+  </footer>
+</body>
+</html>

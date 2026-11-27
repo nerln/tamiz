@@ -10,68 +10,6 @@ X-WR-CALDESC:Plazos leídos en el texto oficial. Compruébalos siempre en l
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:es-vc-aest-estancias-empresas-2027.nerln.github.io
-DTSTAMP:20261119T000000Z
-LAST-MODIFIED:20261119T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Plazo: AEST 2027 — solicitud de la persona
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-aest-estancia
- s-empresas-2027. Fecha leída en el texto oficial el 19/11/2026\; comprué
- bala en la fuente: https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.
- pdf. No es un texto oficial.
-URL:https://ceice.gva.es/va/web/ciencia/convocatories_2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-vc-apostd-2027.nerln.github.io
-DTSTAMP:20261119T000000Z
-LAST-MODIFIED:20261119T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Plazo: APOSTD — solicitud de la persona
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-apostd-2027. 
- Fecha leída en el texto oficial el 19/11/2026\; compruébala en la fuente
- : https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf. No es un tex
- to oficial.
-URL:https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-aei-pid2026-predoctorales.nerln.github.io
-DTSTAMP:20261119T000000Z
-LAST-MODIFIED:20261119T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Plazo: Proyectos de Generación de Conocimiento 2026 y contratos pr
- edoctorales asociados — la presenta la universidad
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-pid2026-pred
- octorales. Fecha leída en el texto oficial el 19/11/2026\; compruébala e
- n la fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/f
- ile/2026-10/Convocatoria_ProyectosGeneraci%C3%B3nConocimiento_Predoc_2026_
- fda.pdf. No es un texto oficial.
-URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/proyectos-g
- eneracion-conocimiento-actuaciones-formacion-9
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:es-aei-juan-de-la-cierva-2026.nerln.github.io
-DTSTAMP:20261119T000000Z
-LAST-MODIFIED:20261119T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Plazo: Juan de la Cierva 2026 — la presenta otra entidad: mira la
-  ficha
-DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-aei-juan-de-la-c
- ierva-2026. Fecha leída en el texto oficial el 19/11/2026\; compruébala 
- en la fuente: https://www.aei.gob.es/sites/default/files/convocatory_info/
- assistants/2026-09/Convocatoria%20JDC%202026_firmada.pdf. No es un texto o
- ficial.
-URL:https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-cont
- ratos-juan-cierva-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:es-vc-gent2-emgent.nerln.github.io
 DTSTAMP:20261119T000000Z
 LAST-MODIFIED:20261119T000000Z
@@ -97,6 +35,20 @@ DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-gent2-ingent.
  e: https://dogv.gva.es/datos/2026/09/25/pdf/2026_30202_es.pdf. No es un te
  xto oficial.
 URL:https://ceice.gva.es/ca/web/ciencia/-/pla-gent2-1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-vc-acif-2027.apertura.nerln.github.io
+DTSTAMP:20261119T000000Z
+LAST-MODIFIED:20261119T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Se abre: ACIF — solicitud de la persona
+DESCRIPTION:Ficha: https://nerln.github.io/tamiz/#ficha-es-vc-acif-2027. Fe
+ cha de apertura leída en el texto oficial el 19/11/2026\; compruébala en
+  la fuente: https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf. No
+  es un texto oficial.
+URL:https://dogv.gva.es/datos/2026/07/24/pdf/2026_24905_es.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

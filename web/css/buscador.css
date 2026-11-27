@@ -1,0 +1,64 @@
+/* Buscador della pagina d'inizio (web/js/ui/buscador.js). Colori dai token di estilo.css, quindi il tema scuro vale da sé. */
+
+.buscador {
+  margin: 2rem 0 0;
+  padding: 1.2rem 1.1rem 1.4rem;
+  background: var(--caja);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+.buscador > h2 { margin: 0 0 0.6rem; font-size: 1.3rem; }
+.buscador-etiqueta { display: block; font-weight: 600; margin: 0 0 0.4rem; color: var(--texto); }
+.buscador-campo {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  font: inherit;
+  font-size: 1rem; /* 16 px: iOS non ingrandisce il campo */
+  color: var(--texto);
+  background: var(--caja);
+  border: 1px solid var(--borde-campo);
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.buscador-campo:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+.buscador-ayuda { margin: 0.4rem 0 0; font-size: 0.92rem; color: var(--texto-suave); }
+.buscador-estado { margin: 0.8rem 0 0; font-weight: 600; color: var(--texto); min-height: 1.2em; }
+
+.buscador-resultados:empty { display: none; }
+.buscador-grupo { margin-top: 1.1rem; }
+.buscador-grupo > h3 { font-size: 1.02rem; margin: 0 0 0.4rem; color: var(--texto); }
+.buscador-lista { list-style: none; margin: 0; padding: 0; }
+.buscador-item {
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--borde);
+  overflow-wrap: anywhere;
+}
+.buscador-titulo { margin: 0; font-weight: 600; }
+.buscador-titulo a { color: var(--primario); text-underline-offset: 0.18em; }
+.buscador-titulo a:hover { color: var(--primario-oscuro); }
+.buscador-titulo a:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; border-radius: 2px; }
+.buscador-nueva { font-weight: 400; font-size: 0.88rem; color: var(--texto-suave); }
+.buscador-detalle { margin: 0.2rem 0 0; font-size: 0.95rem; color: var(--texto-suave); }
+
+.buscador-mas {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.3rem;
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  color: var(--primario);
+  background: transparent;
+  border: 1px solid var(--borde-fuerte);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.buscador-mas:hover { color: var(--primario-oscuro); border-color: var(--primario-oscuro); }
+.buscador-mas:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+
+@media (max-width: 374px) {
+  .buscador { padding: 1rem 0.85rem 1.1rem; }
+}

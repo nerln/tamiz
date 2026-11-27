@@ -1,0 +1,93 @@
+/* Tamiz · guide paso a paso: la pagina guias.html e il riquadro «¿Cuál es tu situación?» dell'inizio.
+   I colori vengono dai token della pagina (paginas.css o estilo.css); i valori di ripiego servono se mancano.
+   Pensato per 375 px: niente scorrimento orizzontale, bersagli di almeno 44 px. */
+
+/* riquadro dell'inizio */
+.guias-inicio { margin: 1.25rem 0; }
+.guias-inicio h2 { margin-top: 0; }
+.guias-inicio .pequeno { margin-bottom: 0.75rem; }
+
+/* elenco delle situazioni (riquadro e indice della pagina) */
+.guias-lista,
+.indice-guias {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.indice-guias { margin: 1rem 0 0.5rem; }
+@media (min-width: 40rem) {
+  .guias-lista, .indice-guias { grid-template-columns: 1fr 1fr; }
+}
+
+.guias-enlace,
+.indice-enlace {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--borde, #e4d7ca);
+  border-radius: 10px;
+  background: var(--tarjeta, #ffffff);
+  color: var(--enlace, #a3401c);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.guias-enlace:hover,
+.indice-enlace:hover { text-decoration: underline; }
+.guias-enlace:focus-visible,
+.indice-enlace:focus-visible {
+  outline: 3px solid var(--foco, #3b2a20);
+  outline-offset: 3px;
+}
+
+/* pagina guias.html */
+.indice-bloque { margin-bottom: 1.5rem; }
+.guia {
+  border-top: 1px solid var(--borde, #e4d7ca);
+  padding-top: 1.25rem;
+  margin-top: 2rem;
+  scroll-margin-top: 1rem;
+}
+.guia h2 { margin-top: 0; }
+.para-quien { color: var(--texto-suave, #6b5a4e); }
+
+.pasos {
+  margin: 0 0 1rem;
+  padding-left: 1.6rem;
+}
+.paso { margin-bottom: 1.4rem; padding-left: 0.2rem; }
+.paso::marker { font-weight: 700; color: var(--acento, #8a5200); }
+.paso h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+.paso > p { margin-bottom: 0.5rem; }
+
+.bloque-paso { margin-top: 0.5rem; }
+.bloque-paso h4 {
+  font-size: 0.92rem;
+  margin: 0 0 0.2rem;
+  color: var(--texto-suave, #6b5a4e);
+}
+.bloque-paso ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.bloque-paso li { margin-bottom: 0.25rem; }
+
+.fuentes {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--fondo-2, #f3ebe2);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+.fuentes h3 { font-size: 1rem; margin-bottom: 0.3rem; }
+.fuentes ul { margin: 0 0 0.4rem; padding-left: 1.1rem; }
+.fuentes li { margin-bottom: 0.2rem; }
+.fuentes a { overflow-wrap: anywhere; }
+
+.pequeno {
+  font-size: 0.9rem;
+  color: var(--texto-suave, #6b5a4e);
+}

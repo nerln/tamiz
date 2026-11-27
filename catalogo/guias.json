@@ -1,0 +1,540 @@
+[
+  {
+    "id": "llegar-espana",
+    "titulo": "Acabo de llegar a España",
+    "para_quien": "Si acabas de llegar a España o a la Comunitat Valenciana y todavía no tienes padrón, número de la Seguridad Social, tarjeta sanitaria ni cuenta.",
+    "pasos": [
+      {
+        "titulo": "Empadrónate",
+        "texto": "Date de alta en el Padrón del municipio donde vives. Es gratuito. En València puedes hacerlo en línea con certificado digital o con cita previa. La resolución tarda como máximo 3 meses.",
+        "fichas": ["es-vlc-empadronamiento"],
+        "enlaces": [
+          {"texto": "Empadronamiento en València (sede electrónica)", "url": "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1"}
+        ],
+        "documentos": [
+          "Documento de identidad en vigor: pasaporte, tarjeta de residencia o documento de identidad de la UE",
+          "Prueba de vivienda: contrato de alquiler de más de 6 meses, con referencia catastral y último recibo; o autorización del propietario con su DNI",
+          "Si el documento es extranjero: apostillado o legalizado, salvo los de países de la UE"
+        ]
+      },
+      {
+        "titulo": "Pide cita para el NIE o la TIE",
+        "texto": "La cita de extranjería se pide en la página oficial. Para las autorizaciones de trabajo la pide el empleador; para la reagrupación familiar, el reagrupante. Antes de ir, mira qué tasa corresponde a tu trámite.",
+        "fichas": ["es-certificado-registro-ciudadano-ue", "es-tarjeta-residencia-familiar-ciudadano-ue"],
+        "enlaces": [
+          {"texto": "Cita previa de extranjería", "url": "https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria"},
+          {"texto": "Tasa 790, código 012 (formulario de la Policía)", "url": "https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Pide tu número de la Seguridad Social",
+        "texto": "Se pide con el modelo TA.1. Con certificado digital puedes hacerlo en línea; si no, en persona en la Dirección Provincial de la Tesorería General. Hazlo antes de empezar a trabajar y antes de pedir cualquier prestación.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Afiliación y número de la Seguridad Social", "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/Afiliacion/7332?changeLanguage=es"}
+        ],
+        "documentos": [
+          "Modelo TA.1, solicitud de afiliación"
+        ]
+      },
+      {
+        "titulo": "Pide la tarjeta sanitaria",
+        "texto": "Pídela en tu centro de salud, o por internet con certificado digital o Cl@ve. Con empadronamiento y alta en la Seguridad Social te piden el documento del INSS que acredita tu derecho.",
+        "fichas": ["es-sip-tarjeta-sanitaria-valenciana"],
+        "enlaces": [
+          {"texto": "Preguntas frecuentes sobre la tarjeta sanitaria (Generalitat)", "url": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes"}
+        ],
+        "documentos": [
+          "DNI o NIE",
+          "Certificado de empadronamiento (tiene una vigencia de 6 meses)",
+          "Documento del INSS que acredita el derecho a la asistencia"
+        ]
+      },
+      {
+        "titulo": "Si no tienes residencia legal",
+        "texto": "En el centro de salud puedes pedir la asistencia sanitaria universal. Piden al menos 90 días de residencia efectiva y una declaración responsable.",
+        "fichas": ["es-asistencia-sanitaria-extranjeros-sin-residencia-rd-180-2026"],
+        "enlaces": [
+          {"texto": "Preguntas frecuentes sobre la tarjeta sanitaria (Generalitat)", "url": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes"}
+        ],
+        "documentos": [
+          "Pasaporte",
+          "Prueba de residencia",
+          "Declaración responsable"
+        ]
+      },
+      {
+        "titulo": "Crea tu Cl@ve",
+        "texto": "Cl@ve pide un registro previo y lo piden muchos trámites en línea. El nivel básico no sirve para firmar. Si no puedes registrarte tú solo, las oficinas PROP de la Generalitat te ayudan, con cita.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Cómo registrarse en Cl@ve", "url": "https://clave.gob.es/registro/como-puedo-registrarme"},
+          {"texto": "Oficinas PROP de la Generalitat", "url": "https://sede.gva.es/en/oficines-prop"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Abre una cuenta de pago básica",
+        "texto": "La cuenta de pago básica tiene comisiones limitadas. El Banco de España explica quién puede pedirla y qué comisiones tiene.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Cuenta de pago básica (Banco de España)", "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/CuentadepagoBasica/comisiones.html"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si tu título es de otro país",
+        "texto": "Para ejercer una profesión regulada pide la homologación; para un grado o un máster, la declaración de equivalencia. El trámite es electrónico y la resolución tarda como máximo 6 meses. Si no hay respuesta en ese plazo, la solicitud se entiende denegada.",
+        "fichas": ["es-homologacion-titulo-universitario-extranjero"],
+        "enlaces": [
+          {"texto": "Real Decreto 889/2022 en el BOE", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045"}
+        ],
+        "documentos": [
+          "Documento de identidad",
+          "Título y certificación académica, legalizados o apostillados y traducidos oficialmente (salvo los de la UE, el EEE y Suiza)",
+          "Justificante de la tasa",
+          "Declaración responsable",
+          "Prueba de nivel de español, por ejemplo el DELE B2"
+        ]
+      }
+    ],
+    "fuentes": [
+      "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1",
+      "https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria",
+      "https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar",
+      "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/Afiliacion/7332?changeLanguage=es",
+      "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
+      "https://clave.gob.es/registro/como-puedo-registrarme",
+      "https://sede.gva.es/en/oficines-prop",
+      "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/CuentadepagoBasica/comisiones.html",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17045"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "sin-trabajo",
+    "titulo": "Me he quedado sin trabajo",
+    "para_quien": "Si has dejado de trabajar o te han despedido, y quieres saber qué pedir y en qué plazo.",
+    "pasos": [
+      {
+        "titulo": "Mira si tienes suficientes cotizaciones",
+        "texto": "Para la prestación contributiva por desempleo se piden al menos 360 días cotizados por desempleo en los 6 años anteriores. Si no llegas, mira si hay un subsidio.",
+        "fichas": ["es-sepe-prestacion-contributiva-desempleo", "es-sepe-subsidio-cotizaciones-insuficientes"],
+        "enlaces": [
+          {"texto": "Prestación contributiva por desempleo (SEPE)", "url": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Pide la prestación en 15 días hábiles",
+        "texto": "El plazo cuenta desde tu último día trabajado. Si lo pides tarde, pierdes los días ya pasados. Pide cita previa para presentar la solicitud en la oficina de prestaciones del SEPE.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Prestación contributiva por desempleo (SEPE)", "url": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html"}
+        ],
+        "documentos": [
+          "Solicitud oficial, con el acuerdo de actividad",
+          "Documento de identidad: NIE o TIE si eres extranjero",
+          "Documento bancario con tu cuenta",
+          "Libro de familia, si tienes hijos a cargo",
+          "Certificados de la empresa de los últimos 6 meses, salvo que la empresa ya los haya enviado"
+        ]
+      },
+      {
+        "titulo": "Inscríbete en LABORA",
+        "texto": "En la Comunitat Valenciana la inscripción como demandante de empleo es voluntaria, salvo si cobras una prestación o un subsidio. El plazo es de 15 días hábiles desde el fin de tu último trabajo. Para la primera inscripción, pide cita en la web de Punt Labora, en la app o en sus oficinas.",
+        "fichas": ["es-vc-labora-inscripcion-demandante"],
+        "enlaces": [
+          {"texto": "Cómo inscribirte en LABORA", "url": "https://labora.gva.es/es/ciutadania/busque-ocupacio/com-inscriuret/inscrpicio"},
+          {"texto": "Cita para la primera inscripción", "url": "https://labora.gva.es/es/ciutadania/busque-ocupacio/com-inscriuret/primera-inscripcio"}
+        ],
+        "documentos": [
+          "DNI o pasaporte, si eres ciudadano de la UE",
+          "Autorización de trabajo o de residencia, en los demás casos",
+          "Tarjeta de la Seguridad Social",
+          "Títulos académicos y de formación"
+        ]
+      },
+      {
+        "titulo": "Si la prestación se acaba o cobras poco",
+        "texto": "Hay subsidios y ayudas de rentas para quien no llega a la prestación o la ha agotado. Mira cada ficha para ver sus requisitos.",
+        "fichas": ["es-sepe-subsidio-agotamiento-prestacion-contributiva", "es-vc-renta-valenciana-inclusion", "es-imv-ingreso-minimo-vital"],
+        "enlaces": [],
+        "documentos": []
+      },
+      {
+        "titulo": "Si quieres trabajar por tu cuenta mientras cobras",
+        "texto": "Antes de darte de alta como autónomo, mira si la prestación es compatible con el trabajo por cuenta propia.",
+        "fichas": ["es-sepe-compatibilidad-prestacion-autonomo"],
+        "enlaces": [],
+        "documentos": []
+      },
+      {
+        "titulo": "Si tienes menos de 30 años",
+        "texto": "Garantía Juvenil es un programa para jóvenes, con una inscripción propia. Mira la ficha para ver los requisitos.",
+        "fichas": ["es-garantia-juvenil-inscripcion"],
+        "enlaces": [],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html",
+      "https://labora.gva.es/es/ciutadania/busque-ocupacio/com-inscriuret/inscrpicio",
+      "https://labora.gva.es/es/ciutadania/busque-ocupacio/com-inscriuret/primera-inscripcio"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "hijo-o-nacimiento",
+    "titulo": "Voy a tener un hijo o acaba de nacer",
+    "para_quien": "Si vas a tener un hijo o acaba de nacer, y quieres saber qué pedir, dónde y en qué plazo.",
+    "pasos": [
+      {
+        "titulo": "Pide la prestación por nacimiento y cuidado de menor",
+        "texto": "La pides en el INSS, en línea con certificado digital o Cl@ve. Si no tienes ninguno, hay una plataforma con correo y foto del DNI o NIE, o puedes pedirla en papel o en persona, con cita en un CAISS.",
+        "fichas": ["es-inss-prestacion-nacimiento-cuidado-menor", "es-inss-prestacion-pago-unico-nacimiento-adopcion"],
+        "enlaces": [
+          {"texto": "Prestación por nacimiento y cuidado de menor (Seguridad Social)", "url": "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html"}
+        ],
+        "documentos": [
+          "Documento de identidad",
+          "Certificado de la empresa, si trabajas por cuenta ajena",
+          "Informe de maternidad del servicio de salud",
+          "Libro de familia, o inscripción del nacimiento en el Registro Civil",
+          "Declaración de actividad, si eres autónomo"
+        ]
+      },
+      {
+        "titulo": "Pide la tarjeta sanitaria del bebé",
+        "texto": "El hospital suele tramitar una tarjeta provisional de tres meses. Si no lo hace, ve al centro de salud con la documentación del bebé. La inclusión como beneficiario se hace en el INSS.",
+        "fichas": ["es-sip-tarjeta-sanitaria-valenciana"],
+        "enlaces": [
+          {"texto": "Preguntas frecuentes sobre la tarjeta sanitaria (Generalitat)", "url": "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Pide la ayuda de natalidad de València",
+        "texto": "Es una ayuda de 400 euros por hijo nacido o adoptado en 2026. Hace falta que uno de los progenitores lleve 4 años seguidos empadronado en València, y que el menor esté empadronado en València. El plazo es de dos meses desde el nacimiento.",
+        "fichas": ["es-vlc-ayuda-natalidad-conciliacion-2026"],
+        "enlaces": [
+          {"texto": "Ayuda de natalidad (sede del Ayuntamiento de València)", "url": "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1"}
+        ],
+        "documentos": [
+          "Documento de identidad",
+          "Libro de familia o certificado de nacimiento",
+          "Titularidad de una cuenta bancaria",
+          "Anexos 1 y 2 de la convocatoria"
+        ]
+      },
+      {
+        "titulo": "Mira las ayudas para criar y educar",
+        "texto": "Hay un complemento de infancia en el ingreso mínimo vital, la asignación por hijo a cargo, deducciones del IRPF y ayudas para la guardería de 0 a 3 años.",
+        "fichas": ["es-imv-complemento-ayuda-infancia", "es-asignacion-hijo-a-cargo", "es-irpf-minimo-descendientes", "es-vc-irpf-guarderia-menores-3", "es-vc-ayudas-escolarizacion-0-3"],
+        "enlaces": [
+          {"texto": "Ayudas para la familia (Generalitat)", "url": "https://sede.gva.es/en/detall-tramit?id_proc=G16885"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si la familia es numerosa o monoparental",
+        "texto": "El título de familia numerosa o monoparental da acceso a bonificaciones municipales. Mira las fichas para los requisitos.",
+        "fichas": ["es-vc-titulo-familia-numerosa", "es-vc-titulo-familia-monoparental", "es-vlc-ibi-bonificacion-familia-numerosa"],
+        "enlaces": [
+          {"texto": "Título de familia numerosa (Generalitat)", "url": "https://sede.gva.es/en/detall-tramit?id_proc=377"}
+        ],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://prestaciones.seg-social.es/servicio/prestacion-nacimiento-adopcion-cuidado-menor.html",
+      "https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes",
+      "https://sede.valencia.es/sede/registro/procedimiento/PA.AY.15?lang=1",
+      "https://sede.gva.es/en/detall-tramit?id_proc=G16885",
+      "https://sede.gva.es/en/detall-tramit?id_proc=377"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "vivienda-alquiler",
+    "titulo": "Vivo de alquiler o busco vivienda",
+    "para_quien": "Si vives de alquiler, buscas vivienda pública o tienes dificultades para pagar el alquiler o los suministros.",
+    "pasos": [
+      {
+        "titulo": "Empadrónate en la vivienda",
+        "texto": "Para empadronarte necesitas un contrato de alquiler de más de 6 meses, con referencia catastral. Mira el primer paso de la guía «Acabo de llegar a España».",
+        "fichas": ["es-vlc-empadronamiento"],
+        "enlaces": [
+          {"texto": "Empadronamiento en València (sede electrónica)", "url": "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Regístrate como demandante de vivienda pública",
+        "texto": "Tu unidad de convivencia debe estar inscrita y los ingresos no deben superar 4,5 veces el IPREM. La inscripción vale 2 años. Estar inscrito no garantiza una vivienda. Puedes hacerlo en línea con certificado, o en las oficinas Xaloc. Si hay urgencia, ve a servicios sociales.",
+        "fichas": ["es-vc-evha-vivienda-publica-alquiler"],
+        "enlaces": [
+          {"texto": "Solicitantes de vivienda pública (EVHA)", "url": "https://www.evha.es/portal/castellano/solicitantes.php"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Mira el bono de alquiler joven",
+        "texto": "Es una ayuda para pagar el alquiler a jóvenes. Los requisitos y el plazo están en las bases de la convocatoria: léelos antes de pedirla. También puedes revisar las deducciones del IRPF por alquiler de vivienda habitual.",
+        "fichas": ["es-vc-bono-alquiler-joven-2026", "es-vc-deduccion-irpf-alquiler-vivienda-habitual"],
+        "enlaces": [
+          {"texto": "Bono Lloguer Jove 2026 (Generalitat)", "url": "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/bono-lloguer-jove-2026"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si tienes dificultades para pagar la luz",
+        "texto": "El bono social eléctrico es una ayuda para quien tiene dificultades para pagar la factura. Se pide al comercializador de referencia (COR).",
+        "fichas": ["es-bono-social-electrico", "es-vlc-pei-necesidad-social"],
+        "enlaces": [
+          {"texto": "Cómo solicitar el bono social eléctrico (MITECO)", "url": "https://www.miteco.gob.es/es/energia/pobreza-energetica/pe-001/como-solicitarlo.html"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Revisa el Real Decreto-ley 29/2026 si tienes contrato de alquiler",
+        "texto": "Este texto trata los límites de la subida y la prórroga de los contratos de alquiler, y la suspensión de desahucios para personas vulnerables. Léelo en el BOE o pide orientación.",
+        "fichas": ["es-alquiler-prorroga-extraordinaria-tope-2-rdl-29-2026", "es-suspension-desahucios-vulnerables-rdl-29-2026"],
+        "enlaces": [
+          {"texto": "Real Decreto-ley 29/2026 en el BOE", "url": "https://www.boe.es/eli/es/rdl/2026/10/06/29"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si perdiste la vivienda por la dana o los incendios",
+        "texto": "Hay ayudas autonómicas para la vivienda, los enseres y el realojo. Mira la ficha de cada una.",
+        "fichas": ["es-vc-dana-adam-vivienda-enseres-realojo-2026", "es-vc-incendios-2026-ayudas-vivienda-enseres"],
+        "enlaces": [],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1",
+      "https://www.evha.es/portal/castellano/solicitantes.php",
+      "https://habitatge.gva.es/es/web/vivienda-y-calidad-en-la-edificacion/bono-lloguer-jove-2026",
+      "https://www.miteco.gob.es/es/energia/pobreza-energetica/pe-001/como-solicitarlo.html",
+      "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "estudiar",
+    "titulo": "Quiero estudiar o seguir estudiando",
+    "para_quien": "Si quieres estudiar, seguir una carrera, hacer un máster o investigar, y buscas becas o ayudas.",
+    "pasos": [
+      {
+        "titulo": "Homologa o convalida tus estudios",
+        "texto": "Si tu título es de otro país, mira primero el paso de homologación de la guía «Acabo de llegar a España».",
+        "fichas": ["es-homologacion-titulo-universitario-extranjero"],
+        "enlaces": [],
+        "documentos": []
+      },
+      {
+        "titulo": "Mira la beca general del Ministerio",
+        "texto": "Es la beca para estudios postobligatorios. Las fechas y los requisitos cambian cada año: consúltalos en la ficha y en la página oficial.",
+        "fichas": ["es-mec-becas-generales-postobligatorias"],
+        "enlaces": [
+          {"texto": "Becas generales para estudios postobligatorios (Ministerio de Educación)", "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Mira las becas de la Generalitat para la universidad",
+        "texto": "Hay becas para la exención de tasas, para estudiar en la UNED, para terminar los estudios y la beca Manuela Solís. Cada ficha tiene sus requisitos.",
+        "fichas": ["es-vc-beca-exencion-tasas-universitarias", "es-vc-beca-manuela-solis", "es-vc-beca-finalizacion-estudios", "es-vc-beca-uned-centros-asociados"],
+        "enlaces": [
+          {"texto": "Becas universitarias (Generalitat)", "url": "https://sede.gva.es/detall-tramit?id_proc=G265"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si tienes hijos en la escuela",
+        "texto": "Hay ayudas para libros, comedor y transporte escolar. Mira cada ficha.",
+        "fichas": ["es-vc-xarxa-llibres", "es-vc-ayuda-comedor-escolar", "es-vc-ayuda-transporte-escolar-individual"],
+        "enlaces": [
+          {"texto": "Ayudas escolares (Generalitat)", "url": "https://sede.gva.es/en/detall-tramit?id_proc=1245"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si eres joven: transporte y cultura",
+        "texto": "Hay descuentos de transporte, carnet joven, bono cultural y DiscoverEU. Mira cada ficha para los requisitos.",
+        "fichas": ["es-abono-unico-transporte-joven-30", "es-vc-mobilis30-jove-descuento-transporte", "es-vc-carnet-jove", "es-estatal-bono-cultural-joven-2026", "es-discovereu-2026"],
+        "enlaces": [],
+        "documentos": []
+      },
+      {
+        "titulo": "Aprende español para la nacionalidad",
+        "texto": "Los exámenes del Instituto Cervantes acreditan tu nivel de español. Inscríbete en su página oficial.",
+        "fichas": ["es-ccse-dele-examenes-nacionalidad"],
+        "enlaces": [
+          {"texto": "Inscripción en los exámenes del Instituto Cervantes", "url": "https://examenes.cervantes.es/es/ccse/inscribirse"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si quieres investigar",
+        "texto": "Hay contratos y ayudas para doctorado y posdoctorado. Son muchas y cada una tiene su convocatoria: empieza por las fichas.",
+        "fichas": ["es-aei-fpu-2026", "es-aei-juan-de-la-cierva-2026", "es-aei-ramon-y-cajal-2026"],
+        "enlaces": [],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html",
+      "https://sede.gva.es/detall-tramit?id_proc=G265",
+      "https://sede.gva.es/en/detall-tramit?id_proc=1245",
+      "https://examenes.cervantes.es/es/ccse/inscribirse"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "autonomo",
+    "titulo": "Quiero trabajar por mi cuenta (autónomo)",
+    "para_quien": "Si quieres darte de alta como autónomo o ya tienes un negocio y necesitas saber qué trámites hacer.",
+    "pasos": [
+      {
+        "titulo": "Date de alta en la Seguridad Social",
+        "texto": "El alta de autónomo se hace en la Tesorería General, también por el sistema RED. En el alta indicas la mutua para contingencias profesionales, y puedes pedir la tarifa plana u otras bonificaciones. Las cuotas y la tarifa plana cambian: confírmalas en la web oficial.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Cinco pasos para darte de alta como autónomo (Revista de la Seguridad Social)", "url": "https://revista.seg-social.es/-/5-pasos-para-darse-de-alta-como-aut%C3%B3nomo"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Presenta la declaración censal en Hacienda",
+        "texto": "Es el modelo 036.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Orden que aprueba los modelos de declaración censal (BOE)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9508"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si cobras la prestación por desempleo",
+        "texto": "Antes de darte de alta, mira si la prestación es compatible con el trabajo por cuenta propia.",
+        "fichas": ["es-sepe-compatibilidad-prestacion-autonomo"],
+        "enlaces": [
+          {"texto": "Trabajar como autónomo cobrando la prestación (SEPE)", "url": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Busca ayudas para emprender",
+        "texto": "Hay ayudas para emprender y para mantener el trabajo autónomo, por ejemplo para mujeres o para la inversión. Mira cada ficha para ver los requisitos.",
+        "fichas": ["es-vc-eautom-trabajo-autonomo-mujeres-2026", "es-vlc-emprende-concilia-2026", "es-vlc-inversion-emprendimiento-2026"],
+        "enlaces": [
+          {"texto": "Ayudas al fomento del empleo 2026 (LABORA)", "url": "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si el negocio cierra",
+        "texto": "Hay una prestación por cese de actividad para autónomos que reúnen los requisitos. Mira la ficha.",
+        "fichas": ["es-estatal-prestacion-cese-actividad-autonomos"],
+        "enlaces": [
+          {"texto": "Prestación por cese de actividad (BOE)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Si eres extranjero",
+        "texto": "El permiso para trabajar por cuenta propia depende del tipo de residencia. Las fichas de arraigo dicen cuáles lo permiten.",
+        "fichas": ["es-arraigo-sociolaboral", "es-arraigo-segunda-oportunidad"],
+        "enlaces": [],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://revista.seg-social.es/-/5-pasos-para-darse-de-alta-como-aut%C3%B3nomo",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9508",
+      "https://www.sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html",
+      "https://labora.gva.es/es/busque-ajudes-subvencions/ajudes-foment-de-l-ocupacio-2026",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    ],
+    "revisado_el": "2026-11-27"
+  },
+  {
+    "id": "cuidar-persona",
+    "titulo": "Cuido a una persona mayor, dependiente o con discapacidad",
+    "para_quien": "Si cuidas a una persona mayor, con dependencia o con discapacidad, o si necesitas ayuda para hacerlo.",
+    "pasos": [
+      {
+        "titulo": "Pide cita en servicios sociales",
+        "texto": "En València, los Centros Municipales de Servicios Sociales dan la información y registran la solicitud. Pide cita llamando al 010 o al teléfono del centro. La línea de información es el 900 927 567, gratuita.",
+        "fichas": [],
+        "enlaces": [
+          {"texto": "Dónde dirigirse (Ayuntamiento de València)", "url": "https://www.valencia.es/cas/bienestar-social-integracion/donde-dirigirme"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Pide el reconocimiento de dependencia",
+        "texto": "Se puede pedir todo el año. La resolución del grado tarda hasta 3 meses, y el PIA otros 3. Mira en la sede qué ocurre si no hay respuesta en plazo.",
+        "fichas": ["es-vc-dependencia-grado-pia", "es-vlc-dependencia-reconocimiento-grado", "es-vlc-dependencia-revision-pia"],
+        "enlaces": [
+          {"texto": "Reconocimiento de la dependencia (Generalitat)", "url": "https://sede.gva.es/es/detall-tramit?id_proc=G3256"},
+          {"texto": "Reconocimiento de la dependencia (sede de València)", "url": "https://sede.valencia.es/sede/registro/procedimiento/BS.DP.10?lang=1"}
+        ],
+        "documentos": [
+          "Informe de salud original",
+          "Certificados de empadronamiento histórico (5 años de residencia en España, 2 de ellos inmediatos a la solicitud)",
+          "DNI o NIE, recomendable",
+          "Certificado de titularidad de la cuenta bancaria (o copia de la libreta)",
+          "Autorización de acceso a datos (si no la das, certificado de empadronamiento)"
+        ]
+      },
+      {
+        "titulo": "Si la persona tiene una discapacidad",
+        "texto": "Pide el certificado de discapacidad. Se puede pedir todo el año, en línea, con ayuda en las oficinas PROP con cita, o en persona. El plazo es de 6 meses, o de 3 en caso de emergencia. Si no hay respuesta en plazo, se entiende denegado.",
+        "fichas": ["es-vc-discapacidad-certificado"],
+        "enlaces": [
+          {"texto": "Certificado de discapacidad (Generalitat)", "url": "https://sede.gva.es/en/detall-tramit?id_proc=376"}
+        ],
+        "documentos": [
+          "Número SIP",
+          "Informes sanitarios actualizados",
+          "Informe de factores contextuales o declaración responsable"
+        ]
+      },
+      {
+        "titulo": "Mira las ayudas para cuidar",
+        "texto": "Hay teleasistencia, ayuda a domicilio (con cita en el centro de servicios sociales), pensión no contributiva y ayuda de emergencia. Cada una tiene sus requisitos.",
+        "fichas": ["es-pnc-jubilacion", "es-vlc-pei-necesidad-social", "es-vc-renta-valenciana-inclusion"],
+        "enlaces": [
+          {"texto": "Pensión no contributiva de jubilación (IMSERSO)", "url": "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos"}
+        ],
+        "documentos": []
+      },
+      {
+        "titulo": "Medicinas y gastos de salud",
+        "texto": "Hay exenciones de la aportación farmacéutica en algunos casos. Mira la ficha.",
+        "fichas": ["es-vc-aportacion-farmaceutica-exenciones"],
+        "enlaces": [],
+        "documentos": []
+      },
+      {
+        "titulo": "Si hay un asunto legal",
+        "texto": "Si la persona cuidada tiene un asunto legal, como una incapacitación o una herencia, puedes pedir asesoramiento gratuito con la justicia gratuita, si reúnes los requisitos.",
+        "fichas": ["es-asistencia-juridica-gratuita"],
+        "enlaces": [],
+        "documentos": []
+      }
+    ],
+    "fuentes": [
+      "https://www.valencia.es/cas/bienestar-social-integracion/donde-dirigirme",
+      "https://sede.gva.es/es/detall-tramit?id_proc=G3256",
+      "https://sede.valencia.es/sede/registro/procedimiento/BS.DP.10?lang=1",
+      "https://sede.gva.es/en/detall-tramit?id_proc=376",
+      "https://imserso.es/en/pnc-prestaciones-subvenciones/pnc-jubilacion/normativa-requisitos"
+    ],
+    "revisado_el": "2026-11-27"
+  }
+]

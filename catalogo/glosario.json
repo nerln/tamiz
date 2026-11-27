@@ -1,7 +1,11 @@
 [
   {
     "termino": "IPREM",
-    "explicacion": "Indicador Público de Renta de Efectos Múltiples: la referencia de renta que fija el Estado cada año y que sirve para calcular muchas ayudas. En 2026 es de 600 € al mes en 14 pagas."
+    "explicacion": "Indicador Público de Renta de Efectos Múltiples: la referencia de renta que fija el Estado cada año y que sirve para calcular muchas ayudas. En 2026 vale 600 € al mes; según cuántas pagas se usen, el año suma 7.200 € o 8.400 €."
+  },
+  {
+    "termino": "SMI",
+    "explicacion": "Salario mínimo interprofesional: el salario mínimo que fija el Gobierno cada año por real decreto. Algunas ayudas y subsidios lo usan como referencia de renta o como importe."
   },
   {
     "termino": "convocatoria",
@@ -29,10 +33,106 @@
   },
   {
     "termino": "base liquidable",
-    "explicacion": "Cantidad sobre la que se calcula el impuesto después de restar las reducciones. Es menor que los ingresos brutos."
+    "explicacion": "Cantidad sobre la que se calcula el impuesto después de restar las reducciones. Es menor que el total de ingresos."
   },
   {
     "termino": "demandante de empleo",
     "explicacion": "Persona inscrita en un servicio público de empleo (LABORA o SEPE) que busca trabajo. Muchas ayudas piden estar inscrito."
+  },
+  {
+    "termino": "IMV",
+    "explicacion": "Ingreso Mínimo Vital: prestación de la Seguridad Social para hogares con pocos ingresos. Se cobra la diferencia entre lo que corresponde al hogar según su tamaño y sus ingresos."
+  },
+  {
+    "termino": "renta",
+    "explicacion": "Dinero que entra al año en un hogar o en una familia. Cada ayuda la mide a su manera: en bruto, como base imponible o por unidad de convivencia."
+  },
+  {
+    "termino": "base imponible",
+    "explicacion": "Cantidad de ingresos que sirve para calcular el IRPF, después de algunos gastos permitidos y antes de aplicar la cuota. Algunas ayudas la usan en lugar del total de ingresos."
+  },
+  {
+    "termino": "unidad de convivencia",
+    "explicacion": "Conjunto de personas que viven juntas y que una norma cuenta como un grupo, por ejemplo por parentesco. No siempre coincide con quien vive en la misma casa: cada ayuda define quién entra."
+  },
+  {
+    "termino": "padrón",
+    "explicacion": "Registro de habitantes del municipio. El certificado de empadronamiento lo prueba y se pide en el ayuntamiento o en su sede electrónica."
+  },
+  {
+    "termino": "NIE",
+    "explicacion": "Número de identidad de extranjero. Lo asigna la Policía Nacional a quien no tiene DNI, y figura en muchos trámites y documentos."
+  },
+  {
+    "termino": "TIE",
+    "explicacion": "Tarjeta de identidad de extranjero: documento que acredita la residencia en España de quien tiene autorización para vivir aquí por más de seis meses."
+  },
+  {
+    "termino": "Cl@ve",
+    "explicacion": "Sistema común de identificación electrónica de la administración. Permite entrar en trámites online con un PIN temporal o con un registro permanente."
+  },
+  {
+    "termino": "certificado digital",
+    "explicacion": "Archivo electrónico que identifica a una persona ante la administración. Se pide en la FNMT o se obtiene con el DNI electrónico."
+  },
+  {
+    "termino": "vida laboral",
+    "explicacion": "Informe de la Seguridad Social con todos los periodos de alta y de cotización de una persona. Se pide en la sede electrónica de la Seguridad Social."
+  },
+  {
+    "termino": "cotización",
+    "explicacion": "Pago que hacen el trabajador y la empresa, o el autónomo, a la Seguridad Social. Los meses cotizados cuentan para la pensión y para las prestaciones."
+  },
+  {
+    "termino": "base reguladora",
+    "explicacion": "Cantidad sobre la que se calcula el importe de una prestación, como el paro o una baja. Se saca de lo cotizado en un periodo."
+  },
+  {
+    "termino": "silencio administrativo",
+    "explicacion": "Lo que pasa si la administración no contesta en plazo. Según el tipo de procedimiento puede significar que la petición se aprueba o que se rechaza: mira la norma que lo regula."
+  },
+  {
+    "termino": "sede electrónica",
+    "explicacion": "Página oficial de un organismo donde se hacen trámites online y se reciben notificaciones. Comprueba siempre que la dirección es la del organismo."
+  },
+  {
+    "termino": "BOE",
+    "explicacion": "Boletín Oficial del Estado: el diario oficial donde se publican las leyes, los reales decretos y las convocatorias estatales."
+  },
+  {
+    "termino": "DOGV",
+    "explicacion": "Diari Oficial de la Generalitat Valenciana: el diario oficial donde se publican las leyes, los decretos y las convocatorias de la Comunitat Valenciana."
+  },
+  {
+    "termino": "BDNS",
+    "explicacion": "Base de Datos Nacional de Subvenciones: registro oficial donde se publican las convocatorias de ayudas de las administraciones públicas."
+  },
+  {
+    "termino": "concurrencia competitiva",
+    "explicacion": "Sistema en el que las solicitudes se comparan entre sí y se conceden según la puntuación hasta agotar el presupuesto. Cumplir los requisitos no garantiza la ayuda."
+  },
+  {
+    "termino": "subsanación",
+    "explicacion": "Corregir o completar una solicitud o un documento que falta, dentro del plazo que indique la administración."
+  },
+  {
+    "termino": "recurso",
+    "explicacion": "Escrito para pedir que una decisión se revise. Tiene plazo: si se pasa, la decisión queda firme."
+  },
+  {
+    "termino": "arraigo",
+    "explicacion": "Autorización de residencia para personas que llevan tiempo viviendo en España sin permiso de residencia, según el tipo de arraigo: social, laboral o familiar."
+  },
+  {
+    "termino": "autónomo",
+    "explicacion": "Persona que trabaja por cuenta propia y está dada de alta como tal en la Seguridad Social y en Hacienda. Tiene sus propias cotizaciones y obligaciones fiscales."
+  },
+  {
+    "termino": "grado de discapacidad",
+    "explicacion": "Porcentaje que reconoce el organismo competente tras valorar una discapacidad. Muchas ayudas piden un grado mínimo, que se acredita con el certificado de discapacidad."
+  },
+  {
+    "termino": "dependencia",
+    "explicacion": "Situación de quien necesita ayuda para las actividades básicas de la vida diaria. Se reconoce tras una valoración, tiene grados y da derecho a prestaciones y servicios."
   }
 ]

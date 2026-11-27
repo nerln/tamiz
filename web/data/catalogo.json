@@ -1,7 +1,7 @@
 {
   "esquema": "tamiz-catalogo",
   "version": 1.1,
-  "actualizado_el": "2026-11-19",
+  "actualizado_el": "2026-11-27",
   "redactado_con_ia": true,
   "revision_humana": {
     "completa": false,
@@ -10076,6 +10076,224 @@
       "url": "https://labora.gva.es/",
       "fuente": "https://labora.gva.es/",
       "verificado_el": null
+    },
+    {
+      "id": "oficinas-prop",
+      "nombre": "Oficinas PROP de la Generalitat (València)",
+      "tipo": "administracion",
+      "que_hace": "Información general, ayuda con el registro, certificados electrónicos y Cl@ve, y atención en lengua de signos.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "url": "https://sede.gva.es/en/oficines-prop",
+      "horario": "De lunes a viernes de 9:00 a 15:00; los jueves, hasta las 19:00. Cita previa en sede.gva.es/citaprop.",
+      "gratuito": true,
+      "fuente": "https://sede.gva.es/en/oficines-prop",
+      "verificado_el": null
+    },
+    {
+      "id": "linea-012-generalitat",
+      "nombre": "Línea 012 de la Generalitat",
+      "tipo": "administracion",
+      "que_hace": "Información y cita previa para las oficinas PROP, LABORA y otros trámites de la Generalitat.",
+      "ambito": "ES-VC",
+      "telefono": "963 866 000",
+      "url": "https://sede.gva.es/es/atencio-telefonica-012",
+      "gratuito": true,
+      "fuente": "https://sede.gva.es/es/atencio-telefonica-012",
+      "verificado_el": null
+    },
+    {
+      "id": "ayuntamiento-010-valencia",
+      "nombre": "Línea 010 del Ayuntamiento de València",
+      "tipo": "administracion",
+      "que_hace": "Información, cita previa para la atención presencial y avisos de vía pública.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "telefono": "963 100 010",
+      "url": "https://www.valencia.es/cas/atencion-ciudadana/sub-atencion-ciudadana",
+      "horario": "De lunes a viernes de 8:30 a 18:30, sábados de 9:00 a 14:00. Desde dentro de la ciudad, llama al 010.",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/atencion-ciudadana/sub-atencion-ciudadana",
+      "verificado_el": null
+    },
+    {
+      "id": "oficina-padron-valencia",
+      "nombre": "Oficina del Padrón Municipal de València",
+      "tipo": "administracion",
+      "que_hace": "Altas en el padrón, gratuitas. Cita en valencia.es o en el 010.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "telefono": "962 081 104",
+      "url": "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1",
+      "horario": "De lunes a viernes de 8:30 a 14:00.",
+      "gratuito": true,
+      "fuente": "https://sede.valencia.es/sede/registro/procedimiento/PA.GP.11?lang=1",
+      "verificado_el": null
+    },
+    {
+      "id": "oficinas-atencion-ciudadana-valencia",
+      "nombre": "Oficinas de Información y Atención a la Ciudadanía y Juntas Municipales de Distrito (València)",
+      "tipo": "administracion",
+      "que_hace": "Atención presencial preferente con cita previa. Hay videointérprete de lengua de signos. Las personas de más de 65 años empadronadas tienen preferencia los jueves laborables de 10:00 a 12:00.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "url": "https://www.valencia.es/cas/atencion-ciudadana/sub-atencion-ciudadana",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/atencion-ciudadana/sub-atencion-ciudadana",
+      "verificado_el": null
+    },
+    {
+      "id": "sepe-oficinas-prestaciones",
+      "nombre": "SEPE: oficinas de prestaciones por desempleo",
+      "tipo": "administracion",
+      "que_hace": "Presentación de la solicitud de prestación por desempleo, con cita previa que se pide en la sede electrónica del SEPE.",
+      "ambito": "ES",
+      "url": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html",
+      "gratuito": true,
+      "fuente": "https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html",
+      "verificado_el": null
+    },
+    {
+      "id": "inss-caiss",
+      "nombre": "INSS: CAISS (atención presencial de pensiones y prestaciones)",
+      "tipo": "administracion",
+      "que_hace": "Atención presencial para pensiones y prestaciones del INSS, con cita previa automática. La información general no da cita.",
+      "ambito": "ES",
+      "url": "https://sede.seg-social.gob.es/",
+      "horario": "Cita previa por teléfono las 24 horas; información del INSS de lunes a viernes de 9 a 20 h.",
+      "gratuito": true,
+      "fuente": "https://sede.seg-social.gob.es/",
+      "verificado_el": null
+    },
+    {
+      "id": "tgss-seguridad-social",
+      "nombre": "Tesorería General de la Seguridad Social (TGSS)",
+      "tipo": "administracion",
+      "que_hace": "Afiliación, altas y trámites de autónomos. Se puede hacer en línea con certificado digital o en persona.",
+      "ambito": "ES",
+      "url": "https://www.seg-social.es/wps/portal/wss/internet/OficinaSeguridadSocial/",
+      "gratuito": true,
+      "fuente": "https://www.seg-social.es/wps/portal/wss/internet/OficinaSeguridadSocial/",
+      "verificado_el": null
+    },
+    {
+      "id": "pangea-valencia",
+      "nombre": "Oficina PANGEA de la Generalitat (València)",
+      "tipo": "administracion",
+      "que_hace": "Oficina de Atención a Personas Migradas: información, mediación, asesoramiento y orientación.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "direccion": "C/ del Pozo s/n bajo, 46003 València",
+      "telefono": "962 087 423",
+      "url": "https://sede.gva.es/en/detall-departament?id_dept=12176",
+      "horario": "De lunes a jueves de 8:00 a 20:00 y viernes de 8:00 a 15:00 (en julio, agosto y septiembre, de 8:00 a 15:00).",
+      "gratuito": true,
+      "fuente": "https://sede.gva.es/en/detall-departament?id_dept=12176",
+      "verificado_el": null
+    },
+    {
+      "id": "cai-valencia",
+      "nombre": "CAI, Centro de Atención a la Inmigración (Ayuntamiento de València)",
+      "tipo": "administracion",
+      "que_hace": "Información y asesoramiento, también jurídico. Llama antes de ir, al 010 de València.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "url": "https://www.valencia.es/cas/cooperacion/centro-de-atencion-a-la-inmigracion",
+      "horario": "De lunes a viernes de 8:30 a 14:00, según la página municipal.",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/cooperacion/centro-de-atencion-a-la-inmigracion",
+      "verificado_el": null
+    },
+    {
+      "id": "central-servicios-sociales-valencia",
+      "nombre": "Central de llamadas de Servicios Sociales (València)",
+      "tipo": "administracion",
+      "que_hace": "Información sobre recursos, prestaciones y estado de trámites sociales, y cita en los centros de atención primaria. Los centros municipales atienden por zona y con cita.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "telefono": "900 927 567",
+      "url": "https://www.valencia.es/cas/bienestar-social-integracion/donde-dirigirme",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/bienestar-social-integracion/donde-dirigirme",
+      "verificado_el": null
+    },
+    {
+      "id": "soj-icav",
+      "nombre": "Servicio de Orientación Jurídica del Colegio de Abogados de València",
+      "tipo": "colegio_profesional",
+      "que_hace": "Orientación jurídica gratuita y trámite de la solicitud de justicia gratuita. Hay un SOJ de extranjería.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "telefono": "96 334 75 08",
+      "url": "https://www.icav.es/ver/110/servicio-de-orientacion-juridica.html",
+      "gratuito": true,
+      "fuente": "https://www.icav.es/ver/110/servicio-de-orientacion-juridica.html",
+      "verificado_el": null
+    },
+    {
+      "id": "omidc-valencia",
+      "nombre": "OMIDC, Oficina Municipal de Información y Defensa del Consumidor (València)",
+      "tipo": "administracion",
+      "que_hace": "Información y reclamaciones de consumo, gratuitas. Se puede ir sin cita según la página municipal.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "direccion": "C/ Amadeu de Savoia 11 (Edificio Tabacalera), 46010 València",
+      "telefono": "96 351 12 37",
+      "url": "https://www.valencia.es/cas/omidc/omidc",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/omidc/omidc",
+      "verificado_el": null
+    },
+    {
+      "id": "sindic-greuges",
+      "nombre": "Síndic de Greuges de la Comunitat Valenciana",
+      "tipo": "administracion",
+      "que_hace": "Queja gratuita contra las administraciones valencianas, sin abogado ni procurador.",
+      "ambito": "ES-VC",
+      "telefono": "900 21 09 70",
+      "url": "https://www.elsindic.com/te-ayudamos/presentar-una-queja-consulta/",
+      "gratuito": true,
+      "fuente": "https://www.elsindic.com/te-ayudamos/presentar-una-queja-consulta/",
+      "verificado_el": null
+    },
+    {
+      "id": "valencia-acull",
+      "nombre": "València Acull (Red Acoge)",
+      "tipo": "ong",
+      "que_hace": "Espacio solidario de aprendizaje intercultural y lucha contra el racismo. Los servicios concretos no están confirmados: llama antes de ir.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "direccion": "C/ San Juan Bosco 10, 46019 València",
+      "telefono": "963 660 168",
+      "horario": "Lunes, martes, jueves y viernes de 10:00 a 14:00. Cita por teléfono.",
+      "gratuito": true,
+      "fuente": "https://www.valencia.es/cas/igualdad/derechos-humanos/contacto",
+      "verificado_el": null
+    },
+    {
+      "id": "caritas-valencia",
+      "nombre": "Cáritas Diocesana de València",
+      "tipo": "ong",
+      "que_hace": "Acompañamiento social. Hay una sección «Te ayudamos» y también se puede contactar con la Cáritas de tu parroquia.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "url": "https://www.caritasvalencia.org/",
+      "gratuito": true,
+      "fuente": "https://www.caritasvalencia.org/",
+      "verificado_el": null
+    },
+    {
+      "id": "evha-xaloc",
+      "nombre": "EVHA y oficinas Xaloc (vivienda pública, València)",
+      "tipo": "administracion",
+      "que_hace": "Inscripción como demandante de vivienda pública. En las oficinas Xaloc se puede hacer sin certificado digital.",
+      "ambito": "ES-VC",
+      "municipio_ine": "46250",
+      "telefono": "961 964 700",
+      "url": "https://www.evha.es/portal/castellano/solicitantes.php",
+      "gratuito": true,
+      "fuente": "https://www.evha.es/portal/castellano/solicitantes.php",
+      "verificado_el": null
     }
   ],
   "grupos_paises": {
@@ -10120,7 +10338,11 @@
   "glosario": [
     {
       "termino": "IPREM",
-      "explicacion": "Indicador Público de Renta de Efectos Múltiples: la referencia de renta que fija el Estado cada año y que sirve para calcular muchas ayudas. En 2026 es de 600 € al mes en 14 pagas."
+      "explicacion": "Indicador Público de Renta de Efectos Múltiples: la referencia de renta que fija el Estado cada año y que sirve para calcular muchas ayudas. En 2026 vale 600 € al mes; según cuántas pagas se usen, el año suma 7.200 € o 8.400 €."
+    },
+    {
+      "termino": "SMI",
+      "explicacion": "Salario mínimo interprofesional: el salario mínimo que fija el Gobierno cada año por real decreto. Algunas ayudas y subsidios lo usan como referencia de renta o como importe."
     },
     {
       "termino": "convocatoria",
@@ -10148,11 +10370,107 @@
     },
     {
       "termino": "base liquidable",
-      "explicacion": "Cantidad sobre la que se calcula el impuesto después de restar las reducciones. Es menor que los ingresos brutos."
+      "explicacion": "Cantidad sobre la que se calcula el impuesto después de restar las reducciones. Es menor que el total de ingresos."
     },
     {
       "termino": "demandante de empleo",
       "explicacion": "Persona inscrita en un servicio público de empleo (LABORA o SEPE) que busca trabajo. Muchas ayudas piden estar inscrito."
+    },
+    {
+      "termino": "IMV",
+      "explicacion": "Ingreso Mínimo Vital: prestación de la Seguridad Social para hogares con pocos ingresos. Se cobra la diferencia entre lo que corresponde al hogar según su tamaño y sus ingresos."
+    },
+    {
+      "termino": "renta",
+      "explicacion": "Dinero que entra al año en un hogar o en una familia. Cada ayuda la mide a su manera: en bruto, como base imponible o por unidad de convivencia."
+    },
+    {
+      "termino": "base imponible",
+      "explicacion": "Cantidad de ingresos que sirve para calcular el IRPF, después de algunos gastos permitidos y antes de aplicar la cuota. Algunas ayudas la usan en lugar del total de ingresos."
+    },
+    {
+      "termino": "unidad de convivencia",
+      "explicacion": "Conjunto de personas que viven juntas y que una norma cuenta como un grupo, por ejemplo por parentesco. No siempre coincide con quien vive en la misma casa: cada ayuda define quién entra."
+    },
+    {
+      "termino": "padrón",
+      "explicacion": "Registro de habitantes del municipio. El certificado de empadronamiento lo prueba y se pide en el ayuntamiento o en su sede electrónica."
+    },
+    {
+      "termino": "NIE",
+      "explicacion": "Número de identidad de extranjero. Lo asigna la Policía Nacional a quien no tiene DNI, y figura en muchos trámites y documentos."
+    },
+    {
+      "termino": "TIE",
+      "explicacion": "Tarjeta de identidad de extranjero: documento que acredita la residencia en España de quien tiene autorización para vivir aquí por más de seis meses."
+    },
+    {
+      "termino": "Cl@ve",
+      "explicacion": "Sistema común de identificación electrónica de la administración. Permite entrar en trámites online con un PIN temporal o con un registro permanente."
+    },
+    {
+      "termino": "certificado digital",
+      "explicacion": "Archivo electrónico que identifica a una persona ante la administración. Se pide en la FNMT o se obtiene con el DNI electrónico."
+    },
+    {
+      "termino": "vida laboral",
+      "explicacion": "Informe de la Seguridad Social con todos los periodos de alta y de cotización de una persona. Se pide en la sede electrónica de la Seguridad Social."
+    },
+    {
+      "termino": "cotización",
+      "explicacion": "Pago que hacen el trabajador y la empresa, o el autónomo, a la Seguridad Social. Los meses cotizados cuentan para la pensión y para las prestaciones."
+    },
+    {
+      "termino": "base reguladora",
+      "explicacion": "Cantidad sobre la que se calcula el importe de una prestación, como el paro o una baja. Se saca de lo cotizado en un periodo."
+    },
+    {
+      "termino": "silencio administrativo",
+      "explicacion": "Lo que pasa si la administración no contesta en plazo. Según el tipo de procedimiento puede significar que la petición se aprueba o que se rechaza: mira la norma que lo regula."
+    },
+    {
+      "termino": "sede electrónica",
+      "explicacion": "Página oficial de un organismo donde se hacen trámites online y se reciben notificaciones. Comprueba siempre que la dirección es la del organismo."
+    },
+    {
+      "termino": "BOE",
+      "explicacion": "Boletín Oficial del Estado: el diario oficial donde se publican las leyes, los reales decretos y las convocatorias estatales."
+    },
+    {
+      "termino": "DOGV",
+      "explicacion": "Diari Oficial de la Generalitat Valenciana: el diario oficial donde se publican las leyes, los decretos y las convocatorias de la Comunitat Valenciana."
+    },
+    {
+      "termino": "BDNS",
+      "explicacion": "Base de Datos Nacional de Subvenciones: registro oficial donde se publican las convocatorias de ayudas de las administraciones públicas."
+    },
+    {
+      "termino": "concurrencia competitiva",
+      "explicacion": "Sistema en el que las solicitudes se comparan entre sí y se conceden según la puntuación hasta agotar el presupuesto. Cumplir los requisitos no garantiza la ayuda."
+    },
+    {
+      "termino": "subsanación",
+      "explicacion": "Corregir o completar una solicitud o un documento que falta, dentro del plazo que indique la administración."
+    },
+    {
+      "termino": "recurso",
+      "explicacion": "Escrito para pedir que una decisión se revise. Tiene plazo: si se pasa, la decisión queda firme."
+    },
+    {
+      "termino": "arraigo",
+      "explicacion": "Autorización de residencia para personas que llevan tiempo viviendo en España sin permiso de residencia, según el tipo de arraigo: social, laboral o familiar."
+    },
+    {
+      "termino": "autónomo",
+      "explicacion": "Persona que trabaja por cuenta propia y está dada de alta como tal en la Seguridad Social y en Hacienda. Tiene sus propias cotizaciones y obligaciones fiscales."
+    },
+    {
+      "termino": "grado de discapacidad",
+      "explicacion": "Porcentaje que reconoce el organismo competente tras valorar una discapacidad. Muchas ayudas piden un grado mínimo, que se acredita con el certificado de discapacidad."
+    },
+    {
+      "termino": "dependencia",
+      "explicacion": "Situación de quien necesita ayuda para las actividades básicas de la vida diaria. Se reconoce tras una valoración, tiene grados y da derecho a prestaciones y servicios."
     }
   ]
 }

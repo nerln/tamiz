@@ -1,0 +1,66 @@
+/* Tamiz · pagina Ahora (novedades.html). Telefono prima (375 px), poi schermo largo.
+   Colori dalle variabili di paginas.css, con il tema scuro già lì. Nessun font esterno. */
+
+.entrada { font-size: 1.1rem; }
+.aviso-datos {
+  background: var(--aviso-fondo); color: var(--aviso-texto);
+  border-radius: 12px; padding: 12px 16px; margin: 16px 0;
+}
+.estado { color: var(--texto-suave); margin: 1.5rem 0; }
+.pequeno { color: var(--texto-suave); font-size: 0.95rem; margin: 0.2rem 0 0.8rem; }
+.vacio { color: var(--texto-suave); font-style: italic; margin: 0.4rem 0 0; }
+
+.bloque {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 18px 0;
+}
+.bloque > h2 { margin-top: 0.1rem; }
+.bloque h3 { font-size: 1rem; margin: 1rem 0 0.2rem; color: var(--texto-suave); }
+
+.lista-novedades { list-style: none; margin: 0.6rem 0 0; padding: 0; }
+.lista-novedades > li + li { margin-top: 0.9rem; }
+.voce {
+  border-left: 3px solid var(--borde-fuerte);
+  padding: 0.1rem 0 0.1rem 0.8rem;
+}
+.voce-cabecera {
+  display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: center;
+  margin: 0; font-size: 0.92rem; color: var(--texto-suave);
+}
+.voce-nombre { margin: 0.2rem 0 0; font-weight: 600; }
+.voce-pie { margin: 0.2rem 0 0; color: var(--texto-suave); font-size: 0.95rem; }
+.voce-enlace { margin: 0.25rem 0 0; }
+.voce-enlace a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--enlace); font-weight: 600;
+}
+
+.etiqueta-area {
+  display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;
+  background: var(--fondo-2); color: var(--texto-suave);
+  border: 1px solid var(--borde); border-radius: 999px; padding: 0.1rem 0.6rem;
+}
+.todo-el-ano { margin-top: 0.8rem; }
+
+.mas-cambios { margin-top: 1rem; }
+.mas-cambios > summary {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--enlace); font-weight: 600; cursor: pointer;
+}
+.mas-cambios[open] > summary { margin-bottom: 0.4rem; }
+
+.lista-seguir { padding-left: 1.2rem; }
+.lista-seguir li { margin: 0.5rem 0; }
+.lista-seguir a { color: var(--enlace); font-weight: 600; }
+
+.fecha-datos { color: var(--texto-suave); font-size: 0.95rem; }
+.etiqueta-pequena { color: var(--texto-suave); }
+
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+
+@media (min-width: 40rem) {
+  .bloque { padding: 20px 24px; }
+}
